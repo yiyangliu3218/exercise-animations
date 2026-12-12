@@ -23,12 +23,23 @@
    },
    "sources": [
     {
-     "url": "https://skydmagazine.com/2018/06/teaching-cutting-technique-part-3-change-of-direction/",
-     "read": "excerpt",
+     "url": "https://passport.world.rugby/conditioning-for-rugby/advanced-conditioning-for-female-rugby-players/speed-and-agility/agility/designing-agility-training-programs-for-female-youth-players/",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://passport.world.rugby/conditioning-for-rugby/introduction-to-conditioning-youth/speed-and-agility/practical-speed-drills/technique-training/",
+     "read": "page",
+     "covers": "parent"
+    },
+    {
+     "url": "https://passport.world.rugby/injury-prevention-and-risk-management/activate/under-15-age-13-15-years/level-3/part-d/",
+     "read": "page",
      "covers": "parent"
     }
    ],
    "clip": "clips/90-degree-cut.mp4",
+   "gif": "gifs/90-degree-cut.gif",
    "poster": "posters/90-degree-cut.jpg",
    "seconds": 2.6,
    "reviewed_by_coaches": false
@@ -55,17 +66,18 @@
    },
    "sources": [
     {
-     "url": "https://ucalgary.ca/shred-injuries/all-sports/soccer/a-skips",
+     "url": "https://passport.world.rugby/conditioning-for-rugby/introduction-to-conditioning-youth/speed-and-agility/practical-speed-drills/drills/",
      "read": "page",
-     "covers": "parent"
+     "covers": "move"
     },
     {
-     "url": "https://passport.world.rugby/conditioning-for-rugby/introduction-to-conditioning-youth/speed-and-agility/practical-speed-drills/drills/",
-     "read": "excerpt",
+     "url": "https://ucalgary.ca/shred-injuries/all-sports/soccer/a-skips",
+     "read": "page",
      "covers": "parent"
     }
    ],
    "clip": "clips/a-march.mp4",
+   "gif": "gifs/a-march.gif",
    "poster": "posters/a-march.jpg",
    "seconds": 2.72,
    "reviewed_by_coaches": false
@@ -95,9 +107,15 @@
      "url": "https://ucalgary.ca/shred-injuries/all-sports/soccer/a-skips",
      "read": "page",
      "covers": "move"
+    },
+    {
+     "url": "https://passport.world.rugby/conditioning-for-rugby/introduction-to-conditioning-youth/speed-and-agility/practical-speed-drills/drills/",
+     "read": "page",
+     "covers": "move"
     }
    ],
    "clip": "clips/a-skip.mp4",
+   "gif": "gifs/a-skip.gif",
    "poster": "posters/a-skip.jpg",
    "seconds": 2.4,
    "reviewed_by_coaches": false
@@ -127,9 +145,15 @@
      "url": "https://us.humankinetics.com/blogs/excerpt/improve-overall-conditioning-with-these-basic-jump-rope-techniques",
      "read": "page",
      "covers": "move"
+    },
+    {
+     "url": "https://mypepack.gophersport.com/lessons/jump-rope-activities/",
+     "read": "page",
+     "covers": "move"
     }
    ],
    "clip": "clips/alternate-foot-rope-skip.mp4",
+   "gif": "gifs/alternate-foot-rope-skip.gif",
    "poster": "posters/alternate-foot-rope-skip.jpg",
    "seconds": 2.76,
    "reviewed_by_coaches": false
@@ -156,12 +180,23 @@
    },
    "sources": [
     {
-     "url": "https://www.stack.com/?p=90961",
-     "read": "excerpt",
+     "url": "https://blog.voltathletics.com/home/2018/11/5/ltad-part-4-see-jack-zig-and-zag",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://www.glazierclinics.com/football-coach-resources/free-football-drills-defensive-back-backpedal-drill",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://simplifaster.com/articles/backpedal-training-athletic-performance/",
+     "read": "page",
      "covers": "move"
     }
    ],
    "clip": "clips/backpedal.mp4",
+   "gif": "gifs/backpedal.gif",
    "poster": "posters/backpedal.jpg",
    "seconds": 1.92,
    "reviewed_by_coaches": false
@@ -174,13 +209,13 @@
    },
    "points": {
     "en": [
-     "Anchor the band at chest height, stand feet hip-width apart with knees slightly bent, arms reaching forward holding the band.",
+     "Check the band for tears and anchor it firmly at chest height. Stand feet hip-width apart with knees slightly bent, arms reaching forward holding the band.",
      "Brace the abs and pull back along the sides of the body, elbows close, squeezing the shoulder blades together.",
      "Pull until the fists are near the ribs while the trunk stays upright.",
      "Return slowly to arms extended. Main errors: shrugging, leaning back, pulling with the arms instead of the back."
     ],
     "zh": [
-     "弹力带固定在胸口高度，双脚与髋同宽站立，膝盖微屈，双臂前伸握带。",
+     "先检查弹力带有没有裂口，再牢固地固定在胸口高度。双脚与髋同宽站立，膝盖微屈，双臂前伸握带。",
      "收紧腹部，沿身体两侧向后拉，肘靠近身体，同时肩胛骨向后夹紧。",
      "拉到拳头接近肋骨两侧，躯干保持直立不后仰。",
      "慢慢放回双臂前伸。常见错误：耸肩，身体后仰，用手臂而不是背部拉。"
@@ -188,17 +223,18 @@
    },
    "sources": [
     {
-     "url": "https://m.nasm.org/workout-exercise-guidance/how-to-standing-tubing-row",
-     "read": "excerpt",
+     "url": "https://www.hingehealth.com/resources/articles/middle-back-exercises/",
+     "read": "page",
      "covers": "move"
     },
     {
-     "url": "https://www.acefitness.org/resources/everyone/exercise-library/126/single-arm-row/",
+     "url": "https://www.orthoinfo.org/bodypart/shoulder/rotator-cuff-and-shoulder-conditioning-program/",
      "read": "page",
-     "covers": "parent"
+     "covers": "move"
     }
    ],
    "clip": "clips/band-row.mp4",
+   "gif": "gifs/band-row.gif",
    "poster": "posters/band-row.jpg",
    "seconds": 3.6,
    "reviewed_by_coaches": false
@@ -225,12 +261,18 @@
    },
    "sources": [
     {
+     "url": "https://www.cisat.jmu.edu/kin/ejc/pdfs/Teaching%20jump%20rope.pdf",
+     "read": "page",
+     "covers": "move"
+    },
+    {
      "url": "https://us.humankinetics.com/blogs/excerpt/improve-overall-conditioning-with-these-basic-jump-rope-techniques",
      "read": "page",
      "covers": "move"
     }
    ],
    "clip": "clips/basic-rope-skipping.mp4",
+   "gif": "gifs/basic-rope-skipping.gif",
    "poster": "posters/basic-rope-skipping.jpg",
    "seconds": 3.0,
    "reviewed_by_coaches": false
@@ -257,12 +299,18 @@
    },
    "sources": [
     {
-     "url": "https://www.masterclass.com/articles/bear-crawl-exercise-guide",
-     "read": "excerpt",
+     "url": "https://ucalgary.ca/shred-injuries/all-sports/rugby/multidirectional-bear-crawl",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://experiencelife.lifetime.life/article/break-it-down-the-bear-crawl/",
+     "read": "page",
      "covers": "move"
     }
    ],
    "clip": "clips/bear-crawl.mp4",
+   "gif": "gifs/bear-crawl.gif",
    "poster": "posters/bear-crawl.jpg",
    "seconds": 3.0,
    "reviewed_by_coaches": false
@@ -289,12 +337,23 @@
    },
    "sources": [
     {
-     "url": "https://www.acefitness.org/resources/everyone/exercise-library/150/bear-crawl/",
+     "url": "https://www.onepeloton.com/blog/bear-plank",
      "read": "page",
-     "covers": "parent"
+     "covers": "move"
+    },
+    {
+     "url": "https://www.healthline.com/nutrition/bear-plank",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://ucalgary.ca/shred-injuries/all-sports/rugby/stationary-bear-crawl-neutral-neck-hold",
+     "read": "page",
+     "covers": "move"
     }
    ],
    "clip": "clips/bear-hover.mp4",
+   "gif": "gifs/bear-hover.gif",
    "poster": "posters/bear-hover.jpg",
    "seconds": 5.0,
    "reviewed_by_coaches": false
@@ -321,12 +380,18 @@
    },
    "sources": [
     {
-     "url": "https://www.nifs.org/blog/topic/drills",
-     "read": "excerpt",
-     "covers": "parent"
+     "url": "https://www.nifs.org/blog/warming-up-for-vertical-and-broad-jumps-with-pogo-jumps",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://app.achievable.me/study/cscs/learn/program-design-and-technique-for-plyometric-training-plyometric-drills-part-1",
+     "read": "page",
+     "covers": "move"
     }
    ],
    "clip": "clips/bilateral-pogo-jump.mp4",
+   "gif": "gifs/bilateral-pogo-jump.gif",
    "poster": "posters/bilateral-pogo-jump.jpg",
    "seconds": 2.4,
    "reviewed_by_coaches": false
@@ -348,22 +413,23 @@
      "从四点支撑开始，手在肩下，膝在髋下，背部平直。",
      "同时向前伸一只手臂、向后伸对侧腿，手臂、躯干、腿成一条直线。",
      "手臂和腿不高过躯干，骨盆不转动、不左右移位，在末端停2到3秒。",
-     "常见错误：腰部拱起，髋部外翻转，抬头，动作太快甩动。"
+     "常见错误：塌腰，髋部向外翻转，抬头，动作太快甩动。"
     ]
    },
    "sources": [
     {
-     "url": "https://www.nasm.org/resource-center/exercise-library/bird-dog",
+     "url": "https://www.harvardhealth.org/exercise-and-fitness/bird-dog-exercise-for-your-core-how-to-do-it-safely",
      "read": "page",
      "covers": "move"
     },
     {
-     "url": "https://www.health.harvard.edu/exercise-and-fitness/bird-dog-exercise-for-your-core-how-to-do-it-safely",
-     "read": "excerpt",
+     "url": "https://www.nasm.org/resource-center/exercise-library/bird-dog",
+     "read": "page",
      "covers": "move"
     }
    ],
    "clip": "clips/bird-dog.mp4",
+   "gif": "gifs/bird-dog.gif",
    "poster": "posters/bird-dog.jpg",
    "seconds": 7.2,
    "reviewed_by_coaches": false
@@ -392,12 +458,18 @@
    },
    "sources": [
     {
-     "url": "https://www.acefitness.org/resources/everyone/exercise-library/135/bodyweight-squat/",
+     "url": "https://www.parkview.com/blog/lets-simplify-proper-squat-form",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://passport.world.rugby/injury-prevention-and-risk-management/activate/under-15-age-13-15-years/level-1/part-c/",
      "read": "page",
      "covers": "move"
     }
    ],
    "clip": "clips/bodyweight-squat.mp4",
+   "gif": "gifs/bodyweight-squat.gif",
    "poster": "posters/bodyweight-squat.jpg",
    "seconds": 4.0,
    "reviewed_by_coaches": false
@@ -424,17 +496,13 @@
    },
    "sources": [
     {
-     "url": "https://nasm.org/resource-center/blog/squat-alternatives",
-     "read": "excerpt",
-     "covers": "move"
-    },
-    {
-     "url": "https://www.acefitness.org/resources/everyone/exercise-library/135/bodyweight-squat/",
+     "url": "https://us.humankinetics.com/blogs/excerpt/learn-basic-squat-form-and-variations",
      "read": "page",
-     "covers": "parent"
+     "covers": "move"
     }
    ],
    "clip": "clips/box-squat.mp4",
+   "gif": "gifs/box-squat.gif",
    "poster": "posters/box-squat.jpg",
    "seconds": 4.2,
    "reviewed_by_coaches": false
@@ -447,14 +515,14 @@
    },
    "points": {
     "en": [
-     "Top of the back foot on the bench, front foot planted well ahead",
+     "Top of the back foot on a bench no higher than the knee, front foot planted well ahead",
      "Lower straight down with the trunk upright, only a slight lean allowed",
      "At the bottom the front thigh is about parallel and the back knee drops towards the floor without touching",
      "Whole front foot on the floor, knee over the toes, not falling in",
      "Most of the weight is on the front leg; drive up through it"
     ],
     "zh": [
-     "后脚背放在长凳上，前脚踩在身体前方",
+     "后脚背放在不高于膝盖的长凳上，前脚踩在身体前方",
      "垂直下蹲，躯干保持直立，只允许轻微前倾",
      "最低点前侧大腿约与地面平行，后膝向地面下落，不触地",
      "前脚全脚掌着地，前膝对着脚尖，不内扣",
@@ -464,16 +532,17 @@
    "sources": [
     {
      "url": "https://us.humankinetics.com/blogs/excerpt/building-strength-for-soccer-with-the-rear-foot-elevated-split-squat",
-     "read": "excerpt",
+     "read": "page",
      "covers": "move"
     },
     {
      "url": "https://www.nasm.org/resource-center/exercise-library/bulgarian-split-squat",
-     "read": "excerpt",
+     "read": "page",
      "covers": "move"
     }
    ],
    "clip": "clips/bulgarian-split-squat.mp4",
+   "gif": "gifs/bulgarian-split-squat.gif",
    "poster": "posters/bulgarian-split-squat.jpg",
    "seconds": 4.0,
    "reviewed_by_coaches": false
@@ -495,17 +564,28 @@
      "双脚与髋同宽站直，可以手扶墙保持平衡，脚尖朝前。",
      "脚跟向上抬，用前脚掌站高，顶端停1秒。",
      "膝盖保持伸直，不向前后晃动。",
-     "用2到3秒慢慢放下脚跟。常见错误：脚踝向外翻，抬得太快，身体前倾。"
+     "用2到3秒慢慢放下脚跟。常见错误：脚踝向外侧歪（重心压到小脚趾一侧），抬得太快，身体前倾。"
     ]
    },
    "sources": [
     {
-     "url": "https://blog.nasm.org/calf-workouts",
-     "read": "excerpt",
+     "url": "https://www.hingehealth.com/resources/articles/calf-raises",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://www.nasm.org/resource-center/blog/training/calf-training-how-to-program-this-stubborn-muscle-group-for-clients",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://www.columbiadoctors.org/health-library/multimedia/heel-raise/",
+     "read": "page",
      "covers": "move"
     }
    ],
    "clip": "clips/calf-raise.mp4",
+   "gif": "gifs/calf-raise.gif",
    "poster": "posters/calf-raise.jpg",
    "seconds": 4.0,
    "reviewed_by_coaches": false
@@ -532,12 +612,18 @@
    },
    "sources": [
     {
-     "url": "https://patienteducation.nationwidechildrens.org/RelatedItems/3,89953",
-     "read": "excerpt",
+     "url": "https://blog.voltathletics.com/home/2018/11/5/ltad-part-4-see-jack-zig-and-zag",
+     "read": "page",
      "covers": "move"
+    },
+    {
+     "url": "https://ucalgary.ca/shred-injuries/all-sports/basketball/forward-run-backward-zig-zag-carioca",
+     "read": "page",
+     "covers": "parent"
     }
    ],
    "clip": "clips/carioca-step.mp4",
+   "gif": "gifs/carioca-step.gif",
    "poster": "posters/carioca-step.jpg",
    "seconds": 2.88,
    "reviewed_by_coaches": false
@@ -564,17 +650,23 @@
    },
    "sources": [
     {
-     "url": "https://pubmed.ncbi.nlm.nih.gov/8933491/",
-     "read": "excerpt",
+     "url": "https://us.humankinetics.com/blogs/excerpt/countermovement-jump",
+     "read": "page",
      "covers": "move"
     },
     {
-     "url": "https://www.acefitness.org/education-and-resources/lifestyle/exercise-library/115/box-jumps",
+     "url": "https://www.health.nsw.gov.au/heal/schools/Documents/vertical-jump.pdf",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3445157/",
      "read": "page",
      "covers": "move"
     }
    ],
    "clip": "clips/countermovement-jump.mp4",
+   "gif": "gifs/countermovement-jump.gif",
    "poster": "posters/countermovement-jump.jpg",
    "seconds": 3.12,
    "reviewed_by_coaches": false
@@ -601,12 +693,23 @@
    },
    "sources": [
     {
-     "url": "https://livestrong.com/article/13764434-crab-walk",
-     "read": "excerpt",
+     "url": "https://simplifaster.com/articles/gym-class-core-crab-movement/",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://www.bustle.com/wellness/crab-walk-exercise",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://www.choosept.com/childrens-activities/crab-walk-challenge",
+     "read": "page",
      "covers": "move"
     }
    ],
    "clip": "clips/crab-walk.mp4",
+   "gif": "gifs/crab-walk.gif",
    "poster": "posters/crab-walk.jpg",
    "seconds": 3.2,
    "reviewed_by_coaches": false
@@ -636,16 +739,17 @@
    "sources": [
     {
      "url": "https://www.nasm.org/resource-center/exercise-library/dead-bug",
-     "read": "excerpt",
+     "read": "page",
      "covers": "move"
     },
     {
-     "url": "https://www.health.harvard.edu/exercise-and-fitness/the-many-benefits-of-the-dead-bug",
-     "read": "excerpt",
+     "url": "https://www.harvardhealth.org/exercise-and-fitness/the-many-benefits-of-the-dead-bug",
+     "read": "page",
      "covers": "move"
     }
    ],
    "clip": "clips/dead-bug.mp4",
+   "gif": "gifs/dead-bug.gif",
    "poster": "posters/dead-bug.jpg",
    "seconds": 5.2,
    "reviewed_by_coaches": false
@@ -672,12 +776,18 @@
    },
    "sources": [
     {
-     "url": "https://www.acefitness.org/continuing-education/prosource/january-2016/5767/ace-technique-series-romanian-deadlift/",
+     "url": "https://www.nasm.org/resource-center/exercise-library/dumbbell-romanian-deadlift",
      "read": "page",
-     "covers": "parent"
+     "covers": "move"
+    },
+    {
+     "url": "https://www.hss.edu/health-library/move-better/posterior-chain-strengthening",
+     "read": "page",
+     "covers": "move"
     }
    ],
    "clip": "clips/dumbbell-romanian-deadlift.mp4",
+   "gif": "gifs/dumbbell-romanian-deadlift.gif",
    "poster": "posters/dumbbell-romanian-deadlift.jpg",
    "seconds": 4.0,
    "reviewed_by_coaches": false
@@ -704,12 +814,23 @@
    },
    "sources": [
     {
-     "url": "https://us.humankinetics.com/blogs/excerpt/three-drills-for-developing-starts-and-initial-acceleration-for-running",
-     "read": "excerpt",
+     "url": "https://coachathletics.com.au/coaching-education/purposeful-sprint-drills-boosting-technique-and-performance-with-informed-choices-for-track-coaches",
+     "read": "page",
      "covers": "move"
+    },
+    {
+     "url": "https://www.sussex.ac.uk/webteam/gateway/file.php?name=falling-start-ball-release.pdf&site=79",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://www.nsca.com/contentassets/79174a4ecd01444198cba1c516d9703b/coach-5.4.2-the-need-for-speed-improving-sprinting-performance-in-football-players.pdf",
+     "read": "page",
+     "covers": "parent"
     }
    ],
    "clip": "clips/falling-start.mp4",
+   "gif": "gifs/falling-start.gif",
    "poster": "posters/falling-start.jpg",
    "seconds": 2.7,
    "reviewed_by_coaches": false
@@ -722,13 +843,13 @@
    },
    "points": {
     "en": [
-     "Hold a weight in each hand hanging at the sides, standing tall.",
+     "Pick the weights up with a flat back, pushing up with the legs; hold one in each hand at the sides, standing tall. Put them down the same way.",
      "Keep shoulders down, back straight and grip firm.",
      "Walk a set distance with small steady steps, no side swaying, eyes forward.",
      "Turn and walk back. Main errors: shrugging, leaning forward, long strides."
     ],
     "zh": [
-     "两手各握一个重物（如哑铃或壶铃），垂在身体两侧，站直。",
+     "背部平直，用腿发力拿起重物；两手各握一个，垂在身体两侧，站直。放下时也一样。",
      "肩膀下沉、背部挺直，握紧重物。",
      "用小步平稳行走一段距离，身体不左右晃动，目视前方。",
      "转身走回起点。常见错误：耸肩，身体前倾，步子过大。"
@@ -736,12 +857,18 @@
    },
    "sources": [
     {
-     "url": "https://www.acefitness.org/resources/everyone/exercise-library/359/farmer-s-carry/",
+     "url": "https://us.humankinetics.com/blogs/excerpt/farmer-s-carry",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://repfitness.com/blogs/training/farmers-carry",
      "read": "page",
      "covers": "move"
     }
    ],
    "clip": "clips/farmer-carry.mp4",
+   "gif": "gifs/farmer-carry.gif",
    "poster": "posters/farmer-carry.jpg",
    "seconds": 4.0,
    "reviewed_by_coaches": false
@@ -750,7 +877,7 @@
    "id": "four-square-jump",
    "name": {
     "en": "Four-square Jump",
-    "zh": "双脚四方向跳"
+    "zh": "双脚四格跳"
    },
    "points": {
     "en": [
@@ -770,17 +897,23 @@
    },
    "sources": [
     {
-     "url": "https://chop.edu/sites/default/files/2024-10/Ready-Set-Prevent-Ortho-ACL_0.pdf",
-     "read": "excerpt",
+     "url": "https://www.stoneclinic.com/video/Double-Leg-Hop-Cross",
+     "read": "page",
      "covers": "move"
     },
     {
-     "url": "https://hss.edu/health-library/conditions-and-treatments/acl-injury-prevention-stay-off-sidelines",
-     "read": "excerpt",
+     "url": "https://ucalgary.ca/shred-injuries/all-sports/volleyball/compass-2-leg-jumps-continuous",
+     "read": "page",
+     "covers": "parent"
+    },
+    {
+     "url": "https://cdn1.sportngin.com/attachments/document/0005/2435/Plyometric_Training_for_Youth.pdf",
+     "read": "page",
      "covers": "move"
     }
    ],
    "clip": "clips/four-square-jump.mp4",
+   "gif": "gifs/four-square-jump.gif",
    "poster": "posters/four-square-jump.jpg",
    "seconds": 3.68,
    "reviewed_by_coaches": false
@@ -810,16 +943,17 @@
    "sources": [
     {
      "url": "https://ucalgary.ca/shred-injuries/all-sports/soccer/front-plank",
-     "read": "excerpt",
+     "read": "page",
      "covers": "move"
     },
     {
      "url": "https://www.nike.com/a/how-to-do-a-proper-forearm-plank",
-     "read": "excerpt",
+     "read": "page",
      "covers": "move"
     }
    ],
    "clip": "clips/front-plank.mp4",
+   "gif": "gifs/front-plank.gif",
    "poster": "posters/front-plank.jpg",
    "seconds": 6.8,
    "reviewed_by_coaches": false
@@ -841,22 +975,23 @@
      "仰卧，双膝弯曲，双脚平放，与髋同宽，手臂放体侧。",
      "脚掌压地，收紧臀部，把髋部抬起到肩、髋、膝成一条直线。",
      "顶端停1到2秒，然后慢慢放回地面。",
-     "常见错误：用腰部拱起代替臀部发力，脚离臀部太远，髋部抬得过高。"
+     "常见错误：用腰部过度反弓代替臀部发力，脚离臀部太远，髋部抬得过高。"
     ]
    },
    "sources": [
     {
-     "url": "https://blog.nasm.org/how-to-do-a-glute-bridge",
-     "read": "excerpt",
+     "url": "https://www.nasm.org/resource-center/exercise-library/floor-bridge",
+     "read": "page",
      "covers": "move"
     },
     {
-     "url": "https://www.acefitness.org/resources/everyone/exercise-library/145/glute-bridge-single-leg-progression/",
+     "url": "https://www.nasm.org/resource-center/blog/training/why-the-glute-bridge-belongs-in-almost-every-client-program",
      "read": "page",
-     "covers": "parent"
+     "covers": "move"
     }
    ],
    "clip": "clips/glute-bridge.mp4",
+   "gif": "gifs/glute-bridge.gif",
    "poster": "posters/glute-bridge.jpg",
    "seconds": 4.4,
    "reviewed_by_coaches": false
@@ -886,16 +1021,17 @@
    "sources": [
     {
      "url": "https://www.nasm.org/resource-center/exercise-library/goblet-squat",
-     "read": "excerpt",
+     "read": "page",
      "covers": "move"
     },
     {
-     "url": "https://www.sussex.ac.uk/sport/documents/goblet-squat.pdf",
-     "read": "excerpt",
+     "url": "https://www.sussex.ac.uk/webteam/gateway/file.php?name=goblet-squat.pdf&site=79",
+     "read": "page",
      "covers": "move"
     }
    ],
    "clip": "clips/goblet-squat.mp4",
+   "gif": "gifs/goblet-squat.gif",
    "poster": "posters/goblet-squat.jpg",
    "seconds": 4.0,
    "reviewed_by_coaches": false
@@ -922,12 +1058,18 @@
    },
    "sources": [
     {
-     "url": "https://www.acefitness.org/continuing-education/prosource/january-2016/5767/ace-technique-series-romanian-deadlift/",
+     "url": "https://www.hingehealth.com/resources/articles/hip-hinge/",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://blogs.ifas.ufl.edu/orangeco/2026/01/26/functional-movement-series-the-hip-hinge/",
      "read": "page",
      "covers": "move"
     }
    ],
    "clip": "clips/hip-hinge.mp4",
+   "gif": "gifs/hip-hinge.gif",
    "poster": "posters/hip-hinge.jpg",
    "seconds": 4.0,
    "reviewed_by_coaches": false
@@ -948,18 +1090,29 @@
     "zh": [
      "上背靠在长凳边缘，双脚平放，与髋同宽，膝盖弯曲约90度。",
      "收紧臀部，把髋部推起到肩、髋、膝成一条直线。",
-     "下巴微收，肋骨收紧，不要拱腰。",
-     "顶端停1秒，慢慢放下。常见错误：下背过度拱起，脚离臀部过远，髋抬太高。"
+     "下巴微收，肋骨收紧，不要挺腰。",
+     "顶端停1秒，慢慢放下。常见错误：下背过度反弓，脚离臀部过远，髋抬太高。"
     ]
    },
    "sources": [
     {
-     "url": "https://www.acefitness.org/continuing-education/certified/november-2019/7403/understanding-the-barbell-hip-thrust/",
-     "read": "excerpt",
+     "url": "https://us.humankinetics.com/blogs/excerpt/barbell-glute-hip-thrust",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://www.hingehealth.com/resources/articles/hip-thrust",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://www.puregym.com/exercises/glutes/hip-thrusts/",
+     "read": "page",
      "covers": "move"
     }
    ],
    "clip": "clips/hip-thrust.mp4",
+   "gif": "gifs/hip-thrust.gif",
    "poster": "posters/hip-thrust.jpg",
    "seconds": 4.0,
    "reviewed_by_coaches": false
@@ -968,17 +1121,17 @@
    "id": "ickey-shuffle",
    "name": {
     "en": "Ickey Shuffle",
-    "zh": "绳梯三步交叉移动"
+    "zh": "绳梯进进出步"
    },
    "points": {
     "en": [
-     "Stand beside the ladder, side-on to the squares",
+     "Stand at one end, just to the side of the ladder, facing along it",
      "Move down it: one foot in, the other foot in, the first foot out",
      "The rhythm is in, in, out",
      "Keep steps small and quick; start slowly, then speed up"
     ],
     "zh": [
-     "站在绳梯一侧，侧身对格子",
+     "站在绳梯一端的侧边，面朝绳梯前进方向",
      "沿绳梯前进：一脚进格，另一脚进格，第一脚出到格外",
      "节奏是“进、进、出”",
      "脚步小而快，慢速开始，熟练后再加速"
@@ -986,17 +1139,23 @@
    },
    "sources": [
     {
-     "url": "https://www.nike.com/a/agility-ladder-drills",
-     "read": "excerpt",
+     "url": "https://www.healthline.com/health/fitness/agility-exercises",
+     "read": "page",
      "covers": "move"
     },
     {
-     "url": "https://www.orthobethesda.com/wp-content/uploads/2020/05/agility-ladder.pdf",
-     "read": "excerpt",
+     "url": "https://www.active.com/tennis/articles/the-abcs-of-tennis-footwork?page=2",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://www.orthobethesda.com/uploads/2020/05/agility-ladder.pdf",
+     "read": "page",
      "covers": "move"
     }
    ],
    "clip": "clips/ickey-shuffle.mp4",
+   "gif": "gifs/ickey-shuffle.gif",
    "poster": "posters/ickey-shuffle.jpg",
    "seconds": 3.0,
    "reviewed_by_coaches": false
@@ -1012,23 +1171,29 @@
      "Place a kettlebell between or just in front of the feet, feet hip-width apart.",
      "Push the hips back with a flat back, grip the kettlebell with shoulders pulled down.",
      "Press the feet into the floor and extend hips and knees to stand, keeping the bell close.",
-     "Finish tall with the glutes, not leaning back. Main errors: rounding the back, pulling with the arms, weight away from the body."
+     "Finish tall with the glutes, not leaning back; lower the bell the same way, back flat. Main errors: rounding the back, pulling with the arms, weight away from the body."
     ],
     "zh": [
      "壶铃放在双脚之间或前方，双脚与髋同宽。",
      "髋向后推，背部平直，双手握住壶铃，肩胛向下。",
      "用脚踩地，伸髋伸膝站起，壶铃贴近身体。",
-     "站直时臀部发力，不要后仰。常见错误：圆背，用手臂拉起，重物离身体远。"
+     "站直时臀部发力，不要后仰；放下时同样背部平直、慢慢放回地面。常见错误：圆背，用手臂拉起，重物离身体远。"
     ]
    },
    "sources": [
     {
-     "url": "https://www.acefitness.org/resources/everyone/exercise-library/6/deadlift/",
+     "url": "https://www.nasm.org/resource-center/exercise-library/kettlebell-deadlift",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://www.hss.edu/health-library/move-better/posterior-chain-strengthening",
      "read": "page",
      "covers": "parent"
     }
    ],
    "clip": "clips/kettlebell-deadlift.mp4",
+   "gif": "gifs/kettlebell-deadlift.gif",
    "poster": "posters/kettlebell-deadlift.jpg",
    "seconds": 4.0,
    "reviewed_by_coaches": false
@@ -1041,13 +1206,13 @@
    },
    "points": {
     "en": [
-     "Stand beside the ladder, knees soft",
+     "Stand beside the ladder, facing along it, knees soft",
      "Step both feet into the square one after the other",
      "Step both feet out to the far side, then into the next square",
      "Tap quickly on the balls of the feet, eyes forward"
     ],
     "zh": [
-     "面对绳梯，站在一侧，膝微屈",
+     "站在绳梯一侧，面朝绳梯前进方向，膝微屈",
      "两只脚先后进入格内（内内）",
      "再先后出到格外（外外），然后进入下一格",
      "前脚掌快速点地，沿绳梯前进，目视前方"
@@ -1055,12 +1220,18 @@
    },
    "sources": [
     {
-     "url": "https://www.orthobethesda.com/wp-content/uploads/2020/05/agility-ladder.pdf",
-     "read": "excerpt",
+     "url": "https://www.nike.com/a/agility-ladder-drills",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://www.orthobethesda.com/uploads/2020/05/agility-ladder.pdf",
+     "read": "page",
      "covers": "move"
     }
    ],
    "clip": "clips/ladder-in-in-out-out.mp4",
+   "gif": "gifs/ladder-in-in-out-out.gif",
    "poster": "posters/ladder-in-in-out-out.jpg",
    "seconds": 3.12,
    "reviewed_by_coaches": false
@@ -1087,17 +1258,23 @@
    },
    "sources": [
     {
-     "url": "https://www.orthobethesda.com/wp-content/uploads/2020/05/agility-ladder.pdf",
-     "read": "excerpt",
-     "covers": "parent"
+     "url": "https://www.orthobethesda.com/uploads/2020/05/agility-ladder.pdf",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://brianmac.co.uk/agility.htm",
+     "read": "page",
+     "covers": "move"
     },
     {
      "url": "https://www.nike.com/a/agility-ladder-drills",
-     "read": "excerpt",
+     "read": "page",
      "covers": "parent"
     }
    ],
    "clip": "clips/ladder-one-foot-in.mp4",
+   "gif": "gifs/ladder-one-foot-in.gif",
    "poster": "posters/ladder-one-foot-in.jpg",
    "seconds": 1.2,
    "reviewed_by_coaches": false
@@ -1126,17 +1303,23 @@
    },
    "sources": [
     {
-     "url": "https://www.acefitness.org/education-and-resources/lifestyle/exercise-library/172/multidirectional-ladder-drill",
-     "read": "excerpt",
+     "url": "https://www.orthobethesda.com/uploads/2020/05/agility-ladder.pdf",
+     "read": "page",
      "covers": "move"
     },
     {
      "url": "https://www.49ers.com/news/fitness-corner-agility-ladder-drills-549294",
-     "read": "excerpt",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://brianmac.co.uk/agility.htm",
+     "read": "page",
      "covers": "move"
     }
    ],
    "clip": "clips/ladder-two-feet-in.mp4",
+   "gif": "gifs/ladder-two-feet-in.gif",
    "poster": "posters/ladder-two-feet-in.jpg",
    "seconds": 2.4,
    "reviewed_by_coaches": false
@@ -1163,17 +1346,23 @@
    },
    "sources": [
     {
-     "url": "https://live-ucalgary.ucalgary.ca/shred-injuries/all-sports/basketball/single-leg-hops-over-line-side-side",
-     "read": "excerpt",
-     "covers": "parent"
+     "url": "https://www.healthlinkbc.ca/healthwise/preventing-acl-injuries",
+     "read": "page",
+     "covers": "move"
     },
     {
-     "url": "https://us.humankinetics.com/blogs/excerpt/three-drills-to-teach-players-how-to-land-after-jumping",
-     "read": "excerpt",
-     "covers": "parent"
+     "url": "https://www.hss.edu/health-library/conditions-and-treatments/acl-injury-prevention-stay-off-sidelines",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://dt5602vnjxv0c.cloudfront.net/portals/7728/docs/competitive%20program/player%20fitness%20and%20training%20docs/florida%20elite%20injury%20prevention%20program%202019_2020.pdf",
+     "read": "page",
+     "covers": "move"
     }
    ],
    "clip": "clips/lateral-line-hop.mp4",
+   "gif": "gifs/lateral-line-hop.gif",
    "poster": "posters/lateral-line-hop.jpg",
    "seconds": 2.64,
    "reviewed_by_coaches": false
@@ -1187,7 +1376,7 @@
    "points": {
     "en": [
      "Stand tall with feet hip-width apart, hands at the chest.",
-     "Step one foot out to the side, sit the hips back, bending the stepping leg while the other stays straight.",
+     "Take a big step out to the side, sit the hips back, bending the stepping leg while the other stays straight.",
      "Both toes point forward and the bent knee tracks over the toes.",
      "Push off the stepping leg to return to standing. Main errors: rounding the back, toes turning out, knee caving in."
     ],
@@ -1200,12 +1389,18 @@
    },
    "sources": [
     {
-     "url": "https://www.acefitness.org/resources/everyone/blog/6971/5-lunge-variations-for-leaner-legs/",
-     "read": "excerpt",
+     "url": "https://ucalgary.ca/shred-injuries/all-sports/soccer/lateral-lunges",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://www.nike.com/a/the-perfect-lateral-lunge",
+     "read": "page",
      "covers": "move"
     }
    ],
    "clip": "clips/lateral-lunge.mp4",
+   "gif": "gifs/lateral-lunge.gif",
    "poster": "posters/lateral-lunge.jpg",
    "seconds": 6.4,
    "reviewed_by_coaches": false
@@ -1234,17 +1429,23 @@
    },
    "sources": [
     {
-     "url": "https://www.acefitness.org/resources/everyone/exercise-library/181/lateral-shuffles/",
+     "url": "https://www.ucalgary.ca/shred-injuries/all-sports/volleyball/side-shuffles",
      "read": "page",
      "covers": "move"
     },
     {
-     "url": "https://www.ucalgary.ca/shred-injuries/all-sports/volleyball/side-shuffles",
-     "read": "excerpt",
+     "url": "https://www.medstarhealth.org/-/media/project/mho/medstar/services/pdf/dynamic-warmup-agility-progression-2016.pdf",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://blog.voltathletics.com/home/2018/11/5/ltad-part-4-see-jack-zig-and-zag",
+     "read": "page",
      "covers": "move"
     }
    ],
    "clip": "clips/lateral-shuffle.mp4",
+   "gif": "gifs/lateral-shuffle.gif",
    "poster": "posters/lateral-shuffle.jpg",
    "seconds": 5.2,
    "reviewed_by_coaches": false
@@ -1259,24 +1460,30 @@
     "en": [
      "Choose a low box below your jump height and stand a few centimetres from it",
      "Sit the hips back slightly, swing the arms, jump onto the box with both feet",
-     "Extend ankles, knees and hips fully, landing softly with feet flat on the box",
+     "Extend ankles, knees and hips at take-off; land softly on the whole foot with knees bent",
      "Stand tall, then step down rather than jump; do not lock the knees"
     ],
     "zh": [
      "选低箱，比自己的纵跳低，站在箱前几厘米",
      "髋向后，微蹲，手臂前摆，双脚起跳上箱",
-     "脚踝膝髋完全伸直，双脚同时轻轻落箱，全脚掌着箱",
+     "起跳时踝膝髋充分伸展；落箱时屈膝缓冲，双脚同时轻轻全脚掌着箱",
      "站稳后走下来，不要跳下，膝盖不要锁死"
     ]
    },
    "sources": [
     {
-     "url": "https://www.acefitness.org/education-and-resources/lifestyle/exercise-library/115/box-jumps",
+     "url": "https://www.nasm.org/resource-center/exercise-library/box-jumps",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://app.achievable.me/study/cscs/learn/program-design-and-technique-for-plyometric-training-plyometric-drill-part-2",
      "read": "page",
      "covers": "move"
     }
    ],
    "clip": "clips/low-box-jump.mp4",
+   "gif": "gifs/low-box-jump.gif",
    "poster": "posters/low-box-jump.jpg",
    "seconds": 5.0,
    "reviewed_by_coaches": false
@@ -1298,22 +1505,23 @@
      "侧对弹力带固定点站立，双脚与肩同宽，双手握带拉到胸前。",
      "收紧腹部，双臂向正前方推直，躯干保持不转动，停1到2秒。",
      "慢慢收回胸前，整个过程肩膀和髋部保持朝前。",
-     "常见错误：腰部拱起，躯干被带拉着转，阻力过大。"
+     "常见错误：腰部过度反弓，躯干被带拉着转，阻力过大。"
     ]
    },
    "sources": [
     {
      "url": "https://www.sussex.ac.uk/sport/documents/anti-rotations-pallof-press.pdf",
-     "read": "excerpt",
+     "read": "page",
      "covers": "move"
     },
     {
-     "url": "https://sport.herts.ac.uk/news-exercise-of-the-month-1297",
-     "read": "excerpt",
+     "url": "https://performanceherts.co.uk/news-exercise-of-the-month-1297",
+     "read": "page",
      "covers": "move"
     }
    ],
    "clip": "clips/pallof-press.mp4",
+   "gif": "gifs/pallof-press.gif",
    "poster": "posters/pallof-press.jpg",
    "seconds": 4.6,
    "reviewed_by_coaches": false
@@ -1340,17 +1548,23 @@
    },
    "sources": [
     {
-     "url": "https://www.nasm.org/resource-center/blog/training/the-plank-coaching-progressions-and-variations-for-every-client",
-     "read": "excerpt",
+     "url": "https://www.uclahealth.org/programs/sports-performance/resources/stay-home-resources/movement-series/core-and-abs-exercise-technique",
+     "read": "page",
      "covers": "move"
     },
     {
-     "url": "https://www.nasm.org/resource-center/exercise-library/plank",
+     "url": "https://www.onepeloton.com/blog/shoulder-taps",
      "read": "page",
-     "covers": "parent"
+     "covers": "move"
+    },
+    {
+     "url": "https://www.nasm.org/resource-center/blog/training/the-plank-coaching-progressions-and-variations-for-every-client",
+     "read": "page",
+     "covers": "move"
     }
    ],
    "clip": "clips/plank-shoulder-tap.mp4",
+   "gif": "gifs/plank-shoulder-tap.gif",
    "poster": "posters/plank-shoulder-tap.jpg",
    "seconds": 4.0,
    "reviewed_by_coaches": false
@@ -1364,25 +1578,31 @@
    "points": {
     "en": [
      "Start at the middle cone in an athletic stance",
-     "Run 5 yards to one side, touch the line, turn",
+     "Run 5 yards to one side, touch the line with one hand, turn",
      "Run 10 yards the other way, touch and turn",
      "Sprint the last 5 yards through the middle, staying low at each turn"
     ],
     "zh": [
      "从中间锥桶开始，双脚与肩同宽，运动姿势",
-     "向一侧跑5码，一只手触地或过线，转身",
+     "向一侧跑5码，一只手触线，转身",
      "向另一侧跑10码，转身再触线",
      "最后回到中间5码冲线，转身时降低重心"
     ]
    },
    "sources": [
     {
-     "url": "https://dxpprod.nsca.com/education/articles/kinetic-select/assessing-agility-using-the-t-test-5-10-5-shuttle-and-illinois-test/",
-     "read": "excerpt",
+     "url": "https://www.topendsports.com/testing/tests/shuttle-20yard.htm",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://www.scienceforsport.com/pro-agility-5-10-5-test/",
+     "read": "page",
      "covers": "move"
     }
    ],
    "clip": "clips/pro-agility-shuttle.mp4",
+   "gif": "gifs/pro-agility-shuttle.gif",
    "poster": "posters/pro-agility-shuttle.jpg",
    "seconds": 6.0,
    "reviewed_by_coaches": false
@@ -1415,6 +1635,7 @@
     }
    ],
    "clip": "clips/pull-up.mp4",
+   "gif": "gifs/pull-up.gif",
    "poster": "posters/pull-up.jpg",
    "seconds": 4.0,
    "reviewed_by_coaches": false
@@ -1436,7 +1657,7 @@
      "双手撑地，略宽于肩，双脚并拢或与髋同宽，身体成一条直线。",
      "收紧腹部和臀部，肘部弯曲约45度，胸口降到接近地面。",
      "头、背、脚跟保持一线。",
-     "撑起时肘部不锁死。常见错误：髋部塌下，肘部外翻，动作不完整。"
+     "撑起时肘部不锁死。常见错误：髋部塌下，肘部张得太开，动作不完整。"
     ]
    },
    "sources": [
@@ -1447,6 +1668,7 @@
     }
    ],
    "clip": "clips/push-up.mp4",
+   "gif": "gifs/push-up.gif",
    "poster": "posters/push-up.jpg",
    "seconds": 3.4,
    "reviewed_by_coaches": false
@@ -1473,17 +1695,18 @@
    },
    "sources": [
     {
-     "url": "https://www.nasm.org/resource-center/blog/training/functional-strength-training",
-     "read": "excerpt",
+     "url": "https://passport.world.rugby/injury-prevention-and-risk-management/activate/under-15-age-13-15-years/level-4/part-c/",
+     "read": "page",
      "covers": "move"
     },
     {
-     "url": "https://www.acefitness.org/resources/everyone/blog/6971/5-lunge-variations-for-leaner-legs/",
-     "read": "excerpt",
-     "covers": "parent"
+     "url": "https://www.hingehealth.com/resources/articles/reverse-lunges",
+     "read": "page",
+     "covers": "move"
     }
    ],
    "clip": "clips/reverse-lunge.mp4",
+   "gif": "gifs/reverse-lunge.gif",
    "poster": "posters/reverse-lunge.jpg",
    "seconds": 6.4,
    "reviewed_by_coaches": false
@@ -1502,7 +1725,7 @@
      "Main errors: hips sagging, body rolling forward or back, elbow not under the shoulder."
     ],
     "zh": [
-     "侧卧，前臂撑地，肘在肩膀正下方，双腿伸直，脚前后错开更稳。",
+     "侧卧，前臂撑地，肘在肩膀正下方，双腿伸直，双脚叠放，或前后错开更稳。",
      "抬起髋部，使头、肩、髋、脚成一条直线，肩膀下沉。",
      "骨盆不向前或向后转动，不下沉，保持15到30秒后换边。",
      "常见错误：髋部下沉，身体前后转动，肘位置偏离肩膀。"
@@ -1513,9 +1736,20 @@
      "url": "https://www.nasm.org/resource-center/exercise-library/side-plank",
      "read": "page",
      "covers": "move"
+    },
+    {
+     "url": "https://ucalgary.ca/shred-injuries/all-sports/soccer/side-plank",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://www.chop.edu/sites/default/files/2024-10/Ready-Set-Prevent-Ortho-ACL_0.pdf",
+     "read": "page",
+     "covers": "move"
     }
    ],
    "clip": "clips/side-plank.mp4",
+   "gif": "gifs/side-plank.gif",
    "poster": "posters/side-plank.jpg",
    "seconds": 5.6,
    "reviewed_by_coaches": false
@@ -1537,17 +1771,23 @@
      "仰卧，双脚平放，抬起一条腿，大腿抱向胸口再伸直，与另一侧大腿平行。",
      "收紧腹部，用支撑脚跟压地，挤压臀部抬髋到肩、髋、膝成一线。",
      "骨盆保持水平不转动，髋不抬太高，慢慢放下。",
-     "常见错误：骨盆向一侧下沉，腰部拱起，放下时直接掉下。"
+     "常见错误：骨盆向一侧下沉，腰部过度反弓，放下时直接掉下。"
     ]
    },
    "sources": [
     {
-     "url": "https://www.acefitness.org/resources/everyone/exercise-library/145/glute-bridge-single-leg-progression/",
+     "url": "https://www.puregym.com/exercises/glutes/glute-bridge/single-leg-glute-bridges/",
      "read": "page",
      "covers": "move"
+    },
+    {
+     "url": "https://www.chop.edu/sites/default/files/2024-10/Ready-Set-Prevent-Ortho-ACL_0.pdf",
+     "read": "page",
+     "covers": "parent"
     }
    ],
    "clip": "clips/single-leg-glute-bridge.mp4",
+   "gif": "gifs/single-leg-glute-bridge.gif",
    "poster": "posters/single-leg-glute-bridge.jpg",
    "seconds": 4.4,
    "reviewed_by_coaches": false
@@ -1574,17 +1814,18 @@
    },
    "sources": [
     {
-     "url": "https://www.nifs.org/blog/topic/drills",
-     "read": "excerpt",
-     "covers": "parent"
+     "url": "https://theprehabguys.com/vimeo-video/single-leg-pogos/",
+     "read": "page",
+     "covers": "move"
     },
     {
-     "url": "https://ucalgary.ca/shred-injuries/all-sports/ice-hockey/single-leg-hops",
+     "url": "https://app.achievable.me/study/cscs/learn/program-design-and-technique-for-plyometric-training-plyometric-drills-part-1",
      "read": "page",
-     "covers": "parent"
+     "covers": "move"
     }
    ],
    "clip": "clips/single-leg-pogo-jump.mp4",
+   "gif": "gifs/single-leg-pogo-jump.gif",
    "poster": "posters/single-leg-pogo-jump.jpg",
    "seconds": 2.52,
    "reviewed_by_coaches": false
@@ -1597,13 +1838,13 @@
    },
    "points": {
     "en": [
-     "Stand tall with feet hip-width apart, eyes forward, arms by the sides or out to the sides for balance.",
+     "Stand tall with feet hip-width apart, eyes forward, hands on the hips, by the sides or out to the sides for balance.",
      "Shift weight onto one leg and lift the other foot a fist-height off the floor; keep the standing knee slightly bent, not locked.",
      "Keep the pelvis level and the trunk upright, not leaning to the standing side; hold 10 to 30 seconds, then switch.",
      "Main errors: standing knee collapsing inward or locking, or resting the lifted foot on the standing leg for support."
     ],
     "zh": [
-     "双脚与髋同宽站直，目视前方，双臂自然下垂或侧平举帮助平衡。",
+     "双脚与髋同宽站直，目视前方，双手叉腰、自然下垂，或侧平举帮助平衡。",
      "重心移到一条腿，另一脚抬离地面约一拳高，支撑腿膝盖微屈不锁死。",
      "骨盆保持水平，身体不向支撑腿一侧倾倒，保持10到30秒后换腿。",
      "常见错误：支撑腿膝盖内扣或锁死，抬起的腿靠在另一条腿上借力。"
@@ -1611,17 +1852,23 @@
    },
    "sources": [
     {
-     "url": "https://www.med.umich.edu/1libr/PMR/BalanceExercises/StaticStanding_SingleLeg.pdf",
-     "read": "excerpt",
+     "url": "https://www.health.nsw.gov.au/heal/schools/Documents/static-balance.pdf",
+     "read": "page",
      "covers": "move"
     },
     {
-     "url": "https://health.clevelandclinic.org/worried-about-falling-try-these-exercises-to-improve-your-balance",
-     "read": "excerpt",
+     "url": "https://www.nshealth.ca/sites/default/files/documents/2609.pdf",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://ucalgary.ca/shred-injuries/all-sports/field-hockey/single-leg-balance",
+     "read": "page",
      "covers": "move"
     }
    ],
    "clip": "clips/single-leg-stand.mp4",
+   "gif": "gifs/single-leg-stand.gif",
    "poster": "posters/single-leg-stand.jpg",
    "seconds": 7.2,
    "reviewed_by_coaches": false
@@ -1636,24 +1883,35 @@
     "en": [
      "Stand on one foot, trunk leaning slightly forward, opposite arm swinging in",
      "Push off that foot and bound sideways and slightly forward",
-     "Land on the other foot with a soft knee, trailing foot off the ground",
+     "Land on the other foot with a soft knee, hips facing forward, free foot off the ground",
      "Hold for a moment, then bound the other way, knee not caving in"
     ],
     "zh": [
      "单脚站立，躯干微前倾，对侧手摆向前",
      "用站立脚蹬地，向侧面斜前方跳远",
-     "用对侧脚落地，膝盖微屈，另一脚在身后离地",
-     "停稳一两秒，再向另一侧跳，膝盖不要内扣"
+     "用对侧脚落地，膝盖微屈，髋朝前，另一脚离地",
+     "停稳片刻，再向另一侧跳，膝盖不要内扣"
     ]
    },
    "sources": [
     {
+     "url": "https://tcomn.com/wp-content/uploads/2024/08/FIFA-11-Football.pdf",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://ucalgary.ca/shred-injuries/all-sports/soccer/skate-jumps",
+     "read": "page",
+     "covers": "move"
+    },
+    {
      "url": "https://experiencelife.lifetime.life/article/the-skater-jump/",
-     "read": "excerpt",
+     "read": "page",
      "covers": "move"
     }
    ],
    "clip": "clips/skater-bound.mp4",
+   "gif": "gifs/skater-bound.gif",
    "poster": "posters/skater-bound.jpg",
    "seconds": 4.2,
    "reviewed_by_coaches": false
@@ -1680,12 +1938,23 @@
    },
    "sources": [
     {
-     "url": "https://brianmac.co.uk/legplymo.htm",
-     "read": "excerpt",
-     "covers": "parent"
+     "url": "https://www.chop.edu/sites/default/files/2024-10/Ready-Set-Prevent-Ortho-ACL_0.pdf",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://app.achievable.me/study/cscs/learn/program-design-and-technique-for-plyometric-training-plyometric-drills-part-1",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://dt5602vnjxv0c.cloudfront.net/portals/7728/docs/competitive%20program/player%20fitness%20and%20training%20docs/florida%20elite%20injury%20prevention%20program%202019_2020.pdf",
+     "read": "page",
+     "covers": "move"
     }
    ],
    "clip": "clips/split-jump.mp4",
+   "gif": "gifs/split-jump.gif",
    "poster": "posters/split-jump.jpg",
    "seconds": 2.88,
    "reviewed_by_coaches": false
@@ -1699,7 +1968,7 @@
    "points": {
     "en": [
      "Take a big step so feet are front and back, front foot flat, back heel lifted, trunk upright.",
-     "Bend both knees together so the back knee lowers toward the floor; front knee tracks over the toes.",
+     "Bend both knees together so the back knee lowers toward the floor; front knee points over the toes and does not travel far past them.",
      "Lower until the front thigh is near horizontal, trunk staying upright.",
      "Press through the front foot to stand, feet staying in place. Main errors: front knee caving in, leaning forward, stride too short."
     ],
@@ -1712,17 +1981,18 @@
    },
    "sources": [
     {
-     "url": "https://www.acefitness.org/resources/everyone/blog/6971/5-lunge-variations-for-leaner-legs/",
-     "read": "excerpt",
-     "covers": "parent"
+     "url": "https://www.sussex.ac.uk/webteam/gateway/file.php?name=1-split-squat.pdf&site=79",
+     "read": "page",
+     "covers": "move"
     },
     {
-     "url": "https://www.nasm.org/resource-center/exercise-library/bulgarian-split-squat",
+     "url": "https://www.hingehealth.com/resources/articles/split-squat",
      "read": "page",
-     "covers": "parent"
+     "covers": "move"
     }
    ],
    "clip": "clips/split-squat.mp4",
+   "gif": "gifs/split-squat.gif",
    "poster": "posters/split-squat.jpg",
    "seconds": 4.0,
    "reviewed_by_coaches": false
@@ -1749,17 +2019,23 @@
    },
    "sources": [
     {
-     "url": "https://athleticsweekly.com/performance/training-cat/coaching/sprint-start-tips-2978/",
-     "read": "excerpt",
+     "url": "https://www.sussex.ac.uk/webteam/gateway/file.php?name=falling-start-ball-release.pdf&site=79",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://simplifaster.com/articles/the-standing-start-and-training-for-a-fast-40-yard-dash/",
+     "read": "page",
      "covers": "parent"
     },
     {
-     "url": "https://dxpprod.nsca.com/education/articles/kinetic-select/sprinting-mechanics-and-technique/",
-     "read": "excerpt",
+     "url": "https://us.humankinetics.com/blogs/excerpt/here-s-how-to-run-a-faster-40-yard-dash",
+     "read": "page",
      "covers": "parent"
     }
    ],
    "clip": "clips/split-stance-start.mp4",
+   "gif": "gifs/split-stance-start.gif",
    "poster": "posters/split-stance-start.jpg",
    "seconds": 3.1,
    "reviewed_by_coaches": false
@@ -1774,29 +2050,35 @@
     "en": [
      "Sprint forward and lower the centre of gravity before the mark",
      "Shorten the last steps, sit the hips back and bend the knees",
-     "Brake with both feet planted slightly wider than the hips",
+     "Brake with both feet, together or one after the other, in front of the body and slightly wider than the hips",
      "Settle with knees over the toes, not caving in"
     ],
     "zh": [
      "全速向前跑，到标记前开始降低重心",
      "最后几步变短，髋向后坐，膝盖弯曲",
-     "双脚同时或前后落地制动，脚在身体前方稍宽于髋",
+     "双脚同时或前后落地制动，脚在身体前方，稍宽于髋",
      "身体稳定后站稳，膝盖对准脚尖，不要内扣"
     ]
    },
    "sources": [
     {
-     "url": "https://skydmagazine.com/2018/06/teaching-cutting-technique-part-3-change-of-direction/",
-     "read": "excerpt",
-     "covers": "parent"
+     "url": "https://blog.voltathletics.com/home/2018/11/5/ltad-part-4-see-jack-zig-and-zag",
+     "read": "page",
+     "covers": "move"
     },
     {
-     "url": "https://us.humankinetics.com/blogs/excerpt/top-soccer-coach-teaches-agility-essentials",
-     "read": "excerpt",
+     "url": "https://www.ucalgary.ca/shred-injuries/all-sports/basketball/forward-run-progressing-speed",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://passport.world.rugby/conditioning-for-rugby/introduction-to-conditioning-youth/speed-and-agility/deceleration/",
+     "read": "page",
      "covers": "parent"
     }
    ],
    "clip": "clips/sprint-and-stop.mp4",
+   "gif": "gifs/sprint-and-stop.gif",
    "poster": "posters/sprint-and-stop.jpg",
    "seconds": 3.2,
    "reviewed_by_coaches": false
@@ -1824,16 +2106,22 @@
    "sources": [
     {
      "url": "https://us.humankinetics.com/blogs/excerpt/maximum-muscular-power-high-speed-strength-test-protocol-squat-jump-static-vertical-jump",
-     "read": "excerpt",
+     "read": "page",
      "covers": "move"
     },
     {
-     "url": "https://www.acefitness.org/education-and-resources/lifestyle/exercise-library/115/box-jumps",
+     "url": "https://www.chop.edu/sites/default/files/2024-10/Ready-Set-Prevent-Ortho-ACL_0.pdf",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://ucalgary.ca/shred-injuries/all-sports/basketball/squat-jumps",
      "read": "page",
      "covers": "move"
     }
    ],
    "clip": "clips/squat-jump.mp4",
+   "gif": "gifs/squat-jump.gif",
    "poster": "posters/squat-jump.jpg",
    "seconds": 4.32,
    "reviewed_by_coaches": false
@@ -1860,12 +2148,23 @@
    },
    "sources": [
     {
-     "url": "https://us.humankinetics.com/blogs/excerpt/standing-long-jump-technique",
-     "read": "excerpt",
+     "url": "https://specialolympicswisconsin.org/wp-content/uploads/2024/10/Athletics-Coaching-Long-Jump.pdf",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://sportnz.org.nz/media/2048/fundamental-movement-jumping.pdf",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://www.athleticsireland.ie/wp-content/uploads/2025/09/Run-Jump-Throw-Series-All-Notes_compressed.pdf",
+     "read": "page",
      "covers": "move"
     }
    ],
    "clip": "clips/standing-broad-jump.mp4",
+   "gif": "gifs/standing-broad-jump.gif",
    "poster": "posters/standing-broad-jump.jpg",
    "seconds": 3.4,
    "reviewed_by_coaches": false
@@ -1879,25 +2178,36 @@
    "points": {
     "en": [
      "Stand on one leg with the standing knee slightly bent and the other toe hovering above the floor.",
-     "Reach the free foot along different directions, such as forward, diagonal, side and back, as far as you can control.",
+     "Reach the free foot along different directions, such as forward, diagonal, side and back, as far as you can control, and touch the floor lightly.",
      "Return to the center after each reach; the standing foot stays planted and the pelvis level.",
      "Main errors: putting weight on the reaching foot, standing heel lifting, trunk twisting too much."
     ],
     "zh": [
      "单腿站立，支撑腿膝盖微屈，另一只脚尖悬在地面上方。",
-     "用自由脚尖沿前、前外、侧、后外、后等不同方向轻划地面，尽量够远。",
+     "用自由脚向前、前外、侧、后外、后等不同方向伸出，在能控制住的最远处用脚尖轻点地面。",
      "每次够到后回到中间，支撑脚全程不移位，骨盆保持水平。",
      "常见错误：自由脚踩地承重，支撑脚脚跟离地，躯干过度扭转。"
     ]
    },
    "sources": [
     {
-     "url": "https://www.med.umich.edu/1libr/PMR/BalanceExercises/StaticStanding_SingleLeg.pdf",
-     "read": "excerpt",
-     "covers": "parent"
+     "url": "https://us.humankinetics.com/blogs/excerpt/measure-balance-and-stability",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC164384",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://us.physitrack.com/home-exercise-video/sl-star-excursion-%25284-points%2529",
+     "read": "page",
+     "covers": "move"
     }
    ],
    "clip": "clips/star-excursion-reach.mp4",
+   "gif": "gifs/star-excursion-reach.gif",
    "poster": "posters/star-excursion-reach.jpg",
    "seconds": 10.5,
    "reviewed_by_coaches": false
@@ -1906,7 +2216,7 @@
    "id": "step-up",
    "name": {
     "en": "Step Up",
-    "zh": "台阶踏上"
+    "zh": "登台阶"
    },
    "points": {
     "en": [
@@ -1924,12 +2234,18 @@
    },
    "sources": [
     {
-     "url": "https://www.acefitness.org/resources/everyone/exercise-library/28/step-up/",
+     "url": "https://www.puregym.com/exercises/glutes/step-ups/step-up/",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://www.sussex.ac.uk/webteam/gateway/file.php?name=7-step-ups.pdf&site=79",
      "read": "page",
      "covers": "move"
     }
    ],
    "clip": "clips/step-up.mp4",
+   "gif": "gifs/step-up.gif",
    "poster": "posters/step-up.jpg",
    "seconds": 4.4,
    "reviewed_by_coaches": false
@@ -1956,17 +2272,18 @@
    },
    "sources": [
     {
-     "url": "https://www.acefitness.org/resources/everyone/exercise-library/359/farmer-s-carry/",
+     "url": "https://nfpt.com/suitcase-carries-how-to-do/",
      "read": "page",
-     "covers": "parent"
+     "covers": "move"
     },
     {
      "url": "https://uk.gymshark.com/blog/article/guide-to-the-farmers-carry",
-     "read": "excerpt",
-     "covers": "parent"
+     "read": "page",
+     "covers": "move"
     }
    ],
    "clip": "clips/suitcase-carry.mp4",
+   "gif": "gifs/suitcase-carry.gif",
    "poster": "posters/suitcase-carry.jpg",
    "seconds": 4.0,
    "reviewed_by_coaches": false
@@ -1993,12 +2310,13 @@
    },
    "sources": [
     {
-     "url": "https://blog.nasm.org/three-awesome-row-exercise-variations",
-     "read": "excerpt",
+     "url": "https://www.sussex.ac.uk/webteam/gateway/file.php?name=inverted-row.pdf&site=79",
+     "read": "page",
      "covers": "move"
     }
    ],
    "clip": "clips/suspension-row.mp4",
+   "gif": "gifs/suspension-row.gif",
    "poster": "posters/suspension-row.jpg",
    "seconds": 3.8,
    "reviewed_by_coaches": false
@@ -2012,30 +2330,36 @@
    "points": {
     "en": [
      "Stand a step or two from the wall, feet shoulder-width apart, knees soft",
-     "Throw the tennis ball at the wall",
+     "Throw the tennis ball underarm at the wall",
      "Track the rebound with the eyes and reach out to catch",
      "Settle, then repeat and add distance gradually"
     ],
     "zh": [
      "站在墙前一两步，脚与肩同宽，膝微屈",
-     "用手或手腕把网球扔向墙",
+     "用手由下向上把网球抛向墙",
      "球弹回时眼睛跟着球，手伸出去接",
      "接稳后再扔，逐步加大距离"
     ]
    },
    "sources": [
     {
-     "url": "https://www.nhsggc.org.uk/kids/resources/ot-activityinformation-sheets/ball-skills",
-     "read": "excerpt",
-     "covers": "parent"
+     "url": "https://abuhb.nhs.wales/files/childrens-ot/ball-skills-general-advice-pdf/",
+     "read": "page",
+     "covers": "move"
     },
     {
-     "url": "https://www.littleleague.org/university/articles/backyard-tip-same-side-toss/",
-     "read": "excerpt",
-     "covers": "parent"
+     "url": "https://www.prosportsexperience.com/blog/2026/09/09/indoor-drills-young-athletes/",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://schools.wrdsb.ca/athome/learn/elementary-home/elementary-2/healthy-active-living/healthy-active-living-all-grades/skill-development/catching-skills-for-target-a-skill-tuesday/",
+     "read": "page",
+     "covers": "move"
     }
    ],
    "clip": "clips/wall-ball-catch.mp4",
+   "gif": "gifs/wall-ball-catch.gif",
    "poster": "posters/wall-ball-catch.jpg",
    "seconds": 3.2,
    "reviewed_by_coaches": false
@@ -2062,12 +2386,23 @@
    },
    "sources": [
     {
-     "url": "https://nsca.com/contentassets/79174a4ecd01444198cba1c516d9703b/coach-5.4.2-the-need-for-speed-improving-sprinting-performance-in-football-players.pdf",
-     "read": "excerpt",
+     "url": "https://brianmac.co.uk/sprints/sprintdrills.htm",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://www.nsca.com/contentassets/79174a4ecd01444198cba1c516d9703b/coach-5.4.2-the-need-for-speed-improving-sprinting-performance-in-football-players.pdf",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://us.humankinetics.com/blogs/excerpt/court-speed-potentiation-for-tennis-players",
+     "read": "page",
      "covers": "move"
     }
    ],
    "clip": "clips/wall-sprint-drill.mp4",
+   "gif": "gifs/wall-sprint-drill.gif",
    "poster": "posters/wall-sprint-drill.jpg",
    "seconds": 4.8,
    "reviewed_by_coaches": false
