@@ -45,6 +45,49 @@
    "reviewed_by_coaches": false
   },
   {
+   "id": "180-degree-cut",
+   "name": {
+    "en": "180-degree Cut",
+    "zh": "180°转身变向"
+   },
+   "points": {
+    "en": [
+     "Run toward the line, lowering the weight and shortening steps",
+     "Plant the outside foot hard, hips back, and turn 180 degrees",
+     "Take a low, strong first step back the other way",
+     "Knee over toes through the turn, not caving in"
+    ],
+    "zh": [
+     "向前跑，接近折返线时降低重心，步子变短",
+     "外侧脚用力踩地，髋后坐，转体180°",
+     "转身后第一步低而有力，向反方向加速",
+     "转身时膝盖对准脚尖，不内扣"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://www.ucalgary.ca/shred-injuries/all-sports/rugby/shuttle-run-outside-foot-direction-change",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://passport.world.rugby/conditioning-for-rugby/advanced-conditioning-for-female-rugby-players/speed-and-agility/agility/designing-agility-training-programs-for-female-youth-players/",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://skydmagazine.com/2018/06/teaching-cutting-technique-part-3-change-of-direction/",
+     "read": "page",
+     "covers": "move"
+    }
+   ],
+   "clip": "clips/180-degree-cut.mp4",
+   "gif": "gifs/180-degree-cut.gif",
+   "poster": "posters/180-degree-cut.jpg",
+   "seconds": 4.2,
+   "reviewed_by_coaches": false
+  },
+  {
    "id": "20-m-acceleration",
    "name": {
     "en": "20 m Acceleration",
@@ -455,6 +498,49 @@
    "reviewed_by_coaches": false
   },
   {
+   "id": "auditory-signal-start",
+   "name": {
+    "en": "Auditory Signal Start",
+    "zh": "听口令启动"
+   },
+   "points": {
+    "en": [
+     "Athletic stance, feet shoulder-width apart, knees bent, relaxed",
+     "Listen closely and do not move early",
+     "On the call, push out immediately with a low, strong first step",
+     "Rise after a few steps"
+    ],
+    "zh": [
+     "运动姿势，脚与肩同宽，膝微屈，身体放松",
+     "专心听口令，不要提前动",
+     "听到口令立刻向前蹬出，第一步低而有力",
+     "冲出几步后再抬起身体"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://coachathletics.com.au/sprints-sessions",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://www.nfl.com/news/football-speed-developing-first-step-quickness-0ap3000000438263",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://www.thenational.academy/teachers/programmes/physical-education-secondary-ks4-gcse-ocr/units/non-examined-assessment-athletics-practical/lessons/sprint-training",
+     "read": "page",
+     "covers": "parent"
+    }
+   ],
+   "clip": "clips/auditory-signal-start.mp4",
+   "gif": "gifs/auditory-signal-start.gif",
+   "poster": "posters/auditory-signal-start.jpg",
+   "seconds": 2.9,
+   "reviewed_by_coaches": false
+  },
+  {
    "id": "backpedal",
    "name": {
     "en": "Backpedal",
@@ -498,6 +584,49 @@
    "reviewed_by_coaches": false
   },
   {
+   "id": "backpedal-to-sprint",
+   "name": {
+    "en": "Backpedal to Sprint",
+    "zh": "后退跑转身加速"
+   },
+   "points": {
+    "en": [
+     "Backpedal low with short, quick steps",
+     "On the signal or mark, open the hips quickly to the side you turn to and bring the feet round",
+     "Lean forward after turning and push hard on the first step",
+     "Turn the head first and keep the steps smooth, not standing up"
+    ],
+    "zh": [
+     "先做后退跑，姿势低，步子小而快",
+     "听口令或到标记，髋部快速向转身一侧打开，双脚跟着转过来",
+     "转身后身体向前倾，第一步用力蹬地",
+     "转身时头先转，脚步连贯，不要站直"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://simplifaster.com/articles/backpedal-training-athletic-performance/",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://blog.voltathletics.com/home/2018/11/5/ltad-part-4-see-jack-zig-and-zag",
+     "read": "page",
+     "covers": "parent"
+    },
+    {
+     "url": "https://www.nsca.com/contentassets/79174a4ecd01444198cba1c516d9703b/coach-5.4.2-the-need-for-speed-improving-sprinting-performance-in-football-players.pdf",
+     "read": "page",
+     "covers": "parent"
+    }
+   ],
+   "clip": "clips/backpedal-to-sprint.mp4",
+   "gif": "gifs/backpedal-to-sprint.gif",
+   "poster": "posters/backpedal-to-sprint.jpg",
+   "seconds": 3.0,
+   "reviewed_by_coaches": false
+  },
+  {
    "id": "ball-control-obstacle-course",
    "name": {
     "en": "Ball-control Obstacle Course",
@@ -538,6 +667,44 @@
    "gif": "gifs/ball-control-obstacle-course.gif",
    "poster": "posters/ball-control-obstacle-course.jpg",
    "seconds": 3.2,
+   "reviewed_by_coaches": false
+  },
+  {
+   "id": "ball-drop-sprint",
+   "name": {
+    "en": "Ball-drop Sprint",
+    "zh": "网球下落反应启动"
+   },
+   "points": {
+    "en": [
+     "A partner holds a tennis ball up at arm's length while you stand one step away from under it",
+     "When the ball drops, start at once to catch it",
+     "Take a low, strong first step with eyes on the ball",
+     "Catch it before it bounces twice and settle"
+    ],
+    "zh": [
+     "同伴手臂伸直举高网球，你站在球下方一步外",
+     "同伴松手让球落下，你立刻起动去接",
+     "第一步低而有力，眼看球",
+     "在球第二次落地前接住，接球后站稳"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://us.humankinetics.com/blogs/excerpt/court-speed-potentiation-for-tennis-players",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://www.sussex.ac.uk/webteam/gateway/file.php?name=falling-start-ball-release.pdf&site=79",
+     "read": "page",
+     "covers": "move"
+    }
+   ],
+   "clip": "clips/ball-drop-sprint.mp4",
+   "gif": "gifs/ball-drop-sprint.gif",
+   "poster": "posters/ball-drop-sprint.jpg",
+   "seconds": 3.0,
    "reviewed_by_coaches": false
   },
   {
@@ -1089,6 +1256,44 @@
    "gif": "gifs/carioca-step.gif",
    "poster": "posters/carioca-step.jpg",
    "seconds": 2.88,
+   "reviewed_by_coaches": false
+  },
+  {
+   "id": "choice-reaction-drill",
+   "name": {
+    "en": "Choice Reaction Drill",
+    "zh": "多信号选择反应"
+   },
+   "points": {
+    "en": [
+     "Athletic stance, eyes on the cue, ready for more than one response",
+     "Choose the matching move after seeing the cue, a direction or type of move",
+     "Take a low, strong first step without hesitating",
+     "Return to the start and wait for the next cue"
+    ],
+    "zh": [
+     "运动姿势，眼睛看信号，准备好两种以上的反应",
+     "看到信号后选择对应动作（方向或动作类型）",
+     "第一步低而有力，不要犹豫",
+     "做完动作回到起点，等下一个信号"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://www.nfl.com/news/football-speed-developing-first-step-quickness-0ap3000000438263",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://www.ucalgary.ca/shred-injuries/all-sports/rugby/partner-plant-cut",
+     "read": "page",
+     "covers": "parent"
+    }
+   ],
+   "clip": "clips/choice-reaction-drill.mp4",
+   "gif": "gifs/choice-reaction-drill.gif",
+   "poster": "posters/choice-reaction-drill.jpg",
+   "seconds": 6.4,
    "reviewed_by_coaches": false
   },
   {
@@ -3289,6 +3494,49 @@
    "reviewed_by_coaches": false
   },
   {
+   "id": "low-intensity-shuttle",
+   "name": {
+    "en": "Low-intensity Shuttle",
+    "zh": "低强度折返移动"
+   },
+   "points": {
+    "en": [
+     "Athletic stance, knees soft, low weight",
+     "Jog back and forth between two marks, lowering the weight and slowing before each mark",
+     "Plant the outside foot to turn, then jog away smoothly",
+     "Keep the pace low and steady, with relaxed movement"
+    ],
+    "zh": [
+     "运动姿势，膝微屈，重心低",
+     "在两个标记之间轻松慢跑往返，到标记前降低重心、减速",
+     "转身时外侧脚踩地，转身后平稳跑出",
+     "强度低，节奏稳定，动作不僵硬"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://ucalgary.ca/shred-injuries/all-sports/football/shuttle-runs",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://passport.world.rugby/conditioning-for-rugby/introduction-to-conditioning-youth/speed-and-agility/deceleration/",
+     "read": "page",
+     "covers": "parent"
+    },
+    {
+     "url": "https://passport.world.rugby/conditioning-for-rugby/introduction-to-conditioning-youth/speed-and-agility/practical-speed-drills/technique-training/",
+     "read": "page",
+     "covers": "parent"
+    }
+   ],
+   "clip": "clips/low-intensity-shuttle.mp4",
+   "gif": "gifs/low-intensity-shuttle.gif",
+   "poster": "posters/low-intensity-shuttle.jpg",
+   "seconds": 6.0,
+   "reviewed_by_coaches": false
+  },
+  {
    "id": "low-step-up-intervals",
    "name": {
     "en": "Low Step-up Intervals",
@@ -3590,6 +3838,49 @@
    "reviewed_by_coaches": false
   },
   {
+   "id": "multidirectional-intervals",
+   "name": {
+    "en": "Multidirectional Intervals",
+    "zh": "多方向移动间歇"
+   },
+   "points": {
+    "en": [
+     "Athletic stance, knees soft, low weight",
+     "Move forward, sideways and backward on cue with small quick steps",
+     "Lower the weight before each mark and plant the outside foot to turn",
+     "Walk to recover between bouts"
+    ],
+    "zh": [
+     "运动姿势，膝微屈，重心低",
+     "按指令向前、向侧、向后移动，脚步小而快",
+     "到标记前降低重心，转向时外侧脚踩地",
+     "休息时慢走，呼吸恢复"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://passport.world.rugby/conditioning-for-rugby/introduction-to-conditioning-children/rugby-conditioning-for-the-child/agility-development/",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://ucalgary.ca/shred-injuries/all-sports/basketball/forward-run-backward-zig-zag-side-shuffle",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://ucalgary.ca/shred-injuries/all-sports/rugby/shuttle-run-outside-foot-direction-change",
+     "read": "page",
+     "covers": "parent"
+    }
+   ],
+   "clip": "clips/multidirectional-intervals.mp4",
+   "gif": "gifs/multidirectional-intervals.gif",
+   "poster": "posters/multidirectional-intervals.jpg",
+   "seconds": 10.24,
+   "reviewed_by_coaches": false
+  },
+  {
    "id": "multidirectional-single-leg-hop",
    "name": {
     "en": "Multidirectional Single-leg Hop",
@@ -3752,6 +4043,44 @@
    "reviewed_by_coaches": false
   },
   {
+   "id": "one-on-one-agility",
+   "name": {
+    "en": "One-on-one Agility",
+    "zh": "一对一突破与防守"
+   },
+   "points": {
+    "en": [
+     "The defender faces the attacker in an athletic stance, knees bent, low weight",
+     "The defender watches the hips or trunk, not the feet",
+     "When the attacker cuts, the defender follows with shuffles or turns",
+     "Lower the weight at each change with short, quick steps"
+    ],
+    "zh": [
+     "防守者面对进攻者，运动姿势，膝微屈，重心低",
+     "防守者看对方髋部或躯干，不看脚",
+     "进攻者变向突破，防守者用滑步或转身跟随",
+     "每次变向降低重心，脚步小而快"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://web.uvic.ca/~thopper/tactic/Units/EliotCasey/Gametasks/gametask.html",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://footballaustralia.com.au/sites/ffa/files/2025-07/Session%20Plan%2010%20-%201v1%20Defending.pdf",
+     "read": "page",
+     "covers": "move"
+    }
+   ],
+   "clip": "clips/one-on-one-agility.mp4",
+   "gif": "gifs/one-on-one-agility.gif",
+   "poster": "posters/one-on-one-agility.jpg",
+   "seconds": 2.9,
+   "reviewed_by_coaches": false
+  },
+  {
    "id": "overhead-medicine-ball-throw",
    "name": {
     "en": "Overhead Medicine Ball Throw",
@@ -3830,6 +4159,49 @@
    "gif": "gifs/pallof-press.gif",
    "poster": "posters/pallof-press.jpg",
    "seconds": 4.6,
+   "reviewed_by_coaches": false
+  },
+  {
+   "id": "partner-chase-sprint",
+   "name": {
+    "en": "Partner Chase Sprint",
+    "zh": "双人追逐加速"
+   },
+   "points": {
+    "en": [
+     "One runner leads, the other stands a few steps behind in a ready stance",
+     "The leader sprints and the chaser accelerates after them",
+     "The chaser starts low and strong with a forward lean",
+     "Both run straight through the finish line and slow down without touching"
+    ],
+    "zh": [
+     "一人领先，一人在后几步，运动姿势",
+     "领先者起跑，追赶者跟着加速",
+     "追赶者低而有力起步，身体前倾",
+     "两人都直线冲过终点再减速，不要碰撞"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://www.nsca.com/contentassets/79174a4ecd01444198cba1c516d9703b/coach-5.4.2-the-need-for-speed-improving-sprinting-performance-in-football-players.pdf",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://schools.specialolympics.com.au/wp-content/uploads/2021/02/Warm-Up-Games_Card-Set.pdf",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://simplifaster.com/articles/sensory-cues-agility-training/",
+     "read": "page",
+     "covers": "move"
+    }
+   ],
+   "clip": "clips/partner-chase-sprint.mp4",
+   "gif": "gifs/partner-chase-sprint.gif",
+   "poster": "posters/partner-chase-sprint.jpg",
+   "seconds": 3.3,
    "reviewed_by_coaches": false
   },
   {
@@ -4304,6 +4676,87 @@
    "reviewed_by_coaches": false
   },
   {
+   "id": "reactive-colour-zone-drill",
+   "name": {
+    "en": "Reactive Colour-zone Drill",
+    "zh": "听颜色跑区域"
+   },
+   "points": {
+    "en": [
+     "Stand in the middle in an athletic stance with eyes on the cue",
+     "When a colour is called, sprint to that zone",
+     "Take a low, strong first step after reading the cue",
+     "Settle in the zone, return to the middle and wait for the next cue"
+    ],
+    "zh": [
+     "站在中间，运动姿势，眼睛看信号",
+     "教练喊颜色，你快速冲向对应颜色区域",
+     "第一步低而有力，看清再动",
+     "到区域后站稳，回到中间，再等下一个信号"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://www.fifatrainingcentre.com/en/practice/futsal/fitness/agility-speed-activation.php",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://simplifaster.com/articles/sensory-cues-agility-training/",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://www.nfl.com/news/football-speed-developing-first-step-quickness-0ap3000000438263",
+     "read": "page",
+     "covers": "move"
+    }
+   ],
+   "clip": "clips/reactive-colour-zone-drill.mp4",
+   "gif": "gifs/reactive-colour-zone-drill.gif",
+   "poster": "posters/reactive-colour-zone-drill.jpg",
+   "seconds": 6.6,
+   "reviewed_by_coaches": false
+  },
+  {
+   "id": "reactive-cutting",
+   "name": {
+    "en": "Reactive Cutting",
+    "zh": "看信号变向"
+   },
+   "points": {
+    "en": [
+     "Run forward with eyes on the coach's signal",
+     "On the signal lower the weight and plant the outside foot",
+     "Turn to the signalled direction with a low, strong first step",
+     "Knee over the toes and accelerate right after the turn"
+    ],
+    "zh": [
+     "向前跑，注意看教练的信号方向",
+     "看到信号后降低重心，外侧脚踩地",
+     "转向信号方向，第一步低而有力",
+     "膝盖对准脚尖，转向后立刻加速"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://www.ucalgary.ca/shred-injuries/all-sports/rugby/partner-plant-cut",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://passport.world.rugby/conditioning-for-rugby/advanced-conditioning-for-female-rugby-players/speed-and-agility/agility/designing-agility-training-programs-for-female-youth-players/",
+     "read": "page",
+     "covers": "move"
+    }
+   ],
+   "clip": "clips/reactive-cutting.mp4",
+   "gif": "gifs/reactive-cutting.gif",
+   "poster": "posters/reactive-cutting.jpg",
+   "seconds": 2.5,
+   "reviewed_by_coaches": false
+  },
+  {
    "id": "reactive-directional-jump",
    "name": {
     "en": "Reactive Directional Jump",
@@ -4385,6 +4838,92 @@
    "reviewed_by_coaches": false
   },
   {
+   "id": "reactive-mirror-drill",
+   "name": {
+    "en": "Reactive Mirror Drill",
+    "zh": "双人镜像灵敏"
+   },
+   "points": {
+    "en": [
+     "Face a partner in an athletic stance about two to three metres apart",
+     "The leader moves side to side and the follower mirrors as closely as possible",
+     "The follower watches the partner's trunk, not tricked by fakes",
+     "Use quick, short steps and stay low"
+    ],
+    "zh": [
+     "面对同伴，运动姿势，膝微屈，保持约两三米距离",
+     "领头者向左右移动，跟随者要尽量同步镜像",
+     "跟随者看对方躯干，不要被假动作骗",
+     "脚步快而小，保持低重心"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://ucalgary.ca/shred-injuries/all-sports/ringette/partner-mirroring",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://simplifaster.com/articles/sensory-cues-agility-training/",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://web.uvic.ca/~thopper/tactic/Units/EliotCasey/Gametasks/gametask.html",
+     "read": "page",
+     "covers": "parent"
+    }
+   ],
+   "clip": "clips/reactive-mirror-drill.mp4",
+   "gif": "gifs/reactive-mirror-drill.gif",
+   "poster": "posters/reactive-mirror-drill.jpg",
+   "seconds": 6.0,
+   "reviewed_by_coaches": false
+  },
+  {
+   "id": "reactive-movement-intervals",
+   "name": {
+    "en": "Reactive Movement Intervals",
+    "zh": "多方向反应间歇"
+   },
+   "points": {
+    "en": [
+     "Athletic stance, eyes on the cue",
+     "Move fast in the called direction",
+     "Low, strong first step, lowering the weight to turn",
+     "Walk to recover between bouts"
+    ],
+    "zh": [
+     "运动姿势，眼睛看信号",
+     "看到信号后向指定方向快速移动",
+     "第一步低而有力，转向时降低重心",
+     "休息段慢走，呼吸恢复"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://ucalgary.ca/shred-injuries/all-sports/rugby/partner-plant-cut",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://passport.world.rugby/conditioning-for-rugby/introduction-to-conditioning-children/rugby-conditioning-for-the-child/agility-development/",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://passport.world.rugby/conditioning-for-rugby/introduction-to-conditioning-youth/speed-and-agility/practical-speed-drills/technique-training/",
+     "read": "page",
+     "covers": "parent"
+    }
+   ],
+   "clip": "clips/reactive-movement-intervals.mp4",
+   "gif": "gifs/reactive-movement-intervals.gif",
+   "poster": "posters/reactive-movement-intervals.jpg",
+   "seconds": 8.04,
+   "reviewed_by_coaches": false
+  },
+  {
    "id": "reactive-rotational-throw",
    "name": {
     "en": "Reactive Rotational Throw",
@@ -4458,6 +4997,49 @@
    "gif": "gifs/reactive-single-leg-catch.gif",
    "poster": "posters/reactive-single-leg-catch.jpg",
    "seconds": 7.8,
+   "reviewed_by_coaches": false
+  },
+  {
+   "id": "reactive-y-drill",
+   "name": {
+    "en": "Reactive Y Drill",
+    "zh": "随机Y字变向"
+   },
+   "points": {
+    "en": [
+     "Start at the base of a Y-shaped layout in an athletic stance, eyes on the cue",
+     "Run up the stem of the Y and watch for the cue: left or right branch",
+     "Lower the weight at the fork and plant the outside foot to cut into that branch",
+     "Run to the end, return, and wait for the next cue"
+    ],
+    "zh": [
+     "站在Y字根部，运动姿势，眼睛看信号",
+     "沿Y字主干向前跑，看信号指向左还是右分支",
+     "到分叉处降低重心，外侧脚蹬地，转向该分支",
+     "跑到顶端再回来，等下一个信号"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://storre.stir.ac.uk/bitstream/1893/31184/1/sports-08-00051.pdf",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8198575",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://www.ucalgary.ca/shred-injuries/all-sports/rugby/partner-plant-cut",
+     "read": "page",
+     "covers": "parent"
+    }
+   ],
+   "clip": "clips/reactive-y-drill.mp4",
+   "gif": "gifs/reactive-y-drill.gif",
+   "poster": "posters/reactive-y-drill.jpg",
+   "seconds": 3.1,
    "reviewed_by_coaches": false
   },
   {
@@ -4582,6 +5164,49 @@
    "gif": "gifs/repeated-broad-jump.gif",
    "poster": "posters/repeated-broad-jump.jpg",
    "seconds": 3.6,
+   "reviewed_by_coaches": false
+  },
+  {
+   "id": "repeated-change-of-direction-intervals",
+   "name": {
+    "en": "Repeated Change-of-direction Intervals",
+    "zh": "重复变向间歇"
+   },
+   "points": {
+    "en": [
+     "Run, lower the weight and plant the outside foot",
+     "Turn to change direction with a low, strong first step",
+     "Knee over the toes, not caving in",
+     "Walk to recover between reps"
+    ],
+    "zh": [
+     "向前跑，降低重心，外侧脚踩地",
+     "转体变向，第一步低而有力",
+     "膝盖对准脚尖，不内扣",
+     "休息段慢走，呼吸恢复"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://ucalgary.ca/shred-injuries/all-sports/soccer/zig-zag-running",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://ucalgary.ca/shred-injuries/all-sports/rugby/shuttle-run-outside-foot-direction-change",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://passport.world.rugby/conditioning-for-rugby/introduction-to-conditioning-youth/speed-and-agility/practical-speed-drills/technique-training/",
+     "read": "page",
+     "covers": "parent"
+    }
+   ],
+   "clip": "clips/repeated-change-of-direction-intervals.mp4",
+   "gif": "gifs/repeated-change-of-direction-intervals.gif",
+   "poster": "posters/repeated-change-of-direction-intervals.jpg",
+   "seconds": 7.44,
    "reviewed_by_coaches": false
   },
   {
@@ -4790,6 +5415,44 @@
    "reviewed_by_coaches": false
   },
   {
+   "id": "repeated-sprint-training",
+   "name": {
+    "en": "Repeated Sprint Training",
+    "zh": "重复短距离冲刺"
+   },
+   "points": {
+    "en": [
+     "Start standing with a forward lean and low, strong first steps",
+     "Swing the arms big and opposite",
+     "Repeat the same form each sprint and run through the line before slowing",
+     "Walk back to the start and recover"
+    ],
+    "zh": [
+     "站姿起动，身体前倾，前几步低而有力",
+     "手臂大幅对侧摆动",
+     "每次冲刺都保持同样动作，冲过终点再减速",
+     "休息时走回起点，呼吸恢复"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4885628/",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://passport.world.rugby/conditioning-for-rugby/introduction-to-conditioning-youth/speed-and-agility/acceleration/",
+     "read": "page",
+     "covers": "parent"
+    }
+   ],
+   "clip": "clips/repeated-sprint-training.mp4",
+   "gif": "gifs/repeated-sprint-training.gif",
+   "poster": "posters/repeated-sprint-training.jpg",
+   "seconds": 9.84,
+   "reviewed_by_coaches": false
+  },
+  {
    "id": "reverse-lunge",
    "name": {
     "en": "Reverse Lunge",
@@ -4992,6 +5655,44 @@
    "gif": "gifs/short-lever-copenhagen-adduction.gif",
    "poster": "posters/short-lever-copenhagen-adduction.jpg",
    "seconds": 5.2,
+   "reviewed_by_coaches": false
+  },
+  {
+   "id": "short-running-intervals",
+   "name": {
+    "en": "Short Running Intervals",
+    "zh": "短时间跑步间歇"
+   },
+   "points": {
+    "en": [
+     "Run short bouts with a tall trunk and slight lean",
+     "Swing opposite arms, elbows about 90 degrees, feet landing under the body",
+     "Walk slowly to recover until breathing settles",
+     "Keep the same form on every rep"
+    ],
+    "zh": [
+     "以短距离或短时间快跑，躯干直立微前倾",
+     "手臂对侧摆动，肘约90°，脚落在身体下方",
+     "休息时慢走，呼吸恢复后再开始",
+     "每次都保持同样的动作质量"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3666892/",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://www.hss.edu/health-library/move-better/proper-running-form",
+     "read": "page",
+     "covers": "parent"
+    }
+   ],
+   "clip": "clips/short-running-intervals.mp4",
+   "gif": "gifs/short-running-intervals.gif",
+   "poster": "posters/short-running-intervals.jpg",
+   "seconds": 8.64,
    "reviewed_by_coaches": false
   },
   {
@@ -6068,6 +6769,39 @@
    "reviewed_by_coaches": false
   },
   {
+   "id": "t-drill",
+   "name": {
+    "en": "T Drill",
+    "zh": "T形跑"
+   },
+   "points": {
+    "en": [
+     "Cones in a T shape; start at the base and sprint to the top",
+     "Shuffle sideways to the left cone without crossing the feet",
+     "Shuffle to the right cone, then back to the middle",
+     "Backpedal to the start, staying low"
+    ],
+    "zh": [
+     "锥桶摆成T字，从底端起跑，向前冲到顶端",
+     "向侧滑步到左侧锥桶，不交叉脚",
+     "滑步到右侧锥桶，再回中间",
+     "最后后退跑回起点，保持低重心"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://www.topendsports.com/testing/tests/t-test.htm",
+     "read": "page",
+     "covers": "move"
+    }
+   ],
+   "clip": "clips/t-drill.mp4",
+   "gif": "gifs/t-drill.gif",
+   "poster": "posters/t-drill.jpg",
+   "seconds": 9.0,
+   "reviewed_by_coaches": false
+  },
+  {
    "id": "tandem-stance",
    "name": {
     "en": "Tandem Stance",
@@ -6303,6 +7037,92 @@
    "gif": "gifs/two-hand-toss-and-catch.gif",
    "poster": "posters/two-hand-toss-and-catch.jpg",
    "seconds": 2.4,
+   "reviewed_by_coaches": false
+  },
+  {
+   "id": "visual-cue-start",
+   "name": {
+    "en": "Visual Cue Start",
+    "zh": "视觉信号方向启动"
+   },
+   "points": {
+    "en": [
+     "Athletic stance with eyes on the cue, such as a light or hand signal",
+     "Stay relaxed and do not move early",
+     "Push out at once in the signalled direction",
+     "Take a low, strong first step, then rise after a few steps"
+    ],
+    "zh": [
+     "运动姿势，眼睛看信号（灯、手势等）",
+     "身体放松，不要提前动",
+     "看到信号后立刻向指定方向蹬出",
+     "第一步低而有力，冲出几步再抬起身体"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://simplifaster.com/articles/sensory-cues-agility-training/",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://www.nfl.com/news/football-speed-developing-first-step-quickness-0ap3000000438263",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://www.thenational.academy/teachers/programmes/physical-education-secondary-ks4-gcse-ocr/units/non-examined-assessment-athletics-practical/lessons/sprint-training",
+     "read": "page",
+     "covers": "parent"
+    }
+   ],
+   "clip": "clips/visual-cue-start.mp4",
+   "gif": "gifs/visual-cue-start.gif",
+   "poster": "posters/visual-cue-start.jpg",
+   "seconds": 2.7,
+   "reviewed_by_coaches": false
+  },
+  {
+   "id": "walk-jog-intervals",
+   "name": {
+    "en": "Walk-jog Intervals",
+    "zh": "快走与慢跑交替"
+   },
+   "points": {
+    "en": [
+     "Walk tall with arms swinging naturally and steady steps",
+     "Jog with light, short steps, feet landing under the body",
+     "Change gears smoothly without stopping",
+     "Breathe evenly at a conversational pace"
+    ],
+    "zh": [
+     "快走时身体挺直，手臂自然摆动，步子稳",
+     "慢跑时步子小而轻，脚落在身体下方",
+     "切换时不要突然停，速度逐渐变化",
+     "呼吸均匀，能说话的速度"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://www.active.com/running/Articles/How-to-Execute-a-Run-Walk-Program-Properly",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://experiencelife.lifetime.life/article/running-your-first-5k/",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://www.hss.edu/health-library/move-better/proper-running-form",
+     "read": "page",
+     "covers": "parent"
+    }
+   ],
+   "clip": "clips/walk-jog-intervals.mp4",
+   "gif": "gifs/walk-jog-intervals.gif",
+   "poster": "posters/walk-jog-intervals.jpg",
+   "seconds": 7.2,
    "reviewed_by_coaches": false
   },
   {
