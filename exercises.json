@@ -379,6 +379,49 @@
    "reviewed_by_coaches": false
   },
   {
+   "id": "aerobic-cycling",
+   "name": {
+    "en": "Aerobic Cycling",
+    "zh": "自行车有氧训练"
+   },
+   "points": {
+    "en": [
+     "Set the saddle so the knee is slightly bent at the bottom of the stroke",
+     "Lean slightly forward with a neutral back and a light grip on the bars",
+     "Keep the feet planted and the cadence steady",
+     "Do not grip tightly; keep the upper body relaxed"
+    ],
+    "zh": [
+     "座椅高度合适，脚踏到最低点时膝盖微屈",
+     "躯干稍前倾，背部保持中立，手轻握把手",
+     "双脚踩稳，转速稳定",
+     "不要紧握把手，上身放松"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://www.upmc.com/healthbeat/sports-medicine/proper-indoor-cycling-form",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://www.sharp.com/health-news/3-tips-for-safe-at-home-cycling",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://www.hss.edu/health-library/move-better/set-up-exercise-bike",
+     "read": "page",
+     "covers": "move"
+    }
+   ],
+   "clip": "clips/aerobic-cycling.mp4",
+   "gif": "gifs/aerobic-cycling.gif",
+   "poster": "posters/aerobic-cycling.jpg",
+   "seconds": 4.0,
+   "reviewed_by_coaches": false
+  },
+  {
    "id": "alternate-foot-rope-skip",
    "name": {
     "en": "Alternate-foot Rope Skip",
@@ -1022,6 +1065,49 @@
    "reviewed_by_coaches": false
   },
   {
+   "id": "bodyweight-circuit",
+   "name": {
+    "en": "Bodyweight Circuit",
+    "zh": "自重基础力量循环"
+   },
+   "points": {
+    "en": [
+     "Squat: feet shoulder-width apart, to a comfortable depth, knees over the toes",
+     "Push-up: body in a straight line, elbows not flared too wide",
+     "Row-type moves: flat back, pull toward the chest without shrugging",
+     "Do each move for time or reps, form first"
+    ],
+    "zh": [
+     "深蹲：脚与肩同宽，下蹲到舒服的深度，膝盖对准脚尖",
+     "俯卧撑：身体成一条直线，手肘不要太外展",
+     "划船类动作：背部平直，拉向胸部，不耸肩",
+     "每个动作按时间或次数做，动作质量优先"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://experiencelife.lifetime.life/article/body-weight-training-for-beginners/",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://sportnz.org.nz/media/2022/kiwidex-circuits-and-challenge-courses.pdf",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://www.nasm.org/resource-center/exercise-library/push-up",
+     "read": "page",
+     "covers": "parent"
+    }
+   ],
+   "clip": "clips/bodyweight-circuit.mp4",
+   "gif": "gifs/bodyweight-circuit.gif",
+   "poster": "posters/bodyweight-circuit.jpg",
+   "seconds": 12.0,
+   "reviewed_by_coaches": false
+  },
+  {
    "id": "bodyweight-squat",
    "name": {
     "en": "Bodyweight Squat",
@@ -1580,6 +1666,49 @@
    "gif": "gifs/cross-over-ladder-drill.gif",
    "poster": "posters/cross-over-ladder-drill.jpg",
    "seconds": 3.36,
+   "reviewed_by_coaches": false
+  },
+  {
+   "id": "cycling-intervals",
+   "name": {
+    "en": "Cycling Intervals",
+    "zh": "自行车间歇训练"
+   },
+   "points": {
+    "en": [
+     "Saddle set well, slight forward lean, neutral back",
+     "Pedal faster and harder in the work intervals without bouncing on the seat",
+     "Slow down and pedal easily in the rests",
+     "Light grip, relaxed upper body"
+    ],
+    "zh": [
+     "座椅高度合适，躯干稍前倾，背部中立",
+     "用力段踩得更快、更有力，不要在座位上弹跳",
+     "休息段放慢，轻松蹬踏",
+     "手轻握，上身放松"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://experiencelife.lifetime.life/article/3-week-indoor-cycle-training-workout/",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://www.upmc.com/healthbeat/sports-medicine/proper-indoor-cycling-form",
+     "read": "page",
+     "covers": "parent"
+    },
+    {
+     "url": "https://www.sharp.com/health-news/3-tips-for-safe-at-home-cycling",
+     "read": "page",
+     "covers": "parent"
+    }
+   ],
+   "clip": "clips/cycling-intervals.mp4",
+   "gif": "gifs/cycling-intervals.gif",
+   "poster": "posters/cycling-intervals.jpg",
+   "seconds": 8.0,
    "reviewed_by_coaches": false
   },
   {
@@ -3304,6 +3433,44 @@
    "reviewed_by_coaches": false
   },
   {
+   "id": "light-sled-push",
+   "name": {
+    "en": "Light Sled Push",
+    "zh": "轻负荷雪橇推行"
+   },
+   "points": {
+    "en": [
+     "Hold the sled's push handles with the body leaning forward, arms straight or slightly bent.",
+     "Keep the back flat, with a slanted line from head through hips to the legs.",
+     "Drive the ground with short powerful steps and push the sled forward without standing up.",
+     "Knees slightly bent, body staying forward-leaning. Main errors: rounding the back, over-long steps, lifting the head too high."
+    ],
+    "zh": [
+     "双手握住雪橇的推杆，身体前倾，手臂伸直或微屈。",
+     "背部平直，躯干与腿成斜线，髋、肩、头成一线。",
+     "用小步有力蹬地，推着雪橇向前，不要站直。",
+     "膝盖微屈，保持身体前倾。常见错误：圆背，步子太大，抬头过高。"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://repfitness.com/blogs/training/sled-push-technique",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://breakingmuscle.com/a-six-week-sled-training-program/",
+     "read": "page",
+     "covers": "move"
+    }
+   ],
+   "clip": "clips/light-sled-push.mp4",
+   "gif": "gifs/light-sled-push.gif",
+   "poster": "posters/light-sled-push.jpg",
+   "seconds": 4.0,
+   "reviewed_by_coaches": false
+  },
+  {
    "id": "loaded-lateral-lunge",
    "name": {
     "en": "Loaded Lateral Lunge",
@@ -3752,6 +3919,49 @@
    "reviewed_by_coaches": false
   },
   {
+   "id": "multi-task-conditioning",
+   "name": {
+    "en": "Multi-task Conditioning",
+    "zh": "多任务运动间歇"
+   },
+   "points": {
+    "en": [
+     "Do a second task while moving, such as catching a ball or reading a cue",
+     "Keep steps small and quick with the head up, not watching the feet",
+     "Make it easier when the task changes so form holds",
+     "Relax and recover on rests"
+    ],
+    "zh": [
+     "在运动中同时完成一个任务，如抛接球或看信号",
+     "脚步小而快，眼睛抬起，不看脚",
+     "任务变化时，降低难度，保持动作质量",
+     "休息时放松，呼吸恢复"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://ucalgary.ca/shred-injuries/all-sports/soccer/toss-eye-tracking-and-pass",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://passport.world.rugby/conditioning-for-rugby/introduction-to-conditioning-children/rugby-conditioning-for-the-child/agility-development/",
+     "read": "page",
+     "covers": "parent"
+    },
+    {
+     "url": "https://dt5602vnjxv0c.cloudfront.net/portals/7607/docs/basketball/passingreceiving.pdf",
+     "read": "page",
+     "covers": "parent"
+    }
+   ],
+   "clip": "clips/multi-task-conditioning.mp4",
+   "gif": "gifs/multi-task-conditioning.gif",
+   "poster": "posters/multi-task-conditioning.jpg",
+   "seconds": 9.0,
+   "reviewed_by_coaches": false
+  },
+  {
    "id": "multidirectional-hop-and-stick",
    "name": {
     "en": "Multidirectional Hop and Stick",
@@ -3997,6 +4207,49 @@
    "gif": "gifs/non-dominant-hand-dribbling.gif",
    "poster": "posters/non-dominant-hand-dribbling.jpg",
    "seconds": 3.84,
+   "reviewed_by_coaches": false
+  },
+  {
+   "id": "obstacle-circuit",
+   "name": {
+    "en": "Obstacle Circuit",
+    "zh": "综合障碍循环"
+   },
+   "points": {
+    "en": [
+     "Move through an obstacle route: step over, go around, crawl, hop, eyes ahead",
+     "Lift the knee to clear low obstacles without kicking them",
+     "Crawl with opposite hand and foot and level hips",
+     "Lower the weight to turn and keep the flow"
+    ],
+    "zh": [
+     "沿障碍路线移动：跨、绕、爬、跳，眼看前方",
+     "低障碍用抬膝跨过，不要踢到",
+     "爬行时手脚对侧移动，髋水平",
+     "转向时降低重心，动作连贯"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://sportnz.org.nz/media/2022/kiwidex-circuits-and-challenge-courses.pdf",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://iwkhealth.ca/sites/default/files/2024-01/Obstacle%20Course%20Ideas%20%282022%29.pdf",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://ucalgary.ca/shred-injuries/all-sports/rugby/multidirectional-bear-crawl",
+     "read": "page",
+     "covers": "parent"
+    }
+   ],
+   "clip": "clips/obstacle-circuit.mp4",
+   "gif": "gifs/obstacle-circuit.gif",
+   "poster": "posters/obstacle-circuit.jpg",
+   "seconds": 12.2,
    "reviewed_by_coaches": false
   },
   {
@@ -4521,6 +4774,49 @@
    "gif": "gifs/pull-up.gif",
    "poster": "posters/pull-up.jpg",
    "seconds": 4.0,
+   "reviewed_by_coaches": false
+  },
+  {
+   "id": "push-pull-squat-circuit",
+   "name": {
+    "en": "Push-pull-squat Circuit",
+    "zh": "推、拉、蹲动作循环"
+   },
+   "points": {
+    "en": [
+     "Push: push-up with a straight body line, elbows not flared",
+     "Pull: row-type move, flat back, pulling to the chest",
+     "Squat: feet shoulder-width apart, knees over the toes, comfortable depth",
+     "Work each move for time, form first"
+    ],
+    "zh": [
+     "推：俯卧撑，身体成一线，手肘不太外展",
+     "拉：划船类动作，背部平直，拉向胸部",
+     "蹲：脚与肩同宽，膝盖对准脚尖，深度舒适",
+     "每个动作按时间做，动作质量优先"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://experiencelife.lifetime.life/article/body-weight-training-for-beginners/",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://www.nasm.org/resource-center/exercise-library/push-up",
+     "read": "page",
+     "covers": "parent"
+    },
+    {
+     "url": "https://sportnz.org.nz/media/2022/kiwidex-circuits-and-challenge-courses.pdf",
+     "read": "page",
+     "covers": "move"
+    }
+   ],
+   "clip": "clips/push-pull-squat-circuit.mp4",
+   "gif": "gifs/push-pull-squat-circuit.gif",
+   "poster": "posters/push-pull-squat-circuit.jpg",
+   "seconds": 11.8,
    "reviewed_by_coaches": false
   },
   {
@@ -5453,6 +5749,92 @@
    "reviewed_by_coaches": false
   },
   {
+   "id": "resistance-endurance-circuit",
+   "name": {
+    "en": "Resistance Endurance Circuit",
+    "zh": "适量抗阻肌耐力循环"
+   },
+   "points": {
+    "en": [
+     "Use light loads or bodyweight, moving slowly and steadily",
+     "Keep the back flat in squats, pushes and pulls",
+     "Do not hold the breath; breathe evenly",
+     "Stop and make it easier when form breaks down"
+    ],
+    "zh": [
+     "选轻负荷或自重，动作慢而稳",
+     "蹲、推、拉动作保持背部平直",
+     "不屏气，呼吸均匀",
+     "动作变形就停下来，降低难度"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://kidshealth.org/en/parents/strength-training.html",
+     "read": "page",
+     "covers": "parent"
+    },
+    {
+     "url": "https://experiencelife.lifetime.life/article/body-weight-training-for-beginners/",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://www.nasm.org/resource-center/exercise-library/plank",
+     "read": "page",
+     "covers": "parent"
+    }
+   ],
+   "clip": "clips/resistance-endurance-circuit.mp4",
+   "gif": "gifs/resistance-endurance-circuit.gif",
+   "poster": "posters/resistance-endurance-circuit.jpg",
+   "seconds": 12.0,
+   "reviewed_by_coaches": false
+  },
+  {
+   "id": "resisted-sled-sprint",
+   "name": {
+    "en": "Resisted Sled Sprint",
+    "zh": "轻阻力雪橇加速"
+   },
+   "points": {
+    "en": [
+     "Fit the harness snugly with a light load that does not slow you too much",
+     "Lean forward and take low, strong first steps",
+     "Swing the arms and push the feet back",
+     "Run straight; if the load changes your form, make it lighter"
+    ],
+    "zh": [
+     "腰带或肩带系紧，轻负重，保证速度不变慢太多",
+     "身体前倾，前几步低而有力",
+     "手臂摆动，脚蹬向后",
+     "保持直线，负荷过重会改变动作，必须降低"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://www.nsca.com/contentassets/79174a4ecd01444198cba1c516d9703b/coach-5.4.2-the-need-for-speed-improving-sprinting-performance-in-football-players.pdf",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6572326",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://coachathletics.com.au/coaching-education/purposeful-sprint-drills-boosting-technique-and-performance-with-informed-choices-for-track-coaches",
+     "read": "page",
+     "covers": "parent"
+    }
+   ],
+   "clip": "clips/resisted-sled-sprint.mp4",
+   "gif": "gifs/resisted-sled-sprint.gif",
+   "poster": "posters/resisted-sled-sprint.jpg",
+   "seconds": 2.16,
+   "reviewed_by_coaches": false
+  },
+  {
    "id": "reverse-lunge",
    "name": {
     "en": "Reverse Lunge",
@@ -5612,6 +5994,44 @@
    "gif": "gifs/rotational-medicine-ball-throw.gif",
    "poster": "posters/rotational-medicine-ball-throw.jpg",
    "seconds": 3.0,
+   "reviewed_by_coaches": false
+  },
+  {
+   "id": "rowing-intervals",
+   "name": {
+    "en": "Rowing Intervals",
+    "zh": "划船机间歇训练"
+   },
+   "points": {
+    "en": [
+     "Legs push first, then lean back, then pull with the arms",
+     "Recover in reverse: arms, then body, then bend the legs",
+     "Pull the handle to the lower chest with a straight back, no hunching",
+     "Recover slower than the drive at a steady rhythm"
+    ],
+    "zh": [
+     "先蹬腿，再身体后倾，最后拉手臂",
+     "回程相反：先手臂，再身体，最后弯腿",
+     "拉手到胸下方，背部挺直，不要弯腰",
+     "回程比用力慢，节奏稳定"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://www.concept2.com/training/rowing-technique",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://www.onepeloton.com/en-GB/blog/rowing-machine-workout",
+     "read": "page",
+     "covers": "move"
+    }
+   ],
+   "clip": "clips/rowing-intervals.mp4",
+   "gif": "gifs/rowing-intervals.gif",
+   "poster": "posters/rowing-intervals.jpg",
+   "seconds": 5.2,
    "reviewed_by_coaches": false
   },
   {
@@ -6232,6 +6652,49 @@
    "gif": "gifs/skater-bound.gif",
    "poster": "posters/skater-bound.jpg",
    "seconds": 4.2,
+   "reviewed_by_coaches": false
+  },
+  {
+   "id": "sled-intervals",
+   "name": {
+    "en": "Sled Intervals",
+    "zh": "轻负荷雪橇间歇"
+   },
+   "points": {
+    "en": [
+     "Fit the harness and use a light load so speed stays up",
+     "Lean forward with low, strong steps",
+     "Swing opposite arms and push the feet back",
+     "Run straight and lighten the load if form breaks down"
+    ],
+    "zh": [
+     "系好腰带或肩带，轻负荷，保持速度",
+     "身体前倾，步子低而有力",
+     "手臂对侧摆动，脚向后蹬",
+     "保持直线，动作变形时减轻负荷"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://enterprise.eleiko.com/media/2GWJTTP1380.pdf",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://www.crossfit.com/essentials/crossfit-how-to-use-sleds",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://passport.world.rugby/conditioning-for-rugby/introduction-to-conditioning-youth/speed-and-agility/acceleration/",
+     "read": "page",
+     "covers": "parent"
+    }
+   ],
+   "clip": "clips/sled-intervals.mp4",
+   "gif": "gifs/sled-intervals.gif",
+   "poster": "posters/sled-intervals.jpg",
+   "seconds": 6.56,
    "reviewed_by_coaches": false
   },
   {
@@ -7037,6 +7500,87 @@
    "gif": "gifs/two-hand-toss-and-catch.gif",
    "poster": "posters/two-hand-toss-and-catch.jpg",
    "seconds": 2.4,
+   "reviewed_by_coaches": false
+  },
+  {
+   "id": "variable-intensity-cycling",
+   "name": {
+    "en": "Variable-intensity Cycling",
+    "zh": "自行车变强度间歇"
+   },
+   "points": {
+    "en": [
+     "Saddle set well, slight forward lean, neutral back",
+     "Add resistance or speed on hard parts, staying steady",
+     "Pedal easily on the easy parts",
+     "Light grip, no bouncing on the seat"
+    ],
+    "zh": [
+     "座椅合适，躯干稍前倾，背部中立",
+     "强度段加大阻力或加快转速，保持稳定",
+     "低强度段放松蹬踏",
+     "手轻握，不要在座位上弹跳"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://experiencelife.lifetime.life/article/3-week-indoor-cycle-training-workout/",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://www.upmc.com/healthbeat/sports-medicine/proper-indoor-cycling-form",
+     "read": "page",
+     "covers": "parent"
+    },
+    {
+     "url": "https://www.hss.edu/health-library/move-better/set-up-exercise-bike",
+     "read": "page",
+     "covers": "parent"
+    }
+   ],
+   "clip": "clips/variable-intensity-cycling.mp4",
+   "gif": "gifs/variable-intensity-cycling.gif",
+   "poster": "posters/variable-intensity-cycling.jpg",
+   "seconds": 10.0,
+   "reviewed_by_coaches": false
+  },
+  {
+   "id": "variable-intensity-rowing",
+   "name": {
+    "en": "Variable-intensity Rowing",
+    "zh": "划船机变强度间歇"
+   },
+   "points": {
+    "en": [
+     "Legs, then lean back, then arms on the drive",
+     "Arms, then body, then legs on the recovery",
+     "Pull hard in the hard part with a straight back",
+     "Slow down in the easy part but keep the sequence"
+    ],
+    "zh": [
+     "先蹬腿，再身体后倾，最后拉手臂",
+     "回程先手臂，再身体，最后弯腿",
+     "强度段拉得有力，背部挺直",
+     "低强度段放慢节奏，保持动作顺序"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://www.concept2.com/training/rowing-technique",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://experiencelife.lifetime.life/article/the-indoor-rowing-workout/",
+     "read": "page",
+     "covers": "move"
+    }
+   ],
+   "clip": "clips/variable-intensity-rowing.mp4",
+   "gif": "gifs/variable-intensity-rowing.gif",
+   "poster": "posters/variable-intensity-rowing.jpg",
+   "seconds": 8.32,
    "reviewed_by_coaches": false
   },
   {

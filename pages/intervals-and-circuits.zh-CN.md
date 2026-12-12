@@ -92,3 +92,68 @@
 4. 休息段慢走，呼吸恢复
 
 出处：[ucalgary.ca](https://ucalgary.ca/shred-injuries/all-sports/rugby/partner-plant-cut)，[passport.world.rugby](https://passport.world.rugby/conditioning-for-rugby/introduction-to-conditioning-children/rugby-conditioning-for-the-child/agility-development/)，[passport.world.rugby](https://passport.world.rugby/conditioning-for-rugby/introduction-to-conditioning-youth/speed-and-agility/practical-speed-drills/technique-training/)（讲的是它的基础动作）
+
+<a name="bodyweight-circuit"></a>
+
+## 自重基础力量循环 · Bodyweight Circuit
+
+<a href="../clips/bodyweight-circuit.mp4"><img src="../gifs/bodyweight-circuit.gif" width="320" height="240" alt="自重基础力量循环"></a>
+
+1. 深蹲：脚与肩同宽，下蹲到舒服的深度，膝盖对准脚尖
+2. 俯卧撑：身体成一条直线，手肘不要太外展
+3. 划船类动作：背部平直，拉向胸部，不耸肩
+4. 每个动作按时间或次数做，动作质量优先
+
+出处：[experiencelife.lifetime.life](https://experiencelife.lifetime.life/article/body-weight-training-for-beginners/)，[sportnz.org.nz](https://sportnz.org.nz/media/2022/kiwidex-circuits-and-challenge-courses.pdf)，[nasm.org](https://www.nasm.org/resource-center/exercise-library/push-up)（讲的是它的基础动作）
+
+<a name="push-pull-squat-circuit"></a>
+
+## 推、拉、蹲动作循环 · Push-pull-squat Circuit
+
+<a href="../clips/push-pull-squat-circuit.mp4"><img src="../gifs/push-pull-squat-circuit.gif" width="320" height="240" alt="推、拉、蹲动作循环"></a>
+
+1. 推：俯卧撑，身体成一线，手肘不太外展
+2. 拉：划船类动作，背部平直，拉向胸部
+3. 蹲：脚与肩同宽，膝盖对准脚尖，深度舒适
+4. 每个动作按时间做，动作质量优先
+
+出处：[experiencelife.lifetime.life](https://experiencelife.lifetime.life/article/body-weight-training-for-beginners/)，[nasm.org](https://www.nasm.org/resource-center/exercise-library/push-up)（讲的是它的基础动作），[sportnz.org.nz](https://sportnz.org.nz/media/2022/kiwidex-circuits-and-challenge-courses.pdf)
+
+<a name="obstacle-circuit"></a>
+
+## 综合障碍循环 · Obstacle Circuit
+
+<a href="../clips/obstacle-circuit.mp4"><img src="../gifs/obstacle-circuit.gif" width="320" height="240" alt="综合障碍循环"></a>
+
+1. 沿障碍路线移动：跨、绕、爬、跳，眼看前方
+2. 低障碍用抬膝跨过，不要踢到
+3. 爬行时手脚对侧移动，髋水平
+4. 转向时降低重心，动作连贯
+
+出处：[sportnz.org.nz](https://sportnz.org.nz/media/2022/kiwidex-circuits-and-challenge-courses.pdf)，[iwkhealth.ca](https://iwkhealth.ca/sites/default/files/2024-01/Obstacle%20Course%20Ideas%20%282022%29.pdf)，[ucalgary.ca](https://ucalgary.ca/shred-injuries/all-sports/rugby/multidirectional-bear-crawl)（讲的是它的基础动作）
+
+<a name="resistance-endurance-circuit"></a>
+
+## 适量抗阻肌耐力循环 · Resistance Endurance Circuit
+
+<a href="../clips/resistance-endurance-circuit.mp4"><img src="../gifs/resistance-endurance-circuit.gif" width="320" height="240" alt="适量抗阻肌耐力循环"></a>
+
+1. 选轻负荷或自重，动作慢而稳
+2. 蹲、推、拉动作保持背部平直
+3. 不屏气，呼吸均匀
+4. 动作变形就停下来，降低难度
+
+出处：[kidshealth.org](https://kidshealth.org/en/parents/strength-training.html)（讲的是它的基础动作），[experiencelife.lifetime.life](https://experiencelife.lifetime.life/article/body-weight-training-for-beginners/)，[nasm.org](https://www.nasm.org/resource-center/exercise-library/plank)（讲的是它的基础动作）
+
+<a name="multi-task-conditioning"></a>
+
+## 多任务运动间歇 · Multi-task Conditioning
+
+<a href="../clips/multi-task-conditioning.mp4"><img src="../gifs/multi-task-conditioning.gif" width="320" height="240" alt="多任务运动间歇"></a>
+
+1. 在运动中同时完成一个任务，如抛接球或看信号
+2. 脚步小而快，眼睛抬起，不看脚
+3. 任务变化时，降低难度，保持动作质量
+4. 休息时放松，呼吸恢复
+
+出处：[ucalgary.ca](https://ucalgary.ca/shred-injuries/all-sports/soccer/toss-eye-tracking-and-pass)，[passport.world.rugby](https://passport.world.rugby/conditioning-for-rugby/introduction-to-conditioning-children/rugby-conditioning-for-the-child/agility-development/)（讲的是它的基础动作），[dt5602vnjxv0c.cloudfront.net](https://dt5602vnjxv0c.cloudfront.net/portals/7607/docs/basketball/passingreceiving.pdf)（讲的是它的基础动作）

@@ -92,3 +92,68 @@ Sources: [ucalgary.ca](https://ucalgary.ca/shred-injuries/all-sports/soccer/zig-
 4. Walk to recover between bouts
 
 Sources: [ucalgary.ca](https://ucalgary.ca/shred-injuries/all-sports/rugby/partner-plant-cut), [passport.world.rugby](https://passport.world.rugby/conditioning-for-rugby/introduction-to-conditioning-children/rugby-conditioning-for-the-child/agility-development/), [passport.world.rugby](https://passport.world.rugby/conditioning-for-rugby/introduction-to-conditioning-youth/speed-and-agility/practical-speed-drills/technique-training/) (covers the basic form of this move)
+
+<a name="bodyweight-circuit"></a>
+
+## Bodyweight Circuit
+
+<a href="../clips/bodyweight-circuit.mp4"><img src="../gifs/bodyweight-circuit.gif" width="320" height="240" alt="Bodyweight Circuit"></a>
+
+1. Squat: feet shoulder-width apart, to a comfortable depth, knees over the toes
+2. Push-up: body in a straight line, elbows not flared too wide
+3. Row-type moves: flat back, pull toward the chest without shrugging
+4. Do each move for time or reps, form first
+
+Sources: [experiencelife.lifetime.life](https://experiencelife.lifetime.life/article/body-weight-training-for-beginners/), [sportnz.org.nz](https://sportnz.org.nz/media/2022/kiwidex-circuits-and-challenge-courses.pdf), [nasm.org](https://www.nasm.org/resource-center/exercise-library/push-up) (covers the basic form of this move)
+
+<a name="push-pull-squat-circuit"></a>
+
+## Push-pull-squat Circuit
+
+<a href="../clips/push-pull-squat-circuit.mp4"><img src="../gifs/push-pull-squat-circuit.gif" width="320" height="240" alt="Push-pull-squat Circuit"></a>
+
+1. Push: push-up with a straight body line, elbows not flared
+2. Pull: row-type move, flat back, pulling to the chest
+3. Squat: feet shoulder-width apart, knees over the toes, comfortable depth
+4. Work each move for time, form first
+
+Sources: [experiencelife.lifetime.life](https://experiencelife.lifetime.life/article/body-weight-training-for-beginners/), [nasm.org](https://www.nasm.org/resource-center/exercise-library/push-up) (covers the basic form of this move), [sportnz.org.nz](https://sportnz.org.nz/media/2022/kiwidex-circuits-and-challenge-courses.pdf)
+
+<a name="obstacle-circuit"></a>
+
+## Obstacle Circuit
+
+<a href="../clips/obstacle-circuit.mp4"><img src="../gifs/obstacle-circuit.gif" width="320" height="240" alt="Obstacle Circuit"></a>
+
+1. Move through an obstacle route: step over, go around, crawl, hop, eyes ahead
+2. Lift the knee to clear low obstacles without kicking them
+3. Crawl with opposite hand and foot and level hips
+4. Lower the weight to turn and keep the flow
+
+Sources: [sportnz.org.nz](https://sportnz.org.nz/media/2022/kiwidex-circuits-and-challenge-courses.pdf), [iwkhealth.ca](https://iwkhealth.ca/sites/default/files/2024-01/Obstacle%20Course%20Ideas%20%282022%29.pdf), [ucalgary.ca](https://ucalgary.ca/shred-injuries/all-sports/rugby/multidirectional-bear-crawl) (covers the basic form of this move)
+
+<a name="resistance-endurance-circuit"></a>
+
+## Resistance Endurance Circuit
+
+<a href="../clips/resistance-endurance-circuit.mp4"><img src="../gifs/resistance-endurance-circuit.gif" width="320" height="240" alt="Resistance Endurance Circuit"></a>
+
+1. Use light loads or bodyweight, moving slowly and steadily
+2. Keep the back flat in squats, pushes and pulls
+3. Do not hold the breath; breathe evenly
+4. Stop and make it easier when form breaks down
+
+Sources: [kidshealth.org](https://kidshealth.org/en/parents/strength-training.html) (covers the basic form of this move), [experiencelife.lifetime.life](https://experiencelife.lifetime.life/article/body-weight-training-for-beginners/), [nasm.org](https://www.nasm.org/resource-center/exercise-library/plank) (covers the basic form of this move)
+
+<a name="multi-task-conditioning"></a>
+
+## Multi-task Conditioning
+
+<a href="../clips/multi-task-conditioning.mp4"><img src="../gifs/multi-task-conditioning.gif" width="320" height="240" alt="Multi-task Conditioning"></a>
+
+1. Do a second task while moving, such as catching a ball or reading a cue
+2. Keep steps small and quick with the head up, not watching the feet
+3. Make it easier when the task changes so form holds
+4. Relax and recover on rests
+
+Sources: [ucalgary.ca](https://ucalgary.ca/shred-injuries/all-sports/soccer/toss-eye-tracking-and-pass), [passport.world.rugby](https://passport.world.rugby/conditioning-for-rugby/introduction-to-conditioning-children/rugby-conditioning-for-the-child/agility-development/) (covers the basic form of this move), [dt5602vnjxv0c.cloudfront.net](https://dt5602vnjxv0c.cloudfront.net/portals/7607/docs/basketball/passingreceiving.pdf) (covers the basic form of this move)
