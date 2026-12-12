@@ -43,6 +43,19 @@
 
 出处：[nasm.org](https://www.nasm.org/resource-center/exercise-library/goblet-squat)，[sussex.ac.uk](https://www.sussex.ac.uk/webteam/gateway/file.php?name=goblet-squat.pdf&site=79)
 
+<a name="dumbbell-front-squat"></a>
+
+## 双哑铃前置深蹲 · Dumbbell Front Squat
+
+<a href="../clips/dumbbell-front-squat.mp4"><img src="../gifs/dumbbell-front-squat.gif" width="320" height="240" alt="双哑铃前置深蹲"></a>
+
+1. 双手各握一个哑铃，放在肩前，肘部向前，双脚略宽于髋。
+2. 收紧核心，髋向后再向下坐，躯干保持直立，肘部抬高。
+3. 下蹲到大腿接近水平，膝盖对准脚尖。
+4. 用脚跟蹬地站起。常见错误：肘部下沉，胸口塌下，膝盖内扣。
+
+出处：[nasm.org](https://www.nasm.org/resource-center/exercise-library/dumbbell-front-squat)
+
 <a name="split-squat"></a>
 
 ## 分腿蹲 · Split Squat
@@ -55,6 +68,19 @@
 4. 用前脚发力蹬地站起，两脚位置不动。常见错误：前膝内扣，上身前倾，步幅太短。
 
 出处：[sussex.ac.uk](https://www.sussex.ac.uk/webteam/gateway/file.php?name=1-split-squat.pdf&site=79)，[hingehealth.com](https://www.hingehealth.com/resources/articles/split-squat)
+
+<a name="dumbbell-split-squat"></a>
+
+## 哑铃分腿蹲 · Dumbbell Split Squat
+
+<a href="../clips/dumbbell-split-squat.mp4"><img src="../gifs/dumbbell-split-squat.gif" width="320" height="240" alt="哑铃分腿蹲"></a>
+
+1. 双手各握一个哑铃垂在身侧，前后分腿站立，前脚平放。
+2. 两腿同时弯曲，后膝向地面降低，前膝对准脚尖，躯干直立。
+3. 下降到前腿大腿接近水平，哑铃不碰地。
+4. 前脚发力站起。常见错误：前膝内扣，上身前倾，哑铃过重。
+
+出处：[breakingmuscle.com](https://breakingmuscle.com/dumbbell-split-squat/)，[sussex.ac.uk](https://www.sussex.ac.uk/webteam/gateway/file.php?name=1-split-squat.pdf&site=79)（讲的是它的基础动作）
 
 <a name="bulgarian-split-squat"></a>
 
@@ -96,6 +122,19 @@
 
 出处：[ucalgary.ca](https://ucalgary.ca/shred-injuries/all-sports/soccer/lateral-lunges)，[nike.com](https://www.nike.com/a/the-perfect-lateral-lunge)
 
+<a name="loaded-lateral-lunge"></a>
+
+## 哑铃负重侧弓步 · Loaded Lateral Lunge
+
+<a href="../clips/loaded-lateral-lunge.mp4"><img src="../gifs/loaded-lateral-lunge.gif" width="320" height="240" alt="哑铃负重侧弓步"></a>
+
+1. 双手把一个哑铃抱在胸前，双脚与髋同宽站直。
+2. 向侧面迈一大步，髋向后坐，迈出腿弯曲，另一条腿伸直。
+3. 两只脚脚尖朝前，迈出腿膝盖对准脚尖，背部平直。
+4. 用迈出腿蹬地回到起点。常见错误：圆背，脚尖外翻，膝盖内扣。
+
+出处：[eleiko.inspire360.com](https://eleiko.inspire360.com/resource/658d8975c5ca00136f0a9173)，[ucalgary.ca](https://ucalgary.ca/shred-injuries/all-sports/soccer/lateral-lunges)（讲的是它的基础动作）
+
 <a name="step-up"></a>
 
 ## 登台阶 · Step Up
@@ -108,6 +147,19 @@
 4. 慢慢向下，先放下另一只脚。常见错误：膝盖内扣，身体前冲，下台阶太快。
 
 出处：[puregym.com](https://www.puregym.com/exercises/glutes/step-ups/step-up/)，[sussex.ac.uk](https://www.sussex.ac.uk/webteam/gateway/file.php?name=7-step-ups.pdf&site=79)
+
+<a name="loaded-step-up"></a>
+
+## 负重登台阶 · Loaded Step Up
+
+<a href="../clips/loaded-step-up.mp4"><img src="../gifs/loaded-step-up.gif" width="320" height="240" alt="负重登台阶"></a>
+
+1. 双手各握一个哑铃垂在身侧，站在台阶前，台阶低于膝盖高度。
+2. 一只脚完整踩上台阶，用这只脚发力把身体送上去，躯干直立。
+3. 膝盖对准第二脚趾，不借助后脚蹬地。
+4. 慢慢下台阶。常见错误：膝盖内扣，身体前倾，下台阶太快。
+
+出处：[sussex.ac.uk](https://www.sussex.ac.uk/webteam/gateway/file.php?name=7-step-ups.pdf&site=79)，[puregym.com](https://www.puregym.com/exercises/glutes/step-ups/step-up/)
 
 <a name="calf-raise"></a>
 

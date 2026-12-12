@@ -43,6 +43,19 @@ Sources: [us.humankinetics.com](https://us.humankinetics.com/blogs/excerpt/learn
 
 Sources: [nasm.org](https://www.nasm.org/resource-center/exercise-library/goblet-squat), [sussex.ac.uk](https://www.sussex.ac.uk/webteam/gateway/file.php?name=goblet-squat.pdf&site=79)
 
+<a name="dumbbell-front-squat"></a>
+
+## Dumbbell Front Squat
+
+<a href="../clips/dumbbell-front-squat.mp4"><img src="../gifs/dumbbell-front-squat.gif" width="320" height="240" alt="Dumbbell Front Squat"></a>
+
+1. Hold a dumbbell in each hand at the shoulders with elbows forward, feet slightly wider than the hips.
+2. Brace the core, sit the hips back and down, trunk upright and elbows high.
+3. Lower until thighs are near horizontal, knees over the toes.
+4. Drive through the heels to stand. Main errors: elbows dropping, chest collapsing, knees caving in.
+
+Sources: [nasm.org](https://www.nasm.org/resource-center/exercise-library/dumbbell-front-squat)
+
 <a name="split-squat"></a>
 
 ## Split Squat
@@ -55,6 +68,19 @@ Sources: [nasm.org](https://www.nasm.org/resource-center/exercise-library/goblet
 4. Press through the front foot to stand, feet staying in place. Main errors: front knee caving in, leaning forward, stride too short.
 
 Sources: [sussex.ac.uk](https://www.sussex.ac.uk/webteam/gateway/file.php?name=1-split-squat.pdf&site=79), [hingehealth.com](https://www.hingehealth.com/resources/articles/split-squat)
+
+<a name="dumbbell-split-squat"></a>
+
+## Dumbbell Split Squat
+
+<a href="../clips/dumbbell-split-squat.mp4"><img src="../gifs/dumbbell-split-squat.gif" width="320" height="240" alt="Dumbbell Split Squat"></a>
+
+1. Hold a dumbbell in each hand at the sides, feet split front and back, front foot flat.
+2. Bend both knees so the back knee lowers toward the floor, front knee over the toes, trunk upright.
+3. Lower until the front thigh is near horizontal, dumbbells not touching the floor.
+4. Press through the front foot to stand. Main errors: front knee caving in, leaning forward, weight too heavy.
+
+Sources: [breakingmuscle.com](https://breakingmuscle.com/dumbbell-split-squat/), [sussex.ac.uk](https://www.sussex.ac.uk/webteam/gateway/file.php?name=1-split-squat.pdf&site=79) (covers the basic form of this move)
 
 <a name="bulgarian-split-squat"></a>
 
@@ -96,6 +122,19 @@ Sources: [passport.world.rugby](https://passport.world.rugby/injury-prevention-a
 
 Sources: [ucalgary.ca](https://ucalgary.ca/shred-injuries/all-sports/soccer/lateral-lunges), [nike.com](https://www.nike.com/a/the-perfect-lateral-lunge)
 
+<a name="loaded-lateral-lunge"></a>
+
+## Loaded Lateral Lunge
+
+<a href="../clips/loaded-lateral-lunge.mp4"><img src="../gifs/loaded-lateral-lunge.gif" width="320" height="240" alt="Loaded Lateral Lunge"></a>
+
+1. Hold one dumbbell at the chest, standing tall with feet hip-width apart.
+2. Take a big step out to the side, sit the hips back, bending the stepping leg while the other stays straight.
+3. Both toes point forward, stepping knee over the toes, back flat.
+4. Push off the stepping leg to return. Main errors: rounding the back, toes turning out, knee caving in.
+
+Sources: [eleiko.inspire360.com](https://eleiko.inspire360.com/resource/658d8975c5ca00136f0a9173), [ucalgary.ca](https://ucalgary.ca/shred-injuries/all-sports/soccer/lateral-lunges) (covers the basic form of this move)
+
 <a name="step-up"></a>
 
 ## Step Up
@@ -108,6 +147,19 @@ Sources: [ucalgary.ca](https://ucalgary.ca/shred-injuries/all-sports/soccer/late
 4. Step back down slowly, leading with the other foot. Main errors: knee caving in, lunging forward, stepping down too fast.
 
 Sources: [puregym.com](https://www.puregym.com/exercises/glutes/step-ups/step-up/), [sussex.ac.uk](https://www.sussex.ac.uk/webteam/gateway/file.php?name=7-step-ups.pdf&site=79)
+
+<a name="loaded-step-up"></a>
+
+## Loaded Step Up
+
+<a href="../clips/loaded-step-up.mp4"><img src="../gifs/loaded-step-up.gif" width="320" height="240" alt="Loaded Step Up"></a>
+
+1. Hold a dumbbell in each hand at the sides, facing a step below knee height.
+2. Place one foot fully on the step and drive the body up through it, trunk upright.
+3. Knee over the second toe, without pushing off the back foot.
+4. Step down slowly. Main errors: knee caving in, leaning forward, stepping down too fast.
+
+Sources: [sussex.ac.uk](https://www.sussex.ac.uk/webteam/gateway/file.php?name=7-step-ups.pdf&site=79), [puregym.com](https://www.puregym.com/exercises/glutes/step-ups/step-up/)
 
 <a name="calf-raise"></a>
 

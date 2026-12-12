@@ -2,6 +2,19 @@
 
 [动作目录](../CATALOG.zh-CN.md) · [English](floor.md)
 
+<a name="quadruped-hold"></a>
+
+## 四点支撑 · Quadruped Hold
+
+<a href="../clips/quadruped-hold.mp4"><img src="../gifs/quadruped-hold.gif" width="320" height="240" alt="四点支撑"></a>
+
+1. 双手撑在肩膀正下方，双膝在髋部正下方，手指向前张开。
+2. 背部呈中立位，像一张桌面，头颈与脊柱成一线，眼睛看向地面。
+3. 收紧腹部，保持稳定10到20秒，均匀呼吸。
+4. 常见错误：塌腰或拱背，肩膀耸起，屏住呼吸。
+
+出处：[healthline.com](https://www.healthline.com/nutrition/bear-plank)，[nasm.org](https://www.nasm.org/resource-center/exercise-library/bird-dog)（讲的是它的基础动作），[ucalgary.ca](https://ucalgary.ca/shred-injuries/all-sports/rugby/stationary-bear-crawl-neutral-neck-hold)（讲的是它的基础动作）
+
 <a name="bird-dog"></a>
 
 ## 鸟狗式 · Bird Dog
@@ -43,6 +56,19 @@
 
 出处：[ucalgary.ca](https://ucalgary.ca/shred-injuries/all-sports/soccer/front-plank)，[nike.com](https://www.nike.com/a/how-to-do-a-proper-forearm-plank)
 
+<a name="plank-leg-lift"></a>
+
+## 平板支撑交替抬腿 · Plank Leg Lift
+
+<a href="../clips/plank-leg-lift.mp4"><img src="../gifs/plank-leg-lift.gif" width="320" height="240" alt="平板支撑交替抬腿"></a>
+
+1. 从平板支撑开始，身体成直线，双脚略分开。
+2. 收紧臀部，抬起一条腿离地约一掌高，脚尖朝下，放回后换腿。
+3. 髋部保持水平，不向一侧倾，不塌腰。
+4. 常见错误：抬腿过高导致塌腰，髋部扭转，肘或手位置不稳。
+
+出处：[ucalgary.ca](https://ucalgary.ca/shred-injuries/all-sports/soccer/front-plank-leg-lifts)，[nasm.org](https://www.nasm.org/resource-center/exercise-library/plank)（讲的是它的基础动作）
+
 <a name="plank-shoulder-tap"></a>
 
 ## 平板支撑交替触肩 · Plank Shoulder Tap
@@ -69,6 +95,32 @@
 
 出处：[onepeloton.com](https://www.onepeloton.com/blog/bear-plank)，[healthline.com](https://www.healthline.com/nutrition/bear-plank)，[ucalgary.ca](https://ucalgary.ca/shred-injuries/all-sports/rugby/stationary-bear-crawl-neutral-neck-hold)
 
+<a name="bear-plank-pull-through"></a>
+
+## 熊爬交替拖物 · Bear Plank Pull-through
+
+<a href="../clips/bear-plank-pull-through.mp4"><img src="../gifs/bear-plank-pull-through.gif" width="320" height="240" alt="熊爬交替拖物"></a>
+
+1. 手膝四点起始，手在肩正下方，脚尖踩地，双膝抬离地面约一掌高
+2. 腹部收紧，一只手从身下伸到对侧，把沙袋拖到自己这一侧，再换另一只手
+3. 支撑手不移动，髋部保持水平，不左右扭转
+4. 常见错误：髋部左右晃、塌腰、拖得太快
+
+出处：[uclahealth.org](https://www.uclahealth.org/programs/sports-performance/resources/stay-home-resources/movement-series/core-and-abs-exercise-technique)，[catalystathletics.com](https://catalystathletics.com/exercise/528/Plank-Pull-Through/)（讲的是它的基础动作）
+
+<a name="modified-side-plank"></a>
+
+## 屈膝侧桥 · Modified Side Plank
+
+<a href="../clips/modified-side-plank.mp4"><img src="../gifs/modified-side-plank.gif" width="320" height="240" alt="屈膝侧桥"></a>
+
+1. 侧卧，前臂撑地，肘在肩膀正下方，双膝弯曲约90度叠放。
+2. 抬起髋部，使肩、髋、膝成一条直线，上方手放在髋部或前伸。
+3. 骨盆不向前或向后转，不下沉，保持10到20秒后换边。
+4. 常见错误：髋部下沉，身体向前扭转，肘位置不对。
+
+出处：[pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC6849075)，[ucalgary.ca](https://ucalgary.ca/shred-injuries/all-sports/ice-hockey/side-plank-rotation-eye-tracking-knee-supported)，[nasm.org](https://www.nasm.org/resource-center/exercise-library/side-plank)（讲的是它的基础动作）
+
 <a name="side-plank"></a>
 
 ## 标准侧桥 · Side Plank
@@ -81,6 +133,19 @@
 4. 常见错误：髋部下沉，身体前后转动，肘位置偏离肩膀。
 
 出处：[nasm.org](https://www.nasm.org/resource-center/exercise-library/side-plank)，[ucalgary.ca](https://ucalgary.ca/shred-injuries/all-sports/soccer/side-plank)，[chop.edu](https://www.chop.edu/sites/default/files/2024-10/Ready-Set-Prevent-Ortho-ACL_0.pdf)
+
+<a name="side-plank-row"></a>
+
+## 侧桥结合弹力带划船 · Side Plank Row
+
+<a href="../clips/side-plank-row.mp4"><img src="../gifs/side-plank-row.gif" width="320" height="240" alt="侧桥结合弹力带划船"></a>
+
+1. 侧卧，前臂或手撑地，抬起髋部成侧桥，另一只手握住弹力带。
+2. 保持身体成一条直线，肘贴近身体，把带向髋部拉，肩胛骨向后夹。
+3. 拉的过程中髋部不下沉，躯干不转动，慢慢放回。
+4. 常见错误：髋部下沉，身体转动，用手臂而不是背部拉。
+
+出处：[theprehabguys.com](https://theprehabguys.com/vimeo-video/side-plank-row-on-knees/)，[au.physitrack.com](https://au.physitrack.com/home-exercise-video/side-plank-with-row)，[nasm.org](https://www.nasm.org/resource-center/exercise-library/side-plank)（讲的是它的基础动作）
 
 <a name="glute-bridge"></a>
 
@@ -121,6 +186,19 @@
 
 出处：[nasm.org](https://www.nasm.org/resource-center/exercise-library/push-up)
 
+<a name="short-lever-copenhagen-adduction"></a>
+
+## 短杠杆哥本哈根支撑 · Short-lever Copenhagen Adduction
+
+<a href="../clips/short-lever-copenhagen-adduction.mp4"><img src="../gifs/short-lever-copenhagen-adduction.gif" width="320" height="240" alt="短杠杆哥本哈根支撑"></a>
+
+1. 侧卧，上方腿的膝盖架在长凳或箱子上，下方腿悬空，下方前臂撑地，肘在肩正下方。
+2. 抬起髋部，肩、髋、上方腿的膝盖成一条直线。
+3. 收紧腹部，下方腿向上靠拢长凳，保持几秒。
+4. 常见错误：髋部下沉，身体前后转动，动作过快。
+
+出处：[ucalgary.ca](https://ucalgary.ca/shred-injuries/all-sports/ice-hockey/copenhagen-hip-adduction-knee-supported)，[ucalgary.ca](https://ucalgary.ca/shred-injuries/all-sports/soccer/copenhagen-knee-supported-raises)，[pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC8558994)
+
 <a name="bear-crawl"></a>
 
 ## 熊爬 · Bear Crawl
@@ -146,3 +224,16 @@
 4. 头保持自然，髋不要掉下去，体重多在脚后跟
 
 出处：[simplifaster.com](https://simplifaster.com/articles/gym-class-core-crab-movement/)，[bustle.com](https://www.bustle.com/wellness/crab-walk-exercise)，[choosept.com](https://www.choosept.com/childrens-activities/crab-walk-challenge)
+
+<a name="crawling-circuit"></a>
+
+## 基础爬行移动循环 · Crawling Circuit
+
+<a href="../clips/crawling-circuit.mp4"><img src="../gifs/crawling-circuit.gif" width="320" height="240" alt="基础爬行移动循环"></a>
+
+1. 以熊爬、螃蟹爬等姿势爬行。熊爬：手在肩下，膝在髋下；螃蟹爬：面朝上，手脚撑地，髋部抬起
+2. 对侧手脚一起移动，髋保持水平
+3. 背部平直，慢慢移动
+4. 每个动作按固定时间做，然后换动作
+
+出处：[ucalgary.ca](https://ucalgary.ca/shred-injuries/all-sports/rugby/multidirectional-bear-crawl)，[oide.ie](https://oide.ie/wp-content/uploads/2024/05/Animal-Walk-Resource-Cards-.pdf)，[experiencelife.lifetime.life](https://experiencelife.lifetime.life/article/body-weight-training-for-beginners/)

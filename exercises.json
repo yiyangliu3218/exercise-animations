@@ -359,6 +359,44 @@
    "reviewed_by_coaches": false
   },
   {
+   "id": "bear-plank-pull-through",
+   "name": {
+    "en": "Bear Plank Pull-through",
+    "zh": "熊爬交替拖物"
+   },
+   "points": {
+    "en": [
+     "Start on hands and knees, hands under the shoulders, toes tucked, knees lifted about a hand-height off the floor",
+     "Brace the abs; one hand reaches under the body and drags the sandbag across to its own side, then change hands",
+     "The supporting hand stays planted and the hips stay level without twisting",
+     "Main errors: hips swaying side to side, lower back sagging, dragging too fast"
+    ],
+    "zh": [
+     "手膝四点起始，手在肩正下方，脚尖踩地，双膝抬离地面约一掌高",
+     "腹部收紧，一只手从身下伸到对侧，把沙袋拖到自己这一侧，再换另一只手",
+     "支撑手不移动，髋部保持水平，不左右扭转",
+     "常见错误：髋部左右晃、塌腰、拖得太快"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://www.uclahealth.org/programs/sports-performance/resources/stay-home-resources/movement-series/core-and-abs-exercise-technique",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://catalystathletics.com/exercise/528/Plank-Pull-Through/",
+     "read": "page",
+     "covers": "parent"
+    }
+   ],
+   "clip": "clips/bear-plank-pull-through.mp4",
+   "gif": "gifs/bear-plank-pull-through.gif",
+   "poster": "posters/bear-plank-pull-through.jpg",
+   "seconds": 5.6,
+   "reviewed_by_coaches": false
+  },
+  {
    "id": "bilateral-pogo-jump",
    "name": {
     "en": "Bilateral Pogo Jump",
@@ -715,6 +753,49 @@
    "reviewed_by_coaches": false
   },
   {
+   "id": "crawling-circuit",
+   "name": {
+    "en": "Crawling Circuit",
+    "zh": "基础爬行移动循环"
+   },
+   "points": {
+    "en": [
+     "Crawl in bear and crab positions. Bear: hands under shoulders, knees under hips. Crab: face up, hands and feet on the floor, hips lifted",
+     "Move the opposite hand and foot together with level hips",
+     "Keep the back flat and go slowly",
+     "Do each pattern for a set time, then switch"
+    ],
+    "zh": [
+     "以熊爬、螃蟹爬等姿势爬行。熊爬：手在肩下，膝在髋下；螃蟹爬：面朝上，手脚撑地，髋部抬起",
+     "对侧手脚一起移动，髋保持水平",
+     "背部平直，慢慢移动",
+     "每个动作按固定时间做，然后换动作"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://ucalgary.ca/shred-injuries/all-sports/rugby/multidirectional-bear-crawl",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://oide.ie/wp-content/uploads/2024/05/Animal-Walk-Resource-Cards-.pdf",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://experiencelife.lifetime.life/article/body-weight-training-for-beginners/",
+     "read": "page",
+     "covers": "move"
+    }
+   ],
+   "clip": "clips/crawling-circuit.mp4",
+   "gif": "gifs/crawling-circuit.gif",
+   "poster": "posters/crawling-circuit.jpg",
+   "seconds": 8.0,
+   "reviewed_by_coaches": false
+  },
+  {
    "id": "dead-bug",
    "name": {
     "en": "Dead Bug",
@@ -755,6 +836,39 @@
    "reviewed_by_coaches": false
   },
   {
+   "id": "dumbbell-front-squat",
+   "name": {
+    "en": "Dumbbell Front Squat",
+    "zh": "双哑铃前置深蹲"
+   },
+   "points": {
+    "en": [
+     "Hold a dumbbell in each hand at the shoulders with elbows forward, feet slightly wider than the hips.",
+     "Brace the core, sit the hips back and down, trunk upright and elbows high.",
+     "Lower until thighs are near horizontal, knees over the toes.",
+     "Drive through the heels to stand. Main errors: elbows dropping, chest collapsing, knees caving in."
+    ],
+    "zh": [
+     "双手各握一个哑铃，放在肩前，肘部向前，双脚略宽于髋。",
+     "收紧核心，髋向后再向下坐，躯干保持直立，肘部抬高。",
+     "下蹲到大腿接近水平，膝盖对准脚尖。",
+     "用脚跟蹬地站起。常见错误：肘部下沉，胸口塌下，膝盖内扣。"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://www.nasm.org/resource-center/exercise-library/dumbbell-front-squat",
+     "read": "page",
+     "covers": "move"
+    }
+   ],
+   "clip": "clips/dumbbell-front-squat.mp4",
+   "gif": "gifs/dumbbell-front-squat.gif",
+   "poster": "posters/dumbbell-front-squat.jpg",
+   "seconds": 4.0,
+   "reviewed_by_coaches": false
+  },
+  {
    "id": "dumbbell-romanian-deadlift",
    "name": {
     "en": "Dumbbell Romanian Deadlift",
@@ -789,6 +903,44 @@
    "clip": "clips/dumbbell-romanian-deadlift.mp4",
    "gif": "gifs/dumbbell-romanian-deadlift.gif",
    "poster": "posters/dumbbell-romanian-deadlift.jpg",
+   "seconds": 4.0,
+   "reviewed_by_coaches": false
+  },
+  {
+   "id": "dumbbell-split-squat",
+   "name": {
+    "en": "Dumbbell Split Squat",
+    "zh": "哑铃分腿蹲"
+   },
+   "points": {
+    "en": [
+     "Hold a dumbbell in each hand at the sides, feet split front and back, front foot flat.",
+     "Bend both knees so the back knee lowers toward the floor, front knee over the toes, trunk upright.",
+     "Lower until the front thigh is near horizontal, dumbbells not touching the floor.",
+     "Press through the front foot to stand. Main errors: front knee caving in, leaning forward, weight too heavy."
+    ],
+    "zh": [
+     "双手各握一个哑铃垂在身侧，前后分腿站立，前脚平放。",
+     "两腿同时弯曲，后膝向地面降低，前膝对准脚尖，躯干直立。",
+     "下降到前腿大腿接近水平，哑铃不碰地。",
+     "前脚发力站起。常见错误：前膝内扣，上身前倾，哑铃过重。"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://breakingmuscle.com/dumbbell-split-squat/",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://www.sussex.ac.uk/webteam/gateway/file.php?name=1-split-squat.pdf&site=79",
+     "read": "page",
+     "covers": "parent"
+    }
+   ],
+   "clip": "clips/dumbbell-split-squat.mp4",
+   "gif": "gifs/dumbbell-split-squat.gif",
+   "poster": "posters/dumbbell-split-squat.jpg",
    "seconds": 4.0,
    "reviewed_by_coaches": false
   },
@@ -1199,6 +1351,44 @@
    "reviewed_by_coaches": false
   },
   {
+   "id": "knee-drive-balance",
+   "name": {
+    "en": "Knee Drive Balance",
+    "zh": "提膝平衡"
+   },
+   "points": {
+    "en": [
+     "Stand tall on one leg and lift the other knee up until the thigh is near horizontal.",
+     "Keep the lifted knee at about 90 degrees with the toes gently pulled up; the opposite arm may swing forward.",
+     "Keep the trunk upright and pelvis level; pause 2 to 3 seconds at the top, then lower slowly.",
+     "Main errors: leaning back, locking the standing knee, swaying the pelvis while lifting."
+    ],
+    "zh": [
+     "站直，一条腿站稳，另一条腿屈髋屈膝抬起到大腿接近水平。",
+     "抬起腿的膝盖约90度，脚尖微微上勾，对侧手臂可前摆。",
+     "上身保持直立，骨盆水平，在最高点停住2到3秒，再慢慢放下。",
+     "常见错误：上身后仰，支撑腿膝盖锁死，抬腿时晃动骨盆。"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://ucalgary.ca/shred-injuries/all-sports/field-hockey/single-leg-balance",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://us.humankinetics.com/blogs/excerpt/single-leg-stance-patterns",
+     "read": "page",
+     "covers": "move"
+    }
+   ],
+   "clip": "clips/knee-drive-balance.mp4",
+   "gif": "gifs/knee-drive-balance.gif",
+   "poster": "posters/knee-drive-balance.jpg",
+   "seconds": 6.0,
+   "reviewed_by_coaches": false
+  },
+  {
    "id": "ladder-in-in-out-out",
    "name": {
     "en": "Ladder In-in Out-out",
@@ -1451,6 +1641,120 @@
    "reviewed_by_coaches": false
   },
   {
+   "id": "loaded-lateral-lunge",
+   "name": {
+    "en": "Loaded Lateral Lunge",
+    "zh": "哑铃负重侧弓步"
+   },
+   "points": {
+    "en": [
+     "Hold one dumbbell at the chest, standing tall with feet hip-width apart.",
+     "Take a big step out to the side, sit the hips back, bending the stepping leg while the other stays straight.",
+     "Both toes point forward, stepping knee over the toes, back flat.",
+     "Push off the stepping leg to return. Main errors: rounding the back, toes turning out, knee caving in."
+    ],
+    "zh": [
+     "双手把一个哑铃抱在胸前，双脚与髋同宽站直。",
+     "向侧面迈一大步，髋向后坐，迈出腿弯曲，另一条腿伸直。",
+     "两只脚脚尖朝前，迈出腿膝盖对准脚尖，背部平直。",
+     "用迈出腿蹬地回到起点。常见错误：圆背，脚尖外翻，膝盖内扣。"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://eleiko.inspire360.com/resource/658d8975c5ca00136f0a9173",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://ucalgary.ca/shred-injuries/all-sports/soccer/lateral-lunges",
+     "read": "page",
+     "covers": "parent"
+    }
+   ],
+   "clip": "clips/loaded-lateral-lunge.mp4",
+   "gif": "gifs/loaded-lateral-lunge.gif",
+   "poster": "posters/loaded-lateral-lunge.jpg",
+   "seconds": 6.4,
+   "reviewed_by_coaches": false
+  },
+  {
+   "id": "loaded-single-leg-rdl",
+   "name": {
+    "en": "Loaded Single-leg RDL",
+    "zh": "单腿罗马尼亚硬拉"
+   },
+   "points": {
+    "en": [
+     "Stand on one leg with the knee slightly bent, holding light weights in front of the thighs.",
+     "Push the hips back with a flat back while the other leg extends behind; the weight slides down the leg to mid-shin.",
+     "Once the hamstring stretches, drive the hips forward using the glute to stand tall; keep the weight close to the body.",
+     "Main errors: rounding the back, opening the hips, weight drifting away from the body, load too heavy."
+    ],
+    "zh": [
+     "单腿站立，膝盖微屈，双手握轻哑铃放在大腿前。",
+     "髋部向后推，背部保持平直，另一腿向后伸直，重物沿着腿滑下到小腿中部。",
+     "感到腘绳肌拉伸后，用臀部发力把髋推回站直，重物始终靠近身体。",
+     "常见错误：圆背，髋部打开，重物离身体太远，重量过大。"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://www.onepeloton.com/en-GB/blog/single-leg-deadlift",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://www.sussex.ac.uk/sport/documents/single-leg-deadlift-dumbbell-opposite-hand.pdf",
+     "read": "page",
+     "covers": "move"
+    }
+   ],
+   "clip": "clips/loaded-single-leg-rdl.mp4",
+   "gif": "gifs/loaded-single-leg-rdl.gif",
+   "poster": "posters/loaded-single-leg-rdl.jpg",
+   "seconds": 4.0,
+   "reviewed_by_coaches": false
+  },
+  {
+   "id": "loaded-step-up",
+   "name": {
+    "en": "Loaded Step Up",
+    "zh": "负重登台阶"
+   },
+   "points": {
+    "en": [
+     "Hold a dumbbell in each hand at the sides, facing a step below knee height.",
+     "Place one foot fully on the step and drive the body up through it, trunk upright.",
+     "Knee over the second toe, without pushing off the back foot.",
+     "Step down slowly. Main errors: knee caving in, leaning forward, stepping down too fast."
+    ],
+    "zh": [
+     "双手各握一个哑铃垂在身侧，站在台阶前，台阶低于膝盖高度。",
+     "一只脚完整踩上台阶，用这只脚发力把身体送上去，躯干直立。",
+     "膝盖对准第二脚趾，不借助后脚蹬地。",
+     "慢慢下台阶。常见错误：膝盖内扣，身体前倾，下台阶太快。"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://www.sussex.ac.uk/webteam/gateway/file.php?name=7-step-ups.pdf&site=79",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://www.puregym.com/exercises/glutes/step-ups/step-up/",
+     "read": "page",
+     "covers": "move"
+    }
+   ],
+   "clip": "clips/loaded-step-up.mp4",
+   "gif": "gifs/loaded-step-up.gif",
+   "poster": "posters/loaded-step-up.jpg",
+   "seconds": 4.8,
+   "reviewed_by_coaches": false
+  },
+  {
    "id": "low-box-jump",
    "name": {
     "en": "Low Box Jump",
@@ -1489,6 +1793,92 @@
    "reviewed_by_coaches": false
   },
   {
+   "id": "modified-side-plank",
+   "name": {
+    "en": "Modified Side Plank",
+    "zh": "屈膝侧桥"
+   },
+   "points": {
+    "en": [
+     "Lie on one side, forearm on the floor with the elbow under the shoulder, knees bent about 90 degrees and stacked.",
+     "Lift the hips so shoulder, hip and knee form one line; the top hand rests on the hip or reaches forward.",
+     "Do not let the pelvis sag or roll forward or back; hold 10 to 20 seconds, then switch sides.",
+     "Main errors: hips sagging, body rotating forward, elbow misplaced from the shoulder."
+    ],
+    "zh": [
+     "侧卧，前臂撑地，肘在肩膀正下方，双膝弯曲约90度叠放。",
+     "抬起髋部，使肩、髋、膝成一条直线，上方手放在髋部或前伸。",
+     "骨盆不向前或向后转，不下沉，保持10到20秒后换边。",
+     "常见错误：髋部下沉，身体向前扭转，肘位置不对。"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6849075",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://ucalgary.ca/shred-injuries/all-sports/ice-hockey/side-plank-rotation-eye-tracking-knee-supported",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://www.nasm.org/resource-center/exercise-library/side-plank",
+     "read": "page",
+     "covers": "parent"
+    }
+   ],
+   "clip": "clips/modified-side-plank.mp4",
+   "gif": "gifs/modified-side-plank.gif",
+   "poster": "posters/modified-side-plank.jpg",
+   "seconds": 5.0,
+   "reviewed_by_coaches": false
+  },
+  {
+   "id": "multiplanar-single-leg-reach",
+   "name": {
+    "en": "Multiplanar Single-leg Reach",
+    "zh": "单腿多平面触点"
+   },
+   "points": {
+    "en": [
+     "Stand on one leg with the knee slightly bent and the trunk tall.",
+     "Reach the free hand (or the toes of the free foot) to markers in front, to the side and across the body in turn.",
+     "Return to the start after each touch; pelvis stays level and the standing foot stays put.",
+     "Main errors: putting weight on the lifted foot, standing knee caving in, over-rotating the trunk."
+    ],
+    "zh": [
+     "单腿站立，支撑腿膝盖微屈，躯干挺直。",
+     "用自由手（也可以用自由脚的脚尖）依次触碰前方、侧面和对侧的标记点。",
+     "每次触点后回到起点，骨盆保持水平，支撑脚不移位。",
+     "常见错误：抬起的脚踩地承重，支撑膝内扣，躯干过度扭转。"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://us.humankinetics.com/blogs/excerpt/measure-balance-and-stability",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://www.whittington.nhs.uk/default.asp?c=46135",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://us.physitrack.com/home-exercise-video/sl-star-excursion-%25284-points%2529",
+     "read": "page",
+     "covers": "move"
+    }
+   ],
+   "clip": "clips/multiplanar-single-leg-reach.mp4",
+   "gif": "gifs/multiplanar-single-leg-reach.gif",
+   "poster": "posters/multiplanar-single-leg-reach.jpg",
+   "seconds": 8.4,
+   "reviewed_by_coaches": false
+  },
+  {
    "id": "pallof-press",
    "name": {
     "en": "Pallof Press",
@@ -1524,6 +1914,82 @@
    "gif": "gifs/pallof-press.gif",
    "poster": "posters/pallof-press.jpg",
    "seconds": 4.6,
+   "reviewed_by_coaches": false
+  },
+  {
+   "id": "perturbation-single-leg-balance",
+   "name": {
+    "en": "Perturbation Single-leg Balance",
+    "zh": "单腿平衡轻度外部扰动"
+   },
+   "points": {
+    "en": [
+     "Balance on one leg with the knee slightly bent, hands relaxed or on the hips.",
+     "A partner gives a light push at the shoulder or hip from different directions; the student steadies using the whole leg.",
+     "Return to upright quickly after each push, standing foot not moving, pelvis level.",
+     "Main errors: hopping away after a push, push too strong, standing knee caving in."
+    ],
+    "zh": [
+     "单腿站稳，膝盖微屈，双手放松或放在髋部。",
+     "同伴轻推肩膀或髋部，力度小，从不同方向，学生用整条腿稳定住。",
+     "推动后身体快速回正，支撑脚不挪动，骨盆保持水平。",
+     "常见错误：被推后单脚跳开，推力过大，支撑膝内扣。"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://ucalgary.ca/shred-injuries/all-sports/football/single-leg-partner-jousting",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://ucalgary.ca/shred-injuries/all-sports/rugby/standing-partner-nudges",
+     "read": "page",
+     "covers": "move"
+    }
+   ],
+   "clip": "clips/perturbation-single-leg-balance.mp4",
+   "gif": "gifs/perturbation-single-leg-balance.gif",
+   "poster": "posters/perturbation-single-leg-balance.jpg",
+   "seconds": 5.2,
+   "reviewed_by_coaches": false
+  },
+  {
+   "id": "plank-leg-lift",
+   "name": {
+    "en": "Plank Leg Lift",
+    "zh": "平板支撑交替抬腿"
+   },
+   "points": {
+    "en": [
+     "Start in a plank with the body in one straight line, feet slightly apart.",
+     "Squeeze the glutes and lift one leg about a hand-height off the floor, toe pointing down; lower it and switch.",
+     "Keep the hips level without tilting, and do not arch the back.",
+     "Main errors: lifting the leg too high so the back arches, hips rotating, hands or elbows shifting."
+    ],
+    "zh": [
+     "从平板支撑开始，身体成直线，双脚略分开。",
+     "收紧臀部，抬起一条腿离地约一掌高，脚尖朝下，放回后换腿。",
+     "髋部保持水平，不向一侧倾，不塌腰。",
+     "常见错误：抬腿过高导致塌腰，髋部扭转，肘或手位置不稳。"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://ucalgary.ca/shred-injuries/all-sports/soccer/front-plank-leg-lifts",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://www.nasm.org/resource-center/exercise-library/plank",
+     "read": "page",
+     "covers": "parent"
+    }
+   ],
+   "clip": "clips/plank-leg-lift.mp4",
+   "gif": "gifs/plank-leg-lift.gif",
+   "poster": "posters/plank-leg-lift.jpg",
+   "seconds": 5.2,
    "reviewed_by_coaches": false
   },
   {
@@ -1674,6 +2140,92 @@
    "reviewed_by_coaches": false
   },
   {
+   "id": "quadruped-hold",
+   "name": {
+    "en": "Quadruped Hold",
+    "zh": "四点支撑"
+   },
+   "points": {
+    "en": [
+     "Place hands directly under the shoulders and knees directly under the hips, fingers spread forward.",
+     "Keep the back neutral like a tabletop, head and neck in line with the spine, eyes on the floor.",
+     "Brace the abdomen and hold steady for 10 to 20 seconds while breathing evenly.",
+     "Main errors: sagging or rounding the back, shrugging shoulders, holding the breath."
+    ],
+    "zh": [
+     "双手撑在肩膀正下方，双膝在髋部正下方，手指向前张开。",
+     "背部呈中立位，像一张桌面，头颈与脊柱成一线，眼睛看向地面。",
+     "收紧腹部，保持稳定10到20秒，均匀呼吸。",
+     "常见错误：塌腰或拱背，肩膀耸起，屏住呼吸。"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://www.healthline.com/nutrition/bear-plank",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://www.nasm.org/resource-center/exercise-library/bird-dog",
+     "read": "page",
+     "covers": "parent"
+    },
+    {
+     "url": "https://ucalgary.ca/shred-injuries/all-sports/rugby/stationary-bear-crawl-neutral-neck-hold",
+     "read": "page",
+     "covers": "parent"
+    }
+   ],
+   "clip": "clips/quadruped-hold.mp4",
+   "gif": "gifs/quadruped-hold.gif",
+   "poster": "posters/quadruped-hold.jpg",
+   "seconds": 4.0,
+   "reviewed_by_coaches": false
+  },
+  {
+   "id": "reactive-single-leg-catch",
+   "name": {
+    "en": "Reactive Single-leg Catch",
+    "zh": "单腿平衡随机接球"
+   },
+   "points": {
+    "en": [
+     "Balance on one leg with the knee slightly bent, hands ready in front.",
+     "A partner tosses the ball from different directions; watch the ball and catch with both hands or one.",
+     "Reach for the catch while the standing foot stays still and the trunk stays balanced; return to the stance.",
+     "Main errors: dropping the head and folding forward, putting the foot down, over-twisting."
+    ],
+    "zh": [
+     "单腿站稳，膝盖微屈，双手放在体前准备。",
+     "同伴从不同方向抛球，眼睛盯球，用双手或单手接住。",
+     "伸手接球时，支撑脚不动，躯干保持平衡，接完回到站姿。",
+     "常见错误：看球时低头弯腰失衡，落脚，身体过度扭转。"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://link.springer.com/article/10.1186/s13047-022-00514-x/tables/2",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://www.asics.com/no/en-no/asics-advice/guide-to-proprioception-exercises/",
+     "read": "page",
+     "covers": "parent"
+    },
+    {
+     "url": "https://ucalgary.ca/shred-injuries/all-sports/basketball/single-leg-balance-squat-pass",
+     "read": "page",
+     "covers": "parent"
+    }
+   ],
+   "clip": "clips/reactive-single-leg-catch.mp4",
+   "gif": "gifs/reactive-single-leg-catch.gif",
+   "poster": "posters/reactive-single-leg-catch.jpg",
+   "seconds": 7.8,
+   "reviewed_by_coaches": false
+  },
+  {
    "id": "reverse-lunge",
    "name": {
     "en": "Reverse Lunge",
@@ -1709,6 +2261,49 @@
    "gif": "gifs/reverse-lunge.gif",
    "poster": "posters/reverse-lunge.jpg",
    "seconds": 6.4,
+   "reviewed_by_coaches": false
+  },
+  {
+   "id": "short-lever-copenhagen-adduction",
+   "name": {
+    "en": "Short-lever Copenhagen Adduction",
+    "zh": "短杠杆哥本哈根支撑"
+   },
+   "points": {
+    "en": [
+     "Lie on one side with the knee of the top leg resting on a bench or box, bottom leg hanging free, bottom forearm on the floor with the elbow under the shoulder.",
+     "Lift the hips so the shoulder, hip and top knee form one line.",
+     "Brace the abs and raise the bottom leg up to meet the bench, hold a few seconds.",
+     "Main errors: hips sagging, body rolling forward or back, moving too fast."
+    ],
+    "zh": [
+     "侧卧，上方腿的膝盖架在长凳或箱子上，下方腿悬空，下方前臂撑地，肘在肩正下方。",
+     "抬起髋部，肩、髋、上方腿的膝盖成一条直线。",
+     "收紧腹部，下方腿向上靠拢长凳，保持几秒。",
+     "常见错误：髋部下沉，身体前后转动，动作过快。"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://ucalgary.ca/shred-injuries/all-sports/ice-hockey/copenhagen-hip-adduction-knee-supported",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://ucalgary.ca/shred-injuries/all-sports/soccer/copenhagen-knee-supported-raises",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8558994",
+     "read": "page",
+     "covers": "move"
+    }
+   ],
+   "clip": "clips/short-lever-copenhagen-adduction.mp4",
+   "gif": "gifs/short-lever-copenhagen-adduction.gif",
+   "poster": "posters/short-lever-copenhagen-adduction.jpg",
+   "seconds": 5.2,
    "reviewed_by_coaches": false
   },
   {
@@ -1755,6 +2350,92 @@
    "reviewed_by_coaches": false
   },
   {
+   "id": "side-plank-row",
+   "name": {
+    "en": "Side Plank Row",
+    "zh": "侧桥结合弹力带划船"
+   },
+   "points": {
+    "en": [
+     "Set up in a side plank, supporting arm on the floor, other hand holding a band.",
+     "Keep the body in one line, elbow close to the body, pull the band toward the hip while squeezing the shoulder blade back.",
+     "The hips stay up and the trunk does not rotate; return slowly.",
+     "Main errors: hips sagging, torso rotating, pulling with the arm instead of the back."
+    ],
+    "zh": [
+     "侧卧，前臂或手撑地，抬起髋部成侧桥，另一只手握住弹力带。",
+     "保持身体成一条直线，肘贴近身体，把带向髋部拉，肩胛骨向后夹。",
+     "拉的过程中髋部不下沉，躯干不转动，慢慢放回。",
+     "常见错误：髋部下沉，身体转动，用手臂而不是背部拉。"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://theprehabguys.com/vimeo-video/side-plank-row-on-knees/",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://au.physitrack.com/home-exercise-video/side-plank-with-row",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://www.nasm.org/resource-center/exercise-library/side-plank",
+     "read": "page",
+     "covers": "parent"
+    }
+   ],
+   "clip": "clips/side-plank-row.mp4",
+   "gif": "gifs/side-plank-row.gif",
+   "poster": "posters/side-plank-row.jpg",
+   "seconds": 3.6,
+   "reviewed_by_coaches": false
+  },
+  {
+   "id": "single-leg-ball-catch",
+   "name": {
+    "en": "Single-leg Ball Catch",
+    "zh": "单腿平衡抛接球"
+   },
+   "points": {
+    "en": [
+     "Balance on one leg with the knee slightly bent and both hands ready in front of the chest.",
+     "A partner or a self-toss sends the ball to the chest; watch the ball, catch with both hands, bring it back to the chest.",
+     "Keep the standing leg steady, no hopping or stepping down, pelvis level.",
+     "Main errors: lunging for the ball and losing balance, standing knee caving in, putting the foot down while catching."
+    ],
+    "zh": [
+     "单腿站稳，膝盖微屈，双手举在胸前准备接球。",
+     "同伴或自己向胸前抛球，眼睛盯球，双手接住后收回胸前。",
+     "接球时支撑腿保持稳定，不跳、不踩地，骨盆保持水平。",
+     "常见错误：伸手追球导致失衡，支撑膝内扣，接球时落脚。"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://www.whittington.nhs.uk/default.asp?c=46135",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://www.asics.com/no/en-no/asics-advice/guide-to-proprioception-exercises/",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://ucalgary.ca/shred-injuries/all-sports/basketball/single-leg-balance-squat-pass",
+     "read": "page",
+     "covers": "parent"
+    }
+   ],
+   "clip": "clips/single-leg-ball-catch.mp4",
+   "gif": "gifs/single-leg-ball-catch.gif",
+   "poster": "posters/single-leg-ball-catch.jpg",
+   "seconds": 3.2,
+   "reviewed_by_coaches": false
+  },
+  {
    "id": "single-leg-glute-bridge",
    "name": {
     "en": "Single-leg Glute Bridge",
@@ -1793,6 +2474,49 @@
    "reviewed_by_coaches": false
   },
   {
+   "id": "single-leg-hinge-reach",
+   "name": {
+    "en": "Single-leg Hinge Reach",
+    "zh": "单腿髋铰链触点"
+   },
+   "points": {
+    "en": [
+     "Stand on one leg with the knee slightly bent and back tall",
+     "Push the hip back and hinge forward, lifting the other leg behind while one hand reaches down to touch the top of a marker",
+     "Keep the back flat and hips level; stand up by driving the glute of the standing leg",
+     "Main errors: rounding the back, opening the hips, bending the knee into a squat"
+    ],
+    "zh": [
+     "单腿站立，膝盖微屈，背部伸直站高",
+     "髋部向后推，身体前倾，另一条腿向后抬起，同时一只手下伸去碰标志物顶端",
+     "背部保持平直，两侧髋部同高；靠支撑腿臀部发力站起",
+     "常见错误：弓背、髋部向外打开、屈膝变成下蹲"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://fit-pro.com/videos-86-Anterior-Cone-Reach.html",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://ucalgary.ca/shred-injuries/all-sports/soccer/airplane",
+     "read": "page",
+     "covers": "parent"
+    },
+    {
+     "url": "https://www.sussex.ac.uk/sport/documents/single-leg-deadlift-dumbbell-opposite-hand.pdf",
+     "read": "page",
+     "covers": "parent"
+    }
+   ],
+   "clip": "clips/single-leg-hinge-reach.mp4",
+   "gif": "gifs/single-leg-hinge-reach.gif",
+   "poster": "posters/single-leg-hinge-reach.jpg",
+   "seconds": 4.0,
+   "reviewed_by_coaches": false
+  },
+  {
    "id": "single-leg-pogo-jump",
    "name": {
     "en": "Single-leg Pogo Jump",
@@ -1828,6 +2552,49 @@
    "gif": "gifs/single-leg-pogo-jump.gif",
    "poster": "posters/single-leg-pogo-jump.jpg",
    "seconds": 2.52,
+   "reviewed_by_coaches": false
+  },
+  {
+   "id": "single-leg-reach",
+   "name": {
+    "en": "Single-leg Reach",
+    "zh": "单腿站立脚尖点地"
+   },
+   "points": {
+    "en": [
+     "Begin in a single-leg stand, standing knee slightly bent, trunk tall.",
+     "With the free foot, tap a marker on the floor in front, to the side or behind, then return to the start.",
+     "Reach by pushing the hip back and leaning slightly forward, without twisting the pelvis or moving the standing foot.",
+     "Main errors: putting weight on the tapping foot, standing knee caving in, trunk collapsing or twisting."
+    ],
+    "zh": [
+     "从单腿站立开始，支撑腿膝盖微屈，躯干挺直。",
+     "用另一只脚的脚尖向前、向侧或向后轻点地面的标记点，点完回到起点。",
+     "触点时髋部向后推、上身略前倾，但骨盆不转动，支撑脚不移位。",
+     "常见错误：借助触地脚承重，支撑膝内扣，上身塌腰或扭转。"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://www.whittington.nhs.uk/default.asp?c=46135",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://www.nasm.org/resource-center/exercise-library/single-leg-balance-reach-frontal-plane",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://us.physitrack.com/home-exercise-video/sl-star-excursion-%25284-points%2529",
+     "read": "page",
+     "covers": "move"
+    }
+   ],
+   "clip": "clips/single-leg-reach.mp4",
+   "gif": "gifs/single-leg-reach.gif",
+   "poster": "posters/single-leg-reach.jpg",
+   "seconds": 7.0,
    "reviewed_by_coaches": false
   },
   {
@@ -2319,6 +3086,44 @@
    "gif": "gifs/suspension-row.gif",
    "poster": "posters/suspension-row.jpg",
    "seconds": 3.8,
+   "reviewed_by_coaches": false
+  },
+  {
+   "id": "tandem-stance",
+   "name": {
+    "en": "Tandem Stance",
+    "zh": "前后脚串联站立"
+   },
+   "points": {
+    "en": [
+     "Place one heel directly in front of the other toe so the feet form a single line.",
+     "Keep knees soft, arms out to the sides or on the hips, eyes forward.",
+     "Share weight evenly over both feet and stay tall; hold 10 to 30 seconds, then switch the front foot.",
+     "Main errors: feet drifting apart instead of staying in line, and flailing the arms to stay upright."
+    ],
+    "zh": [
+     "一只脚的脚跟紧贴另一只脚的脚尖，前后排成一条直线。",
+     "双腿微屈不锁膝，双臂侧平举或放在髋部，目视前方。",
+     "体重均匀分在两脚，身体保持直立，保持10到30秒后换前脚。",
+     "常见错误：两脚没有排成直线而分开过宽，身体左右摇晃时靠手臂乱挥。"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://www.royaldevon.nhs.uk/media/ikrlbihk/balance-exercises-1000-v1.pdf",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://www.nshealth.ca/sites/default/files/documents/2609.pdf",
+     "read": "page",
+     "covers": "move"
+    }
+   ],
+   "clip": "clips/tandem-stance.mp4",
+   "gif": "gifs/tandem-stance.gif",
+   "poster": "posters/tandem-stance.jpg",
+   "seconds": 5.0,
    "reviewed_by_coaches": false
   },
   {
