@@ -2,6 +2,178 @@
  "licence": "CC-BY-NC-4.0",
  "exercises": [
   {
+   "id": "10-m-acceleration",
+   "name": {
+    "en": "10 m Acceleration",
+    "zh": "站姿10米加速"
+   },
+   "points": {
+    "en": [
+     "Staggered stance, slight forward lean",
+     "Drive the first steps low and hard with big opposite arm swings",
+     "Rise gradually, lengthen steps and stay relaxed",
+     "Look ahead and run through the line before slowing"
+    ],
+    "zh": [
+     "站姿，一脚稍前，身体微前倾",
+     "前几步低而有力，手臂对侧大幅摆动",
+     "逐步抬起身体，步幅变大，保持放松",
+     "目视前方，冲过终点线后再减速"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://simplifaster.com/articles/the-standing-start-and-training-for-a-fast-40-yard-dash/",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://www.nsca.com/contentassets/79174a4ecd01444198cba1c516d9703b/coach-5.4.2-the-need-for-speed-improving-sprinting-performance-in-football-players.pdf",
+     "read": "page",
+     "covers": "parent"
+    },
+    {
+     "url": "https://us.humankinetics.com/blogs/excerpt/here-s-how-to-run-a-faster-40-yard-dash",
+     "read": "page",
+     "covers": "parent"
+    }
+   ],
+   "clip": "clips/10-m-acceleration.mp4",
+   "gif": "gifs/10-m-acceleration.gif",
+   "poster": "posters/10-m-acceleration.jpg",
+   "seconds": 3.8,
+   "reviewed_by_coaches": false
+  },
+  {
+   "id": "20-m-acceleration",
+   "name": {
+    "en": "20 m Acceleration",
+    "zh": "20米加速跑"
+   },
+   "points": {
+    "en": [
+     "Standing start with forward lean, first steps low and strong",
+     "Swing the arms big and opposite, pushing the foot back and down",
+     "Rise gradually and lengthen strides, not standing too early",
+     "Stay relaxed and run through the finish before slowing"
+    ],
+    "zh": [
+     "站姿起动，身体前倾，前几步低而有力",
+     "手臂大幅对侧摆动，脚蹬向后下方",
+     "逐步抬起身体，步幅变大，不要过早站直",
+     "保持放松，跑过终点线再减速"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://www.thenational.academy/teachers/programmes/physical-education-secondary-ks4-gcse-ocr/units/non-examined-assessment-athletics-practical/lessons/sprint-training",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://www.nsca.com/contentassets/79174a4ecd01444198cba1c516d9703b/coach-5.4.2-the-need-for-speed-improving-sprinting-performance-in-football-players.pdf",
+     "read": "page",
+     "covers": "parent"
+    },
+    {
+     "url": "https://simplifaster.com/articles/the-standing-start-and-training-for-a-fast-40-yard-dash/",
+     "read": "page",
+     "covers": "parent"
+    }
+   ],
+   "clip": "clips/20-m-acceleration.mp4",
+   "gif": "gifs/20-m-acceleration.gif",
+   "poster": "posters/20-m-acceleration.jpg",
+   "seconds": 5.9,
+   "reviewed_by_coaches": false
+  },
+  {
+   "id": "45-degree-cut",
+   "name": {
+    "en": "45-degree Cut",
+    "zh": "45°预设变向"
+   },
+   "points": {
+    "en": [
+     "Run forward, lower the weight and shorten steps before the cut",
+     "Plant the outside foot and turn about 45 degrees",
+     "Turn head and shoulders first, then accelerate away",
+     "Keep the knee over the toes, not caving in"
+    ],
+    "zh": [
+     "向前跑，到变向点前降低重心，步子缩短",
+     "外侧脚蹬地，身体转向约45°的新方向",
+     "头和肩先转向新方向，再加速离开",
+     "膝盖对准脚尖，不要内扣"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://passport.world.rugby/conditioning-for-rugby/advanced-conditioning-for-female-rugby-players/speed-and-agility/agility/designing-agility-training-programs-for-female-youth-players/",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://www.medstarhealth.org/-/media/project/mho/medstar/services/pdf/dynamic-warmup-agility-progression-2016.pdf",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://passport.world.rugby/injury-prevention-and-risk-management/activate/under-15-age-13-15-years/level-3/part-d/",
+     "read": "page",
+     "covers": "parent"
+    }
+   ],
+   "clip": "clips/45-degree-cut.mp4",
+   "gif": "gifs/45-degree-cut.gif",
+   "poster": "posters/45-degree-cut.jpg",
+   "seconds": 2.6,
+   "reviewed_by_coaches": false
+  },
+  {
+   "id": "5-m-acceleration",
+   "name": {
+    "en": "5 m Acceleration",
+    "zh": "站姿5米加速"
+   },
+   "points": {
+    "en": [
+     "Staggered stance, one foot slightly forward, slight forward lean",
+     "Push back hard on the first step with opposite arms swinging",
+     "Take low, short early steps with a forward lean",
+     "Let the body rise gradually as the steps lengthen, and run past the 5 m line before slowing"
+    ],
+    "zh": [
+     "站姿，一脚稍前，身体微前倾",
+     "第一步向后蹬地，手臂对侧摆动",
+     "前几步低而短，身体向前倾斜",
+     "随着步幅变大逐步抬起身体，冲过5米线后再减速"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://simplifaster.com/articles/the-standing-start-and-training-for-a-fast-40-yard-dash/",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://www.nsca.com/contentassets/79174a4ecd01444198cba1c516d9703b/coach-5.4.2-the-need-for-speed-improving-sprinting-performance-in-football-players.pdf",
+     "read": "page",
+     "covers": "parent"
+    },
+    {
+     "url": "https://athleticsweekly.com/performance/training-cat/coaching/sprint-start-tips-2978/",
+     "read": "page",
+     "covers": "parent"
+    }
+   ],
+   "clip": "clips/5-m-acceleration.mp4",
+   "gif": "gifs/5-m-acceleration.gif",
+   "poster": "posters/5-m-acceleration.jpg",
+   "seconds": 2.7,
+   "reviewed_by_coaches": false
+  },
+  {
    "id": "90-degree-cut",
    "name": {
     "en": "90-degree Cut",
@@ -118,6 +290,49 @@
    "gif": "gifs/a-skip.gif",
    "poster": "posters/a-skip.jpg",
    "seconds": 2.4,
+   "reviewed_by_coaches": false
+  },
+  {
+   "id": "acceleration-deceleration-drill",
+   "name": {
+    "en": "Acceleration-deceleration Drill",
+    "zh": "快速加速与减速"
+   },
+   "points": {
+    "en": [
+     "Accelerate hard for a few steps with a forward lean",
+     "At the mark lower the weight, sit the hips back and shorten steps",
+     "Brake with both feet, knees bent, trunk slightly forward",
+     "Settle, then go again; do not lock the knees when slowing"
+    ],
+    "zh": [
+     "先快速加速几步，身体前倾，步幅逐步变大",
+     "在标记处开始降低重心，髋后坐，步子变短",
+     "用双脚制动，膝盖弯曲，躯干稍前倾",
+     "站稳后可再次加速，减速时不要锁膝"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://ucalgary.ca/shred-injuries/all-sports/soccer/quick-start-and-stops",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://blog.voltathletics.com/home/2018/11/5/ltad-part-4-see-jack-zig-and-zag",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://www.ucalgary.ca/shred-injuries/all-sports/basketball/forward-run-progressing-speed",
+     "read": "page",
+     "covers": "parent"
+    }
+   ],
+   "clip": "clips/acceleration-deceleration-drill.mp4",
+   "gif": "gifs/acceleration-deceleration-drill.gif",
+   "poster": "posters/acceleration-deceleration-drill.jpg",
+   "seconds": 4.0,
    "reviewed_by_coaches": false
   },
   {
@@ -710,6 +925,49 @@
    "gif": "gifs/box-squat.gif",
    "poster": "posters/box-squat.jpg",
    "seconds": 4.2,
+   "reviewed_by_coaches": false
+  },
+  {
+   "id": "build-up-sprint",
+   "name": {
+    "en": "Build-up Sprint",
+    "zh": "渐进加速跑"
+   },
+   "points": {
+    "en": [
+     "Accelerate gradually from relaxed to fast",
+     "Add a little speed about every 10 m",
+     "Move from forward lean to upright as speed builds",
+     "Reach top speed at the end while staying relaxed"
+    ],
+    "zh": [
+     "从慢到快逐步加速，开始时放松",
+     "每10米左右速度增加一点",
+     "身体逐步从前倾转为直立",
+     "最后阶段全速，但保持放松不紧张"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://brianmac.co.uk/sprints/sprintdrills.htm",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://coachathletics.com.au/sprints-sessions",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://www.nsca.com/contentassets/79174a4ecd01444198cba1c516d9703b/coach-5.4.2-the-need-for-speed-improving-sprinting-performance-in-football-players.pdf",
+     "read": "page",
+     "covers": "parent"
+    }
+   ],
+   "clip": "clips/build-up-sprint.mp4",
+   "gif": "gifs/build-up-sprint.gif",
+   "poster": "posters/build-up-sprint.jpg",
+   "seconds": 5.0,
    "reviewed_by_coaches": false
   },
   {
@@ -1383,6 +1641,44 @@
    "reviewed_by_coaches": false
   },
   {
+   "id": "easy-continuous-run",
+   "name": {
+    "en": "Easy Continuous Run",
+    "zh": "持续低强度跑"
+   },
+   "points": {
+    "en": [
+     "Tall trunk with a slight forward lean, eyes ahead",
+     "Elbows about 90 degrees, arms swinging front to back, shoulders relaxed",
+     "Light, short steps with the foot landing under the body on the mid-forefoot",
+     "Breathe evenly at a pace where you can still talk"
+    ],
+    "zh": [
+     "躯干直立，稍微前倾，眼看前方",
+     "手肘弯曲约90°，手臂前后摆动，肩膀放松",
+     "步子小而轻，脚落在身体下方，用前中脚掌着地",
+     "呼吸均匀，能说话的速度"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://www.hprc-online.org/social-fitness/family-optimization/running-strategies-children-and-teens",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://www.hss.edu/health-library/move-better/proper-running-form",
+     "read": "page",
+     "covers": "move"
+    }
+   ],
+   "clip": "clips/easy-continuous-run.mp4",
+   "gif": "gifs/easy-continuous-run.gif",
+   "poster": "posters/easy-continuous-run.jpg",
+   "seconds": 2.88,
+   "reviewed_by_coaches": false
+  },
+  {
    "id": "easy-rope-skipping-intervals",
    "name": {
     "en": "Easy Rope Skipping Intervals",
@@ -1502,6 +1798,49 @@
    "reviewed_by_coaches": false
   },
   {
+   "id": "flying-sprint",
+   "name": {
+    "en": "Flying Sprint",
+    "zh": "行进间短距离高速跑"
+   },
+   "points": {
+    "en": [
+     "Build up over 15 to 20 m to near top speed",
+     "Stay relaxed and tall through the timed section with long strides",
+     "Swing the arms opposite, elbows about 90 degrees, feet landing under the body",
+     "Keep shoulders and neck loose, run through the finish and slow down gradually"
+    ],
+    "zh": [
+     "先用15–20米逐步加速到接近最高速度",
+     "进入计时段后保持放松，身体直立，步幅大",
+     "手臂对侧摆动，肘约90°，脚落在身体下方",
+     "肩颈放松，全速跑过终点后逐步减速"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://www.nsca.com/contentassets/79174a4ecd01444198cba1c516d9703b/coach-5.4.2-the-need-for-speed-improving-sprinting-performance-in-football-players.pdf",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://us.humankinetics.com/blogs/excerpt/the-anatomy-of-flying",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://coachathletics.com.au/sprints-sessions",
+     "read": "page",
+     "covers": "move"
+    }
+   ],
+   "clip": "clips/flying-sprint.mp4",
+   "gif": "gifs/flying-sprint.gif",
+   "poster": "posters/flying-sprint.jpg",
+   "seconds": 1.8,
+   "reviewed_by_coaches": false
+  },
+  {
    "id": "forward-backward-line-hop",
    "name": {
     "en": "Forward-backward Line Hop",
@@ -1537,6 +1876,49 @@
    "gif": "gifs/forward-backward-line-hop.gif",
    "poster": "posters/forward-backward-line-hop.jpg",
    "seconds": 2.64,
+   "reviewed_by_coaches": false
+  },
+  {
+   "id": "forward-backward-transition",
+   "name": {
+    "en": "Forward-backward Transition",
+    "zh": "前后移动转换"
+   },
+   "points": {
+    "en": [
+     "Athletic stance, knees bent, low weight",
+     "Run forward a few steps, then lower and switch to backpedalling",
+     "Make the steps short and quick at the switch, no standing up",
+     "Switch back to forward running with control"
+    ],
+    "zh": [
+     "运动姿势站好，膝微屈，重心低",
+     "向前跑几步，然后降低重心，换成后退跑",
+     "转换时脚步变短变快，不要站直",
+     "再从后退跑转回向前，保持稳定"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://ucalgary.ca/shred-injuries/all-sports/field-hockey/shuttle-runs",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://www.medstarhealth.org/-/media/project/mho/medstar/services/pdf/dynamic-warmup-agility-progression-2016.pdf",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://blog.voltathletics.com/home/2018/11/5/ltad-part-4-see-jack-zig-and-zag",
+     "read": "page",
+     "covers": "move"
+    }
+   ],
+   "clip": "clips/forward-backward-transition.mp4",
+   "gif": "gifs/forward-backward-transition.gif",
+   "poster": "posters/forward-backward-transition.jpg",
+   "seconds": 3.36,
    "reviewed_by_coaches": false
   },
   {
@@ -1786,6 +2168,49 @@
    "gif": "gifs/half-kneeling-single-arm-press.gif",
    "poster": "posters/half-kneeling-single-arm-press.jpg",
    "seconds": 4.0,
+   "reviewed_by_coaches": false
+  },
+  {
+   "id": "half-kneeling-start",
+   "name": {
+    "en": "Half-kneeling Start",
+    "zh": "半跪姿启动"
+   },
+   "points": {
+    "en": [
+     "One knee down, the other foot flat with the front knee near 90 degrees, trunk upright",
+     "Shift weight slightly forward, arms opposite the legs",
+     "On the start push through the front foot and swing the back knee through",
+     "Take low early steps with forward lean, then rise"
+    ],
+    "zh": [
+     "一膝跪地，另一脚踩平，前膝约90°，躯干直立",
+     "重心稍前移，手臂对侧准备",
+     "起动时用前脚蹬地，后膝离地向前摆",
+     "前几步低，身体前倾，再逐步抬起"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://theprehabguys.com/vimeo-video/half-kneeling-to-sprint/",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://simplifaster.com/articles/sprint-start-variations-speed-training/",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://www.thenational.academy/teachers/programmes/physical-education-secondary-ks4-gcse-ocr/units/non-examined-assessment-athletics-practical/lessons/sprint-training",
+     "read": "page",
+     "covers": "parent"
+    }
+   ],
+   "clip": "clips/half-kneeling-start.mp4",
+   "gif": "gifs/half-kneeling-start.gif",
+   "poster": "posters/half-kneeling-start.jpg",
+   "seconds": 3.1,
    "reviewed_by_coaches": false
   },
   {
@@ -2864,6 +3289,92 @@
    "reviewed_by_coaches": false
   },
   {
+   "id": "low-step-up-intervals",
+   "name": {
+    "en": "Low Step-up Intervals",
+    "zh": "登低台阶间歇"
+   },
+   "points": {
+    "en": [
+     "Use a low, stable step that cannot slide; stand in front of it, trunk upright",
+     "Place one whole foot on the step and stand up using that leg",
+     "Step back down slowly and alternate legs",
+     "Keep the hips level and do not push off the other leg"
+    ],
+    "zh": [
+     "选低而稳、不会滑动的台阶，站在台阶前，躯干直立",
+     "一脚整个脚掌踩上台阶，用这条腿的力量站起来",
+     "再慢慢退下，左右腿交替",
+     "髋部保持水平，不要借另一条腿的力"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://www.physitrack.com/en-gb/exercise-library/how-to-perform-the-step-up-exercise",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://www.puregym.com/exercises/glutes/step-ups/step-up/",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://sportnz.org.nz/media/2022/kiwidex-circuits-and-challenge-courses.pdf",
+     "read": "page",
+     "covers": "move"
+    }
+   ],
+   "clip": "clips/low-step-up-intervals.mp4",
+   "gif": "gifs/low-step-up-intervals.gif",
+   "poster": "posters/low-step-up-intervals.jpg",
+   "seconds": 5.6,
+   "reviewed_by_coaches": false
+  },
+  {
+   "id": "marching-in-place-intervals",
+   "name": {
+    "en": "Marching in Place Intervals",
+    "zh": "原地踏步间歇"
+   },
+   "points": {
+    "en": [
+     "Stand tall, eyes ahead",
+     "Lift knees alternately to hip height, opposite arms swinging",
+     "Land lightly on the balls of the feet at a steady rhythm",
+     "Work for the set time and recover with relaxed breathing"
+    ],
+    "zh": [
+     "站直，躯干挺直，眼看前方",
+     "交替抬膝到髋高，对侧手臂摆动",
+     "前脚掌轻落，节奏稳定",
+     "按设定的时间做，休息时放松呼吸"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://us.physitrack.com/home-exercise-video/marching-on-spot-with-arms",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://www.ouh.nhs.uk/media/kkpcxire/106311outpatients.pdf",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://ucalgary.ca/shred-injuries/all-sports/soccer/high-knees",
+     "read": "page",
+     "covers": "parent"
+    }
+   ],
+   "clip": "clips/marching-in-place-intervals.mp4",
+   "gif": "gifs/marching-in-place-intervals.gif",
+   "poster": "posters/marching-in-place-intervals.jpg",
+   "seconds": 2.24,
+   "reviewed_by_coaches": false
+  },
+  {
    "id": "modified-side-plank",
    "name": {
     "en": "Modified Side Plank",
@@ -3322,6 +3833,92 @@
    "reviewed_by_coaches": false
   },
   {
+   "id": "partner-mirror-movement",
+   "name": {
+    "en": "Partner Mirror Movement",
+    "zh": "双人镜像动作"
+   },
+   "points": {
+    "en": [
+     "Two people face each other in an athletic stance about two metres apart",
+     "One leads and the other mirrors at the same time",
+     "Start with simple side-to-side and forward-back moves",
+     "Watch the partner's trunk and speed up gradually"
+    ],
+    "zh": [
+     "两人面对面，运动姿势，距离约两米",
+     "一人做动作，另一人同步镜像",
+     "动作先从简单的左右、前后开始",
+     "专注看对方躯干，动作慢开始、逐步加快"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://education.gov.scot/media/aamd5obo/hwb10-better-movers-and-thinkers-scaffolding-practices.pdf",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://www.prosportsexperience.com/blog/2026/09/09/indoor-drills-young-athletes/",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://ucalgary.ca/shred-injuries/all-sports/ice-hockey/partner-mirroring",
+     "read": "page",
+     "covers": "parent"
+    }
+   ],
+   "clip": "clips/partner-mirror-movement.mp4",
+   "gif": "gifs/partner-mirror-movement.gif",
+   "poster": "posters/partner-mirror-movement.jpg",
+   "seconds": 5.6,
+   "reviewed_by_coaches": false
+  },
+  {
+   "id": "partner-synchronisation-drill",
+   "name": {
+    "en": "Partner Synchronisation Drill",
+    "zh": "双人同步复杂动作组合"
+   },
+   "points": {
+    "en": [
+     "Two people face each other or stand side by side in an athletic stance",
+     "One leads and the other moves at the same time, in sync",
+     "Build the combination from simple to complex, one step at a time",
+     "Watch your partner and keep the same beat without rushing"
+    ],
+    "zh": [
+     "两人面对或并排，运动姿势",
+     "一人做动作，另一人同时跟随，动作要同步",
+     "动作组合从简单到复杂，一步一步加",
+     "专注看对方，节奏一致，不要抢拍"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://education.gov.scot/media/aamd5obo/hwb10-better-movers-and-thinkers-scaffolding-practices.pdf",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://sparkpe.org/wp-content/uploads/SPARK_36_Mirror_Mirror_WEB.pdf",
+     "read": "page",
+     "covers": "parent"
+    },
+    {
+     "url": "https://www.thenational.academy/teachers/programmes/physical-education-primary-ks2/units/gymnastics-matching-and-mirroring/lessons/mirroring",
+     "read": "page",
+     "covers": "parent"
+    }
+   ],
+   "clip": "clips/partner-synchronisation-drill.mp4",
+   "gif": "gifs/partner-synchronisation-drill.gif",
+   "poster": "posters/partner-synchronisation-drill.jpg",
+   "seconds": 5.6,
+   "reviewed_by_coaches": false
+  },
+  {
    "id": "perturbation-single-leg-balance",
    "name": {
     "en": "Perturbation Single-leg Balance",
@@ -3476,6 +4073,49 @@
    "gif": "gifs/pro-agility-shuttle.gif",
    "poster": "posters/pro-agility-shuttle.jpg",
    "seconds": 6.0,
+   "reviewed_by_coaches": false
+  },
+  {
+   "id": "prone-start",
+   "name": {
+    "en": "Prone Start",
+    "zh": "俯卧姿启动"
+   },
+   "points": {
+    "en": [
+     "Lie face down behind the line, hands beside the shoulders, head forward",
+     "On the signal press up fast",
+     "Push off the feet and sprint out with low, strong first steps",
+     "Keep the eyes on the ground a few metres ahead at first, then rise gradually and look forward"
+    ],
+    "zh": [
+     "面朝下趴在起跑线后，双手放在肩旁，头向前",
+     "听信号后双手撑地，迅速起身",
+     "脚蹬地向前冲出，前几步低而有力",
+     "起身时先看前方几米的地面，再逐步抬起身体看向前方"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://theprehabguys.com/vimeo-video/prone-to-short-sprint/",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://simplifaster.com/articles/sprint-start-variations-speed-training/",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://athleticsweekly.com/performance/training-cat/coaching/sprint-start-tips-2978/",
+     "read": "page",
+     "covers": "parent"
+    }
+   ],
+   "clip": "clips/prone-start.mp4",
+   "gif": "gifs/prone-start.gif",
+   "poster": "posters/prone-start.jpg",
+   "seconds": 3.5,
    "reviewed_by_coaches": false
   },
   {
@@ -3818,6 +4458,49 @@
    "gif": "gifs/reactive-single-leg-catch.gif",
    "poster": "posters/reactive-single-leg-catch.jpg",
    "seconds": 7.8,
+   "reviewed_by_coaches": false
+  },
+  {
+   "id": "repeated-acceleration-deceleration",
+   "name": {
+    "en": "Repeated Acceleration-deceleration",
+    "zh": "重复加速与制动"
+   },
+   "points": {
+    "en": [
+     "Accelerate hard for a few steps with a forward lean",
+     "Lower the weight at the mark, hips back, and brake with both feet",
+     "Settle, then accelerate again with knees over the toes",
+     "Recover between sets and keep braking quality"
+    ],
+    "zh": [
+     "先快速加速几步，身体前倾",
+     "标记前降低重心，髋后坐，用双脚制动",
+     "站稳后再次加速，膝盖对准脚尖",
+     "休息段呼吸恢复，保持制动质量"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://ucalgary.ca/shred-injuries/all-sports/soccer/quick-start-and-stops",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://passport.world.rugby/conditioning-for-rugby/introduction-to-conditioning-youth/speed-and-agility/deceleration/",
+     "read": "page",
+     "covers": "parent"
+    },
+    {
+     "url": "https://passport.world.rugby/conditioning-for-rugby/introduction-to-conditioning-youth/speed-and-agility/acceleration/",
+     "read": "page",
+     "covers": "parent"
+    }
+   ],
+   "clip": "clips/repeated-acceleration-deceleration.mp4",
+   "gif": "gifs/repeated-acceleration-deceleration.gif",
+   "poster": "posters/repeated-acceleration-deceleration.jpg",
+   "seconds": 7.14,
    "reviewed_by_coaches": false
   },
   {
@@ -5061,6 +5744,49 @@
    "reviewed_by_coaches": false
   },
   {
+   "id": "sprint-brake-reaccelerate",
+   "name": {
+    "en": "Sprint-brake-reaccelerate",
+    "zh": "加速—制动—再次加速"
+   },
+   "points": {
+    "en": [
+     "Accelerate hard for a few steps with a forward lean",
+     "At the mark lower the weight, sit the hips back and brake with both feet",
+     "Settle for a second or two with knees over the toes",
+     "Accelerate again straight away with low, strong steps"
+    ],
+    "zh": [
+     "先全速加速几步，身体前倾",
+     "到标记处降低重心，髋后坐，用双脚制动",
+     "站稳一两秒，膝盖对准脚尖",
+     "立刻再次低而有力地加速"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://ucalgary.ca/shred-injuries/all-sports/soccer/quick-start-and-stops",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://blog.voltathletics.com/home/2018/11/5/ltad-part-4-see-jack-zig-and-zag",
+     "read": "page",
+     "covers": "parent"
+    },
+    {
+     "url": "https://passport.world.rugby/injury-prevention-and-risk-management/activate/under-15-age-13-15-years/level-3/part-d/",
+     "read": "page",
+     "covers": "parent"
+    }
+   ],
+   "clip": "clips/sprint-brake-reaccelerate.mp4",
+   "gif": "gifs/sprint-brake-reaccelerate.gif",
+   "poster": "posters/sprint-brake-reaccelerate.jpg",
+   "seconds": 4.9,
+   "reviewed_by_coaches": false
+  },
+  {
    "id": "squat-jump",
    "name": {
     "en": "Squat Jump",
@@ -5380,6 +6106,49 @@
    "reviewed_by_coaches": false
   },
   {
+   "id": "tempo-run",
+   "name": {
+    "en": "Tempo Run",
+    "zh": "中等强度节奏跑"
+   },
+   "points": {
+    "en": [
+     "Tall trunk with a slight forward lean, eyes ahead",
+     "Arms swinging front to back, elbows about 90 degrees",
+     "Light steps at moderate effort, short sentences only",
+     "Hold a steady rhythm and do not start too fast"
+    ],
+    "zh": [
+     "躯干直立，稍微前倾，眼看前方",
+     "手臂前后摆动，肘约90°",
+     "步子轻，保持中等强度，能说短句的速度",
+     "节奏稳定，不要一开始就冲太快"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://www.nike.com/a/tempo-running-workout-benefits",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://www.hss.edu/health-library/move-better/proper-running-form",
+     "read": "page",
+     "covers": "parent"
+    },
+    {
+     "url": "https://www.youthsporttrust.org/media/0sxbysqh/running-endurance.pdf",
+     "read": "page",
+     "covers": "parent"
+    }
+   ],
+   "clip": "clips/tempo-run.mp4",
+   "gif": "gifs/tempo-run.gif",
+   "poster": "posters/tempo-run.jpg",
+   "seconds": 2.56,
+   "reviewed_by_coaches": false
+  },
+  {
    "id": "trap-bar-deadlift",
    "name": {
     "en": "Trap Bar Deadlift",
@@ -5620,6 +6389,87 @@
    "gif": "gifs/wall-sprint-drill.gif",
    "poster": "posters/wall-sprint-drill.jpg",
    "seconds": 4.8,
+   "reviewed_by_coaches": false
+  },
+  {
+   "id": "wall-switch",
+   "name": {
+    "en": "Wall Switch",
+    "zh": "靠墙交替提膝"
+   },
+   "points": {
+    "en": [
+     "Lean on the wall in a straight line, hands on the wall",
+     "Lift one knee while the other leg stays extended on the toes",
+     "Switch quickly with the same knee height each time",
+     "Keep the back straight, no bending or sagging hips"
+    ],
+    "zh": [
+     "身体斜靠墙，成直线，双手扶墙",
+     "一腿抬膝，另一腿伸直，脚尖着地",
+     "快速换腿，抬膝高度一致",
+     "背部挺直，不要弯腰或塌髋"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://us.humankinetics.com/blogs/excerpt/court-speed-potentiation-for-tennis-players",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://www.nsca.com/contentassets/79174a4ecd01444198cba1c516d9703b/coach-5.4.2-the-need-for-speed-improving-sprinting-performance-in-football-players.pdf",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://coachathletics.com.au/sprints-sessions",
+     "read": "page",
+     "covers": "move"
+    }
+   ],
+   "clip": "clips/wall-switch.mp4",
+   "gif": "gifs/wall-switch.gif",
+   "poster": "posters/wall-switch.jpg",
+   "seconds": 3.2,
+   "reviewed_by_coaches": false
+  },
+  {
+   "id": "zigzag-run",
+   "name": {
+    "en": "Zigzag Run",
+    "zh": "Z字变向跑"
+   },
+   "points": {
+    "en": [
+     "Cones in a zigzag; sprint to the first cone",
+     "Plant the outside foot, lower the weight, and turn toward the next cone",
+     "Accelerate straight away after each turn, staying low",
+     "Knee over the toes, eyes on the next target"
+    ],
+    "zh": [
+     "锥桶摆成Z字，向前冲到第一个锥桶",
+     "外侧脚踩地，降低重心，转向下一个锥桶",
+     "转向后立刻加速，每个弯都保持低重心",
+     "膝盖对准脚尖，头和眼看下一个目标"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://us.humankinetics.com/blogs/excerpt/cone-zigzag-run",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://www.ucalgary.ca/shred-injuries/all-sports/soccer/zig-zag-running",
+     "read": "page",
+     "covers": "move"
+    }
+   ],
+   "clip": "clips/zigzag-run.mp4",
+   "gif": "gifs/zigzag-run.gif",
+   "poster": "posters/zigzag-run.jpg",
+   "seconds": 2.8,
    "reviewed_by_coaches": false
   }
  ]

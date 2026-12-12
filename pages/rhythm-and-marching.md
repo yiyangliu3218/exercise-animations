@@ -92,3 +92,55 @@ Sources: [education.gov.scot](https://education.gov.scot/media/aamd5obo/hwb10-be
 4. React fast to each new number, slow first then faster
 
 Sources: [blog.voltathletics.com](https://blog.voltathletics.com/home/2018/11/5/ltad-part-4-see-jack-zig-and-zag), [education.gov.scot](https://education.gov.scot/media/aamd5obo/hwb10-better-movers-and-thinkers-scaffolding-practices.pdf) (covers the basic form of this move), [ucalgary.ca](https://ucalgary.ca/shred-injuries/all-sports/ice-hockey/quick-feet-reaction) (covers the basic form of this move)
+
+<a name="partner-mirror-movement"></a>
+
+## Partner Mirror Movement
+
+<a href="../clips/partner-mirror-movement.mp4"><img src="../gifs/partner-mirror-movement.gif" width="320" height="240" alt="Partner Mirror Movement"></a>
+
+1. Two people face each other in an athletic stance about two metres apart
+2. One leads and the other mirrors at the same time
+3. Start with simple side-to-side and forward-back moves
+4. Watch the partner's trunk and speed up gradually
+
+Sources: [education.gov.scot](https://education.gov.scot/media/aamd5obo/hwb10-better-movers-and-thinkers-scaffolding-practices.pdf), [prosportsexperience.com](https://www.prosportsexperience.com/blog/2026/09/09/indoor-drills-young-athletes/), [ucalgary.ca](https://ucalgary.ca/shred-injuries/all-sports/ice-hockey/partner-mirroring) (covers the basic form of this move)
+
+<a name="partner-synchronisation-drill"></a>
+
+## Partner Synchronisation Drill
+
+<a href="../clips/partner-synchronisation-drill.mp4"><img src="../gifs/partner-synchronisation-drill.gif" width="320" height="240" alt="Partner Synchronisation Drill"></a>
+
+1. Two people face each other or stand side by side in an athletic stance
+2. One leads and the other moves at the same time, in sync
+3. Build the combination from simple to complex, one step at a time
+4. Watch your partner and keep the same beat without rushing
+
+Sources: [education.gov.scot](https://education.gov.scot/media/aamd5obo/hwb10-better-movers-and-thinkers-scaffolding-practices.pdf), [sparkpe.org](https://sparkpe.org/wp-content/uploads/SPARK_36_Mirror_Mirror_WEB.pdf) (covers the basic form of this move), [thenational.academy](https://www.thenational.academy/teachers/programmes/physical-education-primary-ks2/units/gymnastics-matching-and-mirroring/lessons/mirroring) (covers the basic form of this move)
+
+<a name="marching-in-place-intervals"></a>
+
+## Marching in Place Intervals
+
+<a href="../clips/marching-in-place-intervals.mp4"><img src="../gifs/marching-in-place-intervals.gif" width="320" height="240" alt="Marching in Place Intervals"></a>
+
+1. Stand tall, eyes ahead
+2. Lift knees alternately to hip height, opposite arms swinging
+3. Land lightly on the balls of the feet at a steady rhythm
+4. Work for the set time and recover with relaxed breathing
+
+Sources: [us.physitrack.com](https://us.physitrack.com/home-exercise-video/marching-on-spot-with-arms), [ouh.nhs.uk](https://www.ouh.nhs.uk/media/kkpcxire/106311outpatients.pdf), [ucalgary.ca](https://ucalgary.ca/shred-injuries/all-sports/soccer/high-knees) (covers the basic form of this move)
+
+<a name="low-step-up-intervals"></a>
+
+## Low Step-up Intervals
+
+<a href="../clips/low-step-up-intervals.mp4"><img src="../gifs/low-step-up-intervals.gif" width="320" height="240" alt="Low Step-up Intervals"></a>
+
+1. Use a low, stable step that cannot slide; stand in front of it, trunk upright
+2. Place one whole foot on the step and stand up using that leg
+3. Step back down slowly and alternate legs
+4. Keep the hips level and do not push off the other leg
+
+Sources: [physitrack.com](https://www.physitrack.com/en-gb/exercise-library/how-to-perform-the-step-up-exercise), [puregym.com](https://www.puregym.com/exercises/glutes/step-ups/step-up/), [sportnz.org.nz](https://sportnz.org.nz/media/2022/kiwidex-circuits-and-challenge-courses.pdf)

@@ -92,3 +92,55 @@
 4. 数字变化要快速反应，先慢后快
 
 出处：[blog.voltathletics.com](https://blog.voltathletics.com/home/2018/11/5/ltad-part-4-see-jack-zig-and-zag)，[education.gov.scot](https://education.gov.scot/media/aamd5obo/hwb10-better-movers-and-thinkers-scaffolding-practices.pdf)（讲的是它的基础动作），[ucalgary.ca](https://ucalgary.ca/shred-injuries/all-sports/ice-hockey/quick-feet-reaction)（讲的是它的基础动作）
+
+<a name="partner-mirror-movement"></a>
+
+## 双人镜像动作 · Partner Mirror Movement
+
+<a href="../clips/partner-mirror-movement.mp4"><img src="../gifs/partner-mirror-movement.gif" width="320" height="240" alt="双人镜像动作"></a>
+
+1. 两人面对面，运动姿势，距离约两米
+2. 一人做动作，另一人同步镜像
+3. 动作先从简单的左右、前后开始
+4. 专注看对方躯干，动作慢开始、逐步加快
+
+出处：[education.gov.scot](https://education.gov.scot/media/aamd5obo/hwb10-better-movers-and-thinkers-scaffolding-practices.pdf)，[prosportsexperience.com](https://www.prosportsexperience.com/blog/2026/09/09/indoor-drills-young-athletes/)，[ucalgary.ca](https://ucalgary.ca/shred-injuries/all-sports/ice-hockey/partner-mirroring)（讲的是它的基础动作）
+
+<a name="partner-synchronisation-drill"></a>
+
+## 双人同步复杂动作组合 · Partner Synchronisation Drill
+
+<a href="../clips/partner-synchronisation-drill.mp4"><img src="../gifs/partner-synchronisation-drill.gif" width="320" height="240" alt="双人同步复杂动作组合"></a>
+
+1. 两人面对或并排，运动姿势
+2. 一人做动作，另一人同时跟随，动作要同步
+3. 动作组合从简单到复杂，一步一步加
+4. 专注看对方，节奏一致，不要抢拍
+
+出处：[education.gov.scot](https://education.gov.scot/media/aamd5obo/hwb10-better-movers-and-thinkers-scaffolding-practices.pdf)，[sparkpe.org](https://sparkpe.org/wp-content/uploads/SPARK_36_Mirror_Mirror_WEB.pdf)（讲的是它的基础动作），[thenational.academy](https://www.thenational.academy/teachers/programmes/physical-education-primary-ks2/units/gymnastics-matching-and-mirroring/lessons/mirroring)（讲的是它的基础动作）
+
+<a name="marching-in-place-intervals"></a>
+
+## 原地踏步间歇 · Marching in Place Intervals
+
+<a href="../clips/marching-in-place-intervals.mp4"><img src="../gifs/marching-in-place-intervals.gif" width="320" height="240" alt="原地踏步间歇"></a>
+
+1. 站直，躯干挺直，眼看前方
+2. 交替抬膝到髋高，对侧手臂摆动
+3. 前脚掌轻落，节奏稳定
+4. 按设定的时间做，休息时放松呼吸
+
+出处：[us.physitrack.com](https://us.physitrack.com/home-exercise-video/marching-on-spot-with-arms)，[ouh.nhs.uk](https://www.ouh.nhs.uk/media/kkpcxire/106311outpatients.pdf)，[ucalgary.ca](https://ucalgary.ca/shred-injuries/all-sports/soccer/high-knees)（讲的是它的基础动作）
+
+<a name="low-step-up-intervals"></a>
+
+## 登低台阶间歇 · Low Step-up Intervals
+
+<a href="../clips/low-step-up-intervals.mp4"><img src="../gifs/low-step-up-intervals.gif" width="320" height="240" alt="登低台阶间歇"></a>
+
+1. 选低而稳、不会滑动的台阶，站在台阶前，躯干直立
+2. 一脚整个脚掌踩上台阶，用这条腿的力量站起来
+3. 再慢慢退下，左右腿交替
+4. 髋部保持水平，不要借另一条腿的力
+
+出处：[physitrack.com](https://www.physitrack.com/en-gb/exercise-library/how-to-perform-the-step-up-exercise)，[puregym.com](https://www.puregym.com/exercises/glutes/step-ups/step-up/)，[sportnz.org.nz](https://sportnz.org.nz/media/2022/kiwidex-circuits-and-challenge-courses.pdf)
