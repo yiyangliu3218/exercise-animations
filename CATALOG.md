@@ -124,22 +124,42 @@
 ## [Hops and bounds on one leg](pages/one-leg-hops.md)
 
 - [Single-leg Pogo Jump](pages/one-leg-hops.md#single-leg-pogo-jump)
+- [Single-leg Line Hop](pages/one-leg-hops.md#single-leg-line-hop)
+- [Repeated Single-leg Hop](pages/one-leg-hops.md#repeated-single-leg-hop)
+- [Repeated Lateral Single-leg Hop](pages/one-leg-hops.md#repeated-lateral-single-leg-hop)
+- [Multidirectional Single-leg Hop](pages/one-leg-hops.md#multidirectional-single-leg-hop)
 - [Skater Bound](pages/one-leg-hops.md#skater-bound)
+- [Lateral-to-forward Bound](pages/one-leg-hops.md#lateral-to-forward-bound)
+- [Alternating Bounds](pages/one-leg-hops.md#alternating-bounds)
+- [Repeated Bounding](pages/one-leg-hops.md#repeated-bounding)
+- [Forward Hop and Stick](pages/one-leg-hops.md#forward-hop-and-stick)
+- [Lateral Hop and Stick](pages/one-leg-hops.md#lateral-hop-and-stick)
+- [Multidirectional Hop and Stick](pages/one-leg-hops.md#multidirectional-hop-and-stick)
+- [Rotational Hop and Stick](pages/one-leg-hops.md#rotational-hop-and-stick)
 
 ## [Ladder and rope skipping](pages/ladder-and-rope.md)
 
 - [Ladder One Foot In](pages/ladder-and-rope.md#ladder-one-foot-in)
 - [Ladder Two Feet In](pages/ladder-and-rope.md#ladder-two-feet-in)
 - [Ladder In-in Out-out](pages/ladder-and-rope.md#ladder-in-in-out-out)
+- [Lateral Ladder Drill](pages/ladder-and-rope.md#lateral-ladder-drill)
 - [Ickey Shuffle](pages/ladder-and-rope.md#ickey-shuffle)
+- [Cross-over Ladder Drill](pages/ladder-and-rope.md#cross-over-ladder-drill)
+- [Ladder and Ball Catch](pages/ladder-and-rope.md#ladder-and-ball-catch)
 - [Basic Rope Skipping](pages/ladder-and-rope.md#basic-rope-skipping)
 - [Alternate-foot Rope Skip](pages/ladder-and-rope.md#alternate-foot-rope-skip)
+- [Easy Rope Skipping Intervals](pages/ladder-and-rope.md#easy-rope-skipping-intervals)
+- [Rope Tempo Intervals](pages/ladder-and-rope.md#rope-tempo-intervals)
 
 ## [Marching, skipping and rhythm](pages/rhythm-and-marching.md)
 
+- [Jumping Jack](pages/rhythm-and-marching.md#jumping-jack)
+- [Cross Crawl](pages/rhythm-and-marching.md#cross-crawl)
 - [A March](pages/rhythm-and-marching.md#a-march)
 - [A Skip](pages/rhythm-and-marching.md#a-skip)
 - [Carioca Step](pages/rhythm-and-marching.md#carioca-step)
+- [Dual-task Footwork](pages/rhythm-and-marching.md#dual-task-footwork)
+- [Cognitive-motor Dual Task](pages/rhythm-and-marching.md#cognitive-motor-dual-task)
 
 ## [Starts and straight running](pages/running.md)
 

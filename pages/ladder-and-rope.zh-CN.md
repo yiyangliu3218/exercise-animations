@@ -42,6 +42,19 @@
 
 出处：[nike.com](https://www.nike.com/a/agility-ladder-drills)，[orthobethesda.com](https://www.orthobethesda.com/uploads/2020/05/agility-ladder.pdf)
 
+<a name="lateral-ladder-drill"></a>
+
+## 绳梯侧向移动 · Lateral Ladder Drill
+
+<a href="../clips/lateral-ladder-drill.mp4"><img src="../gifs/lateral-ladder-drill.gif" width="320" height="240" alt="绳梯侧向移动"></a>
+
+1. 侧对绳梯，脚平行，膝微屈，重心低
+2. 一脚进格，另一脚跟进，再依次出格
+3. 每一格两步进、两步出，脚步快而小
+4. 脚尖朝前，髋部稳定，不要交叉脚
+
+出处：[orthobethesda.com](https://www.orthobethesda.com/uploads/2020/05/agility-ladder.pdf)，[brianmac.co.uk](https://brianmac.co.uk/agility.htm)，[connecticutchildrens.org](https://www.connecticutchildrens.org/sites/default/files/2024-02/ladder_drills.pdf)
+
 <a name="ickey-shuffle"></a>
 
 ## 绳梯进进出步 · Ickey Shuffle
@@ -54,6 +67,32 @@
 4. 脚步小而快，慢速开始，熟练后再加速
 
 出处：[healthline.com](https://www.healthline.com/health/fitness/agility-exercises)，[active.com](https://www.active.com/tennis/articles/the-abcs-of-tennis-footwork?page=2)，[orthobethesda.com](https://www.orthobethesda.com/uploads/2020/05/agility-ladder.pdf)
+
+<a name="cross-over-ladder-drill"></a>
+
+## 绳梯前后交叉步 · Cross-over Ladder Drill
+
+<a href="../clips/cross-over-ladder-drill.mp4"><img src="../gifs/cross-over-ladder-drill.gif" width="320" height="240" alt="绳梯前后交叉步"></a>
+
+1. 站在绳梯一侧，膝微屈
+2. 领先脚侧向迈入格内，另一脚交叉过去：一次从前面，一次从后面
+3. 交叉时髋部转动，脚尖朝前
+4. 目视前方，手臂帮助平衡，先慢后快
+
+出处：[49ers.com](https://www.49ers.com/news/fitness-corner-agility-ladder-drills-549294)，[cdn3.sportngin.com](https://cdn3.sportngin.com/attachments/document/0127/7426/Agility_Ladder_Day_1.pdf)
+
+<a name="ladder-and-ball-catch"></a>
+
+## 绳梯结合抛接球 · Ladder and Ball Catch
+
+<a href="../clips/ladder-and-ball-catch.mp4"><img src="../gifs/ladder-and-ball-catch.gif" width="320" height="240" alt="绳梯结合抛接球"></a>
+
+1. 先熟练绳梯步法，节奏稳定
+2. 在绳梯步法过程中同伴抛球，你用手接球
+3. 眼睛看球，脚步小而快，不要踩绳梯
+4. 接球后继续步法，不要停
+
+出处：[sportplan.net](https://www.sportplan.net/drills/Tennis/Coordination-Fun-Games/Catch-the-ball-inside-the-ladder-camtennis18.jsp)，[lta.org.uk](https://www.lta.org.uk/siteassets/education/file/primary-pe/lesson-18---warm-up---ladders.pdf)（讲的是它的基础动作）
 
 <a name="basic-rope-skipping"></a>
 
@@ -80,3 +119,29 @@
 4. 每次绳过头顶再跳，前脚掌轻落
 
 出处：[us.humankinetics.com](https://us.humankinetics.com/blogs/excerpt/improve-overall-conditioning-with-these-basic-jump-rope-techniques)，[mypepack.gophersport.com](https://mypepack.gophersport.com/lessons/jump-rope-activities/)
+
+<a name="easy-rope-skipping-intervals"></a>
+
+## 低强度跳绳间歇 · Easy Rope Skipping Intervals
+
+<a href="../clips/easy-rope-skipping-intervals.mp4"><img src="../gifs/easy-rope-skipping-intervals.gif" width="320" height="240" alt="低强度跳绳间歇"></a>
+
+1. 手肘靠近身体，用手腕转绳
+2. 双脚并拢或交替，前脚掌轻跳，刚好过绳
+3. 每转一圈跳一次，节奏稳定
+4. 工作与休息时间交替，保持动作轻
+
+出处：[experiencelife.lifetime.life](https://experiencelife.lifetime.life/article/the-jump-rope-hiit-workout/)，[us.humankinetics.com](https://us.humankinetics.com/blogs/excerpt/improve-overall-conditioning-with-these-basic-jump-rope-techniques)
+
+<a name="rope-tempo-intervals"></a>
+
+## 跳绳节奏间歇 · Rope Tempo Intervals
+
+<a href="../clips/rope-tempo-intervals.mp4"><img src="../gifs/rope-tempo-intervals.gif" width="320" height="240" alt="跳绳节奏间歇"></a>
+
+1. 手肘靠近身体，用手腕转绳
+2. 按节奏快慢切换，保持轻跳
+3. 每转一圈跳一次，不多跳
+4. 休息段放松，呼吸平稳
+
+出处：[us.humankinetics.com](https://us.humankinetics.com/blogs/excerpt/improve-overall-conditioning-with-these-basic-jump-rope-techniques)，[experiencelife.lifetime.life](https://experiencelife.lifetime.life/article/the-jump-rope-hiit-workout/)
