@@ -131,3 +131,107 @@ Sources: [outsideonline.com](https://www.outsideonline.com/health/training-perfo
 4. Look ahead, lean slightly forward, slow first then faster
 
 Sources: [coachesclipboard.net](https://www.coachesclipboard.net/youth/2BallDribblingDrills.html), [stpaul.gov](https://www.stpaul.gov/sites/default/files/Media%20Root/Parks%20%26%20Recreation/Muni%20Basketball%20dribbling.pdf)
+
+<a name="non-dominant-hand-dribbling"></a>
+
+## Non-dominant Hand Dribbling
+
+<a href="../clips/non-dominant-hand-dribbling.mp4"><img src="../gifs/non-dominant-hand-dribbling.gif" width="320" height="240" alt="Non-dominant Hand Dribbling"></a>
+
+1. Stand steady, knees soft, ball in the non-dominant hand
+2. Push with the finger pads, not the palm, at waist height or lower
+3. Look ahead rather than at the ball
+4. Relax the arm, lean slightly forward, slow first then faster
+
+Sources: [bellevuewa.gov](https://bellevuewa.gov/sites/default/files/media/pdf_document/youth-sports-basketball-league-practice-drills-examples.pdf), [ussportscamps.com](https://www.ussportscamps.com/tips/basketball/3-tips-to-improve-your-weak-hand)
+
+<a name="ball-control-obstacle-course"></a>
+
+## Ball-control Obstacle Course
+
+<a href="../clips/ball-control-obstacle-course.mp4"><img src="../gifs/ball-control-obstacle-course.gif" width="320" height="240" alt="Ball-control Obstacle Course"></a>
+
+1. Set several obstacles along a route, ball in hand or at the feet
+2. Move forward while controlling the ball, going around or over the obstacles
+3. Eyes on the route, not always on the ball, with small quick steps
+4. Lower the weight and keep balance through obstacles
+
+Sources: [abuhb.nhs.wales](https://abuhb.nhs.wales/files/childrens-ot/ball-skills-general-advice-pdf/), [westmorlandandfurness.gov.uk](https://www.westmorlandandfurness.gov.uk/family-help/send-local-offer/health/childrens-specialist-physical-health-services/childrens-occupational-therapy-service-cumbria/developing-skills-activities/ball-skills), [stpaul.gov](https://www.stpaul.gov/sites/default/files/Media%20Root/Parks%20%26%20Recreation/Muni%20Basketball%20dribbling.pdf) (covers the basic form of this move)
+
+<a name="continuous-passing-drill"></a>
+
+## Continuous Passing Drill
+
+<a href="../clips/continuous-passing-drill.mp4"><img src="../gifs/continuous-passing-drill.gif" width="320" height="240" alt="Continuous Passing Drill"></a>
+
+1. Two partners face each other about three metres apart, feet shoulder-width apart
+2. Eyes on the ball, hands ready
+3. Pass and catch while moving, settling each catch
+4. Make passes accurate, not too high or too fast
+
+Sources: [dt5602vnjxv0c.cloudfront.net](https://dt5602vnjxv0c.cloudfront.net/portals/7607/docs/basketball/passingreceiving.pdf), [littleleague.org](https://www.littleleague.org/university/articles/backyard-tip-same-side-toss/) (covers the basic form of this move)
+
+<a name="overhead-medicine-ball-throw"></a>
+
+## Overhead Medicine Ball Throw
+
+<a href="../clips/overhead-medicine-ball-throw.mp4"><img src="../gifs/overhead-medicine-ball-throw.gif" width="320" height="240" alt="Overhead Medicine Ball Throw"></a>
+
+1. Feet hip-width apart, one foot slightly forward, spine neutral, abs braced
+2. Lift the ball overhead and behind the head with bent elbows, weight shifting slightly back
+3. Drive off the back leg, extending ankle, knee and hip together
+4. Bring the arms forward over the head and throw the ball toward the target
+
+Sources: [worldathletics.org](https://www.worldathletics.org/kids-athletics/teaching-athletics/overarm-throw), [coachesinsider.com](https://coachesinsider.com/lacrosse/med-ball-throws/), [brianmac.co.uk](https://brianmac.co.uk/medball.htm)
+
+<a name="rotational-medicine-ball-throw"></a>
+
+## Rotational Medicine Ball Throw
+
+<a href="../clips/rotational-medicine-ball-throw.mp4"><img src="../gifs/rotational-medicine-ball-throw.gif" width="320" height="240" alt="Rotational Medicine Ball Throw"></a>
+
+1. Stand side-on to a wall, feet shoulder-width apart, knees soft, ball at the hip
+2. Turn the hips first, then the trunk, with the arms finishing the throw
+3. Shift weight from back foot to front, pivoting the rear heel
+4. Follow through facing the wall, then catch or retrieve the ball
+
+Sources: [us.humankinetics.com](https://us.humankinetics.com/blogs/excerpt/rotational-throws), [simplifaster.com](https://simplifaster.com/articles/donatucci-medicine-ball-rotational-throw/), [elitefts.com](https://elitefts.com/blogs/training/elitefts-rotational-med-ball-throw-with-variations)
+
+<a name="step-in-rotational-throw"></a>
+
+## Step-in Rotational Throw
+
+<a href="../clips/step-in-rotational-throw.mp4"><img src="../gifs/step-in-rotational-throw.gif" width="320" height="240" alt="Step-in Rotational Throw"></a>
+
+1. Stand side-on to the target, feet shoulder-width apart, ball at the rear hip
+2. Step toward the wall with the front foot and plant it
+3. Turn hips, then trunk, then arms to throw the ball at the wall
+4. Pivot the rear foot and finish balanced
+
+Sources: [us.humankinetics.com](https://us.humankinetics.com/blogs/excerpt/rotational-throws), [simplifaster.com](https://simplifaster.com/articles/donatucci-medicine-ball-rotational-throw/) (covers the basic form of this move), [elitefts.com](https://elitefts.com/blogs/training/elitefts-rotational-med-ball-throw-with-variations) (covers the basic form of this move)
+
+<a name="reactive-medicine-ball-pass"></a>
+
+## Reactive Medicine Ball Pass
+
+<a href="../clips/reactive-medicine-ball-pass.mp4"><img src="../gifs/reactive-medicine-ball-pass.gif" width="320" height="240" alt="Reactive Medicine Ball Pass"></a>
+
+1. Face a partner or wall, feet hip-width apart, knees soft, hands ready at the chest
+2. Watch the ball and catch with both hands, elbows soft to absorb
+3. Push the ball straight back from the chest, extending hips, knees and ankles
+4. Link catch and throw without a pause
+
+Sources: [brianmac.co.uk](https://www.brianmac.co.uk/armplymo.htm), [app.achievable.me](https://app.achievable.me/study/cscs/learn/program-design-and-technique-for-plyometric-training-plyometric-drill-part-2) (covers the basic form of this move)
+
+<a name="reactive-rotational-throw"></a>
+
+## Reactive Rotational Throw
+
+<a href="../clips/reactive-rotational-throw.mp4"><img src="../gifs/reactive-rotational-throw.gif" width="320" height="240" alt="Reactive Rotational Throw"></a>
+
+1. Stand side-on to a partner or wall, head turned to see the ball, feet shoulder-width apart, knees soft, hands ready
+2. Catch with soft elbows, turning hips and trunk to load
+3. Reverse and rotate hips then trunk to throw the ball away
+4. Finish balanced and ready for the next ball
+
+Sources: [us.humankinetics.com](https://us.humankinetics.com/blogs/excerpt/three-exercises)

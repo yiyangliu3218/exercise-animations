@@ -240,6 +240,49 @@
    "reviewed_by_coaches": false
   },
   {
+   "id": "ball-control-obstacle-course",
+   "name": {
+    "en": "Ball-control Obstacle Course",
+    "zh": "多障碍移动结合球类控制"
+   },
+   "points": {
+    "en": [
+     "Set several obstacles along a route, ball in hand or at the feet",
+     "Move forward while controlling the ball, going around or over the obstacles",
+     "Eyes on the route, not always on the ball, with small quick steps",
+     "Lower the weight and keep balance through obstacles"
+    ],
+    "zh": [
+     "沿路线摆几个障碍物，球在手里或脚下",
+     "边控制球边向前，绕过或跨过障碍物",
+     "眼睛看路线，不总看球，脚步小而快",
+     "通过障碍时降低重心，保持平衡"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://abuhb.nhs.wales/files/childrens-ot/ball-skills-general-advice-pdf/",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://www.westmorlandandfurness.gov.uk/family-help/send-local-offer/health/childrens-specialist-physical-health-services/childrens-occupational-therapy-service-cumbria/developing-skills-activities/ball-skills",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://www.stpaul.gov/sites/default/files/Media%20Root/Parks%20%26%20Recreation/Muni%20Basketball%20dribbling.pdf",
+     "read": "page",
+     "covers": "parent"
+    }
+   ],
+   "clip": "clips/ball-control-obstacle-course.mp4",
+   "gif": "gifs/ball-control-obstacle-course.gif",
+   "poster": "posters/ball-control-obstacle-course.jpg",
+   "seconds": 3.2,
+   "reviewed_by_coaches": false
+  },
+  {
    "id": "band-chest-press",
    "name": {
     "en": "Band Chest Press",
@@ -748,6 +791,44 @@
    "reviewed_by_coaches": false
   },
   {
+   "id": "continuous-passing-drill",
+   "name": {
+    "en": "Continuous Passing Drill",
+    "zh": "持续移动传接球"
+   },
+   "points": {
+    "en": [
+     "Two partners face each other about three metres apart, feet shoulder-width apart",
+     "Eyes on the ball, hands ready",
+     "Pass and catch while moving, settling each catch",
+     "Make passes accurate, not too high or too fast"
+    ],
+    "zh": [
+     "两人面对，距离约三米，脚与肩同宽",
+     "眼睛看球，双手准备接球",
+     "边移动边传接，接稳后再传",
+     "传球要准，不要太高或太快"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://dt5602vnjxv0c.cloudfront.net/portals/7607/docs/basketball/passingreceiving.pdf",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://www.littleleague.org/university/articles/backyard-tip-same-side-toss/",
+     "read": "page",
+     "covers": "parent"
+    }
+   ],
+   "clip": "clips/continuous-passing-drill.mp4",
+   "gif": "gifs/continuous-passing-drill.gif",
+   "poster": "posters/continuous-passing-drill.jpg",
+   "seconds": 4.0,
+   "reviewed_by_coaches": false
+  },
+  {
    "id": "countermovement-jump",
    "name": {
     "en": "Countermovement Jump",
@@ -1183,6 +1264,44 @@
    "reviewed_by_coaches": false
   },
   {
+   "id": "forward-backward-line-hop",
+   "name": {
+    "en": "Forward-backward Line Hop",
+    "zh": "前后越线跳"
+   },
+   "points": {
+    "en": [
+     "Stand behind a line with feet together and knees soft",
+     "Hop forward over the line, then back, along a straight path",
+     "Take off and land with both feet together, close to the line",
+     "Rebound at once and keep the knees from caving in"
+    ],
+    "zh": [
+     "站在一条线后，双脚并拢，膝盖微屈",
+     "沿直线向前小跳过线，再向后跳回",
+     "双脚同时起跳同时落地，落点贴近线",
+     "落地后立刻再跳，膝盖不要内扣"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://www.hss.edu/health-library/conditions-and-treatments/acl-injury-prevention-stay-off-sidelines",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://dt5602vnjxv0c.cloudfront.net/portals/7728/docs/competitive%20program/player%20fitness%20and%20training%20docs/florida%20elite%20injury%20prevention%20program%202019_2020.pdf",
+     "read": "page",
+     "covers": "move"
+    }
+   ],
+   "clip": "clips/forward-backward-line-hop.mp4",
+   "gif": "gifs/forward-backward-line-hop.gif",
+   "poster": "posters/forward-backward-line-hop.jpg",
+   "seconds": 2.64,
+   "reviewed_by_coaches": false
+  },
+  {
    "id": "four-square-jump",
    "name": {
     "en": "Four-square Jump",
@@ -1389,6 +1508,44 @@
    "reviewed_by_coaches": false
   },
   {
+   "id": "half-turn-jump",
+   "name": {
+    "en": "Half-turn Jump",
+    "zh": "180°转体跳"
+   },
+   "points": {
+    "en": [
+     "Stand feet shoulder-width apart, knees soft",
+     "Jump and rotate half a turn, arms helping",
+     "Keep hips and shoulders turning together and land facing backward",
+     "Land on both feet together, knees over toes, and stabilise"
+    ],
+    "zh": [
+     "双脚与肩同宽站立，膝盖微屈",
+     "起跳同时向一侧转体180°，手臂帮助转动",
+     "空中保持髋肩同时转动，落地面朝反方向",
+     "落地双脚同时着地，膝盖对准脚尖，站稳"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://www.chop.edu/sites/default/files/2024-10/Ready-Set-Prevent-Ortho-ACL_0.pdf",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://www.healthlinkbc.ca/healthwise/preventing-acl-injuries",
+     "read": "page",
+     "covers": "move"
+    }
+   ],
+   "clip": "clips/half-turn-jump.mp4",
+   "gif": "gifs/half-turn-jump.gif",
+   "poster": "posters/half-turn-jump.jpg",
+   "seconds": 3.8,
+   "reviewed_by_coaches": false
+  },
+  {
    "id": "hip-hinge",
    "name": {
     "en": "Hip Hinge",
@@ -1467,6 +1624,49 @@
    "gif": "gifs/hip-thrust.gif",
    "poster": "posters/hip-thrust.jpg",
    "seconds": 4.0,
+   "reviewed_by_coaches": false
+  },
+  {
+   "id": "hurdle-hop-to-sprint",
+   "name": {
+    "en": "Hurdle Hop to Sprint",
+    "zh": "低栏跳接短距离加速"
+   },
+   "points": {
+    "en": [
+     "Stand before a short low hurdle, feet together, arms ready",
+     "Hop the hurdle with a quick ground contact",
+     "Accelerate straight into a sprint, leaning forward and lengthening steps",
+     "Push hard in the first strides and keep the head up"
+    ],
+    "zh": [
+     "在短距离低栏前站好，双脚并拢，手臂摆动",
+     "跳过低栏，落地后触地时间要短",
+     "落地立刻向前加速跑，身体前倾，步幅逐步变大",
+     "前几步蹬地要有力，抬头看前方"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://speedendurance.com/2008/06/20/improve-football-speed-immediately-with-four-simple-drills/",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://passport.world.rugby/conditioning-for-rugby/introduction-to-conditioning-youth/speed-and-agility/acceleration/",
+     "read": "page",
+     "covers": "parent"
+    },
+    {
+     "url": "https://coachathletics.com.au/coaching-education/sprinting-technique-development",
+     "read": "page",
+     "covers": "parent"
+    }
+   ],
+   "clip": "clips/hurdle-hop-to-sprint.mp4",
+   "gif": "gifs/hurdle-hop-to-sprint.gif",
+   "poster": "posters/hurdle-hop-to-sprint.jpg",
+   "seconds": 2.75,
    "reviewed_by_coaches": false
   },
   {
@@ -2150,6 +2350,44 @@
    "reviewed_by_coaches": false
   },
   {
+   "id": "low-hurdle-jump",
+   "name": {
+    "en": "Low Hurdle Jump",
+    "zh": "低障碍双脚跳"
+   },
+   "points": {
+    "en": [
+     "Place a low hurdle in front; stand with feet shoulder-width apart in a slight squat",
+     "Swing the arms and jump over with both feet, pulling the knees up",
+     "Land on the balls of the feet and bend the knees to absorb",
+     "Hold the landing or rebound, knees staying over the toes"
+    ],
+    "zh": [
+     "低栏放在身前，双脚与肩同宽，微蹲",
+     "手臂前摆，双脚同时起跳过栏，膝盖向上收",
+     "落地用前脚掌，膝盖弯曲缓冲",
+     "落地后站稳或立刻再跳，保持膝盖对准脚尖"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://brianmac.co.uk/legplymo.htm",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://app.achievable.me/study/cscs/learn/program-design-and-technique-for-plyometric-training-plyometric-drills-part-1",
+     "read": "page",
+     "covers": "move"
+    }
+   ],
+   "clip": "clips/low-hurdle-jump.mp4",
+   "gif": "gifs/low-hurdle-jump.gif",
+   "poster": "posters/low-hurdle-jump.jpg",
+   "seconds": 2.2,
+   "reviewed_by_coaches": false
+  },
+  {
    "id": "modified-side-plank",
    "name": {
     "en": "Modified Side Plank",
@@ -2279,6 +2517,49 @@
    "reviewed_by_coaches": false
   },
   {
+   "id": "multidirectional-hurdle-hop",
+   "name": {
+    "en": "Multidirectional Hurdle Hop",
+    "zh": "多方向低栏连续跳"
+   },
+   "points": {
+    "en": [
+     "Set low hurdles in several directions, forward and sideways",
+     "Feet together, swing the arms and clear the first hurdle",
+     "Rebound straight over the next hurdle, in another direction",
+     "Absorb every landing with knees bent and over the toes"
+    ],
+    "zh": [
+     "低栏朝多个方向摆放（前、侧）",
+     "双脚并拢，手臂摆动，跳过第一栏",
+     "落地后马上跳过另一个方向的下一栏",
+     "每次落地膝盖弯曲缓冲，对准脚尖"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://app.achievable.me/study/cscs/learn/program-design-and-technique-for-plyometric-training-plyometric-drills-part-1",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://brianmac.co.uk/legplymo.htm",
+     "read": "page",
+     "covers": "parent"
+    },
+    {
+     "url": "https://ucalgary.ca/shred-injuries/all-sports/volleyball/compass-2-leg-jumps-continuous",
+     "read": "page",
+     "covers": "parent"
+    }
+   ],
+   "clip": "clips/multidirectional-hurdle-hop.mp4",
+   "gif": "gifs/multidirectional-hurdle-hop.gif",
+   "poster": "posters/multidirectional-hurdle-hop.jpg",
+   "seconds": 2.64,
+   "reviewed_by_coaches": false
+  },
+  {
    "id": "multiplanar-single-leg-reach",
    "name": {
     "en": "Multiplanar Single-leg Reach",
@@ -2322,6 +2603,44 @@
    "reviewed_by_coaches": false
   },
   {
+   "id": "non-dominant-hand-dribbling",
+   "name": {
+    "en": "Non-dominant Hand Dribbling",
+    "zh": "非惯用手运球"
+   },
+   "points": {
+    "en": [
+     "Stand steady, knees soft, ball in the non-dominant hand",
+     "Push with the finger pads, not the palm, at waist height or lower",
+     "Look ahead rather than at the ball",
+     "Relax the arm, lean slightly forward, slow first then faster"
+    ],
+    "zh": [
+     "站稳，膝微屈，球在非惯用手",
+     "用指腹拍球，掌心不贴球，高度不超过腰部",
+     "眼睛看前方，不看球",
+     "手臂放松，身体稍前倾，先慢后快"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://bellevuewa.gov/sites/default/files/media/pdf_document/youth-sports-basketball-league-practice-drills-examples.pdf",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://www.ussportscamps.com/tips/basketball/3-tips-to-improve-your-weak-hand",
+     "read": "page",
+     "covers": "move"
+    }
+   ],
+   "clip": "clips/non-dominant-hand-dribbling.mp4",
+   "gif": "gifs/non-dominant-hand-dribbling.gif",
+   "poster": "posters/non-dominant-hand-dribbling.jpg",
+   "seconds": 3.84,
+   "reviewed_by_coaches": false
+  },
+  {
    "id": "one-hand-toss-and-catch",
    "name": {
     "en": "One-hand Toss and Catch",
@@ -2362,6 +2681,49 @@
    "gif": "gifs/one-hand-toss-and-catch.gif",
    "poster": "posters/one-hand-toss-and-catch.jpg",
    "seconds": 4.8,
+   "reviewed_by_coaches": false
+  },
+  {
+   "id": "overhead-medicine-ball-throw",
+   "name": {
+    "en": "Overhead Medicine Ball Throw",
+    "zh": "轻药球头上前掷"
+   },
+   "points": {
+    "en": [
+     "Feet hip-width apart, one foot slightly forward, spine neutral, abs braced",
+     "Lift the ball overhead and behind the head with bent elbows, weight shifting slightly back",
+     "Drive off the back leg, extending ankle, knee and hip together",
+     "Bring the arms forward over the head and throw the ball toward the target"
+    ],
+    "zh": [
+     "双脚与髋同宽，一脚稍前，脊柱挺直，核心收紧",
+     "双手举球向上向后到头后，手肘弯曲，重心稍后移",
+     "后腿蹬地，踝膝髋一起伸展，重心移向前脚",
+     "手臂向前过头，把球向前掷向目标"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://www.worldathletics.org/kids-athletics/teaching-athletics/overarm-throw",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://coachesinsider.com/lacrosse/med-ball-throws/",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://brianmac.co.uk/medball.htm",
+     "read": "page",
+     "covers": "move"
+    }
+   ],
+   "clip": "clips/overhead-medicine-ball-throw.mp4",
+   "gif": "gifs/overhead-medicine-ball-throw.gif",
+   "poster": "posters/overhead-medicine-ball-throw.jpg",
+   "seconds": 3.5,
    "reviewed_by_coaches": false
   },
   {
@@ -2669,6 +3031,44 @@
    "reviewed_by_coaches": false
   },
   {
+   "id": "quarter-turn-jump",
+   "name": {
+    "en": "Quarter-turn Jump",
+    "zh": "90°转体跳"
+   },
+   "points": {
+    "en": [
+     "Stand feet shoulder-width apart, knees soft",
+     "Jump and turn a quarter turn to one side, arms helping the turn",
+     "Keep hips and shoulders turning together in the air and land facing the new direction",
+     "Land with knees over toes, stabilise, and train both directions"
+    ],
+    "zh": [
+     "双脚与肩同宽站立，膝盖微屈",
+     "起跳同时向一侧转体约90°，手臂帮助转动",
+     "空中保持髋肩一起转，落地面向新方向",
+     "落地膝盖对准脚尖，站稳，两侧都练习"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://www.healthlinkbc.ca/healthwise/preventing-acl-injuries",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://www.chop.edu/sites/default/files/2024-10/Ready-Set-Prevent-Ortho-ACL_0.pdf",
+     "read": "page",
+     "covers": "parent"
+    }
+   ],
+   "clip": "clips/quarter-turn-jump.mp4",
+   "gif": "gifs/quarter-turn-jump.gif",
+   "poster": "posters/quarter-turn-jump.jpg",
+   "seconds": 6.6,
+   "reviewed_by_coaches": false
+  },
+  {
    "id": "reaction-ball-catch",
    "name": {
     "en": "Reaction Ball Catch",
@@ -2704,6 +3104,120 @@
    "gif": "gifs/reaction-ball-catch.gif",
    "poster": "posters/reaction-ball-catch.jpg",
    "seconds": 3.0,
+   "reviewed_by_coaches": false
+  },
+  {
+   "id": "reactive-directional-jump",
+   "name": {
+    "en": "Reactive Directional Jump",
+    "zh": "随机指令反弹跳"
+   },
+   "points": {
+    "en": [
+     "Feet together, knees soft, eyes on the coach or signal",
+     "Jump at once in the called direction, front, back, left or right",
+     "Land softly and hold still, ready for the next signal",
+     "Land with knees over the toes and a stable body"
+    ],
+    "zh": [
+     "双脚并拢，膝微屈，眼睛看教练或信号",
+     "看到信号马上向指定方向（前后左右）跳",
+     "轻轻落地并站稳，准备听下一个信号",
+     "落地时膝盖对准脚尖，身体稳定"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://sparkpe.org/wp-content/uploads/3-6-02-As-I-Say-Positive-Learning-Environment.pdf",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://ucalgary.ca/shred-injuries/all-sports/volleyball/compass-2-leg-jumps-continuous",
+     "read": "page",
+     "covers": "parent"
+    },
+    {
+     "url": "https://tcomn.com/wp-content/uploads/2024/08/FIFA-11-Football.pdf",
+     "read": "page",
+     "covers": "parent"
+    }
+   ],
+   "clip": "clips/reactive-directional-jump.mp4",
+   "gif": "gifs/reactive-directional-jump.gif",
+   "poster": "posters/reactive-directional-jump.jpg",
+   "seconds": 7.6,
+   "reviewed_by_coaches": false
+  },
+  {
+   "id": "reactive-medicine-ball-pass",
+   "name": {
+    "en": "Reactive Medicine Ball Pass",
+    "zh": "药球快速接球再推掷"
+   },
+   "points": {
+    "en": [
+     "Face a partner or wall, feet hip-width apart, knees soft, hands ready at the chest",
+     "Watch the ball and catch with both hands, elbows soft to absorb",
+     "Push the ball straight back from the chest, extending hips, knees and ankles",
+     "Link catch and throw without a pause"
+    ],
+    "zh": [
+     "与同伴或墙相对站立，脚与髋同宽，膝微屈，手在胸前准备",
+     "看球，双手接球，手肘微屈缓冲",
+     "接球后立刻胸前推出，髋膝踝同时伸展",
+     "动作连贯，接与推之间不停顿"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://www.brianmac.co.uk/armplymo.htm",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://app.achievable.me/study/cscs/learn/program-design-and-technique-for-plyometric-training-plyometric-drill-part-2",
+     "read": "page",
+     "covers": "parent"
+    }
+   ],
+   "clip": "clips/reactive-medicine-ball-pass.mp4",
+   "gif": "gifs/reactive-medicine-ball-pass.gif",
+   "poster": "posters/reactive-medicine-ball-pass.jpg",
+   "seconds": 1.48,
+   "reviewed_by_coaches": false
+  },
+  {
+   "id": "reactive-rotational-throw",
+   "name": {
+    "en": "Reactive Rotational Throw",
+    "zh": "轻药球接球反向旋转投掷"
+   },
+   "points": {
+    "en": [
+     "Stand side-on to a partner or wall, head turned to see the ball, feet shoulder-width apart, knees soft, hands ready",
+     "Catch with soft elbows, turning hips and trunk to load",
+     "Reverse and rotate hips then trunk to throw the ball away",
+     "Finish balanced and ready for the next ball"
+    ],
+    "zh": [
+     "侧身对同伴或墙，转头看球，脚与肩同宽，膝微屈，双手准备接球",
+     "接球后手肘微屈缓冲，同时转髋转躯干蓄力",
+     "向反方向转动，转髋、转躯干，把球掷出",
+     "投完站稳，保持身体控制，再准备下一次"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://us.humankinetics.com/blogs/excerpt/three-exercises",
+     "read": "page",
+     "covers": "move"
+    }
+   ],
+   "clip": "clips/reactive-rotational-throw.mp4",
+   "gif": "gifs/reactive-rotational-throw.gif",
+   "poster": "posters/reactive-rotational-throw.jpg",
+   "seconds": 2.08,
    "reviewed_by_coaches": false
   },
   {
@@ -2750,6 +3264,163 @@
    "reviewed_by_coaches": false
   },
   {
+   "id": "repeated-broad-jump",
+   "name": {
+    "en": "Repeated Broad Jump",
+    "zh": "连续立定跳远"
+   },
+   "points": {
+    "en": [
+     "Start from a partial squat with arms swung back",
+     "Jump forward and up, then rebound straight into the next jump",
+     "Bend the knees on each landing with feet under the body",
+     "Stick the final landing without falling forward"
+    ],
+    "zh": [
+     "从半蹲站姿开始，手臂后摆",
+     "向前上方跳出，落地后立刻再跳，不停顿",
+     "每次落地膝盖弯曲缓冲，脚在身体下方",
+     "最后一跳站稳，不要摔倒向前"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://sportnz.org.nz/media/2048/fundamental-movement-jumping.pdf",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://app.achievable.me/study/cscs/learn/program-design-and-technique-for-plyometric-training-plyometric-drills-part-1",
+     "read": "page",
+     "covers": "move"
+    }
+   ],
+   "clip": "clips/repeated-broad-jump.mp4",
+   "gif": "gifs/repeated-broad-jump.gif",
+   "poster": "posters/repeated-broad-jump.jpg",
+   "seconds": 3.6,
+   "reviewed_by_coaches": false
+  },
+  {
+   "id": "repeated-lateral-hop",
+   "name": {
+    "en": "Repeated Lateral Hop",
+    "zh": "侧向连续双脚跳"
+   },
+   "points": {
+    "en": [
+     "Feet together, knees soft, body upright",
+     "Hop side to side in short jumps, rebounding straight away",
+     "Both feet leave and land together along a line",
+     "Land lightly with knees over the toes"
+    ],
+    "zh": [
+     "双脚并拢，膝盖微屈，身体直立",
+     "连续向左右两侧小幅跳，每次落地后马上跳回",
+     "两脚同时起落，落点在同一直线上",
+     "落地轻，膝盖对准脚尖，不内扣"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://www.chop.edu/sites/default/files/2024-10/Ready-Set-Prevent-Ortho-ACL_0.pdf",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://www.healthlinkbc.ca/healthwise/preventing-acl-injuries",
+     "read": "page",
+     "covers": "move"
+    }
+   ],
+   "clip": "clips/repeated-lateral-hop.mp4",
+   "gif": "gifs/repeated-lateral-hop.gif",
+   "poster": "posters/repeated-lateral-hop.jpg",
+   "seconds": 3.0,
+   "reviewed_by_coaches": false
+  },
+  {
+   "id": "repeated-low-hurdle-hop",
+   "name": {
+    "en": "Repeated Low Hurdle Hop",
+    "zh": "低栏连续跳"
+   },
+   "points": {
+    "en": [
+     "Set several low hurdles in a line, spaced to suit the child, about a step apart",
+     "Feet together, swing the arms, hop over the first hurdle",
+     "Land on the balls of the feet and rebound straight over the next",
+     "Pull the knees up and keep them over the toes on landing"
+    ],
+    "zh": [
+     "几个低栏排成一行，间距约一步，按孩子能力调整",
+     "双脚并拢，手臂摆动，起跳过第一栏",
+     "落地用前脚掌，立刻起跳过下一栏",
+     "膝盖向上收，落地膝盖对准脚尖"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://brianmac.co.uk/legplymo.htm",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://app.achievable.me/study/cscs/learn/program-design-and-technique-for-plyometric-training-plyometric-drills-part-1",
+     "read": "page",
+     "covers": "move"
+    }
+   ],
+   "clip": "clips/repeated-low-hurdle-hop.mp4",
+   "gif": "gifs/repeated-low-hurdle-hop.gif",
+   "poster": "posters/repeated-low-hurdle-hop.jpg",
+   "seconds": 2.48,
+   "reviewed_by_coaches": false
+  },
+  {
+   "id": "repeated-small-hops",
+   "name": {
+    "en": "Repeated Small Hops",
+    "zh": "原地双脚连续小跳"
+   },
+   "points": {
+    "en": [
+     "Stand with feet together, knees soft, arms relaxed",
+     "Hop only a few centimetres each time",
+     "Land on the balls of the feet with knees over the toes",
+     "Keep a steady rhythm with no pause between hops"
+    ],
+    "zh": [
+     "双脚并拢站稳，膝盖微屈，手臂自然摆动",
+     "每次只小幅弹起，高度约几厘米",
+     "落地用前脚掌，膝盖对准脚尖",
+     "节奏连贯，一次接一次，不停顿"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://sportnz.org.nz/media/2048/fundamental-movement-jumping.pdf",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://www.chop.edu/sites/default/files/2024-10/Ready-Set-Prevent-Ortho-ACL_0.pdf",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://www.healthlinkbc.ca/healthwise/preventing-acl-injuries",
+     "read": "page",
+     "covers": "parent"
+    }
+   ],
+   "clip": "clips/repeated-small-hops.mp4",
+   "gif": "gifs/repeated-small-hops.gif",
+   "poster": "posters/repeated-small-hops.jpg",
+   "seconds": 2.28,
+   "reviewed_by_coaches": false
+  },
+  {
    "id": "reverse-lunge",
    "name": {
     "en": "Reverse Lunge",
@@ -2785,6 +3456,49 @@
    "gif": "gifs/reverse-lunge.gif",
    "poster": "posters/reverse-lunge.jpg",
    "seconds": 6.4,
+   "reviewed_by_coaches": false
+  },
+  {
+   "id": "rotational-medicine-ball-throw",
+   "name": {
+    "en": "Rotational Medicine Ball Throw",
+    "zh": "药球旋转投掷"
+   },
+   "points": {
+    "en": [
+     "Stand side-on to a wall, feet shoulder-width apart, knees soft, ball at the hip",
+     "Turn the hips first, then the trunk, with the arms finishing the throw",
+     "Shift weight from back foot to front, pivoting the rear heel",
+     "Follow through facing the wall, then catch or retrieve the ball"
+    ],
+    "zh": [
+     "侧身站对墙，双脚与肩同宽，膝微屈，药球在体侧",
+     "先转髋，再转躯干，最后手臂把球掷出",
+     "重量从后脚转到前脚，后脚脚跟转起",
+     "球出手后继续转动，面对墙，接球或追球"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://us.humankinetics.com/blogs/excerpt/rotational-throws",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://simplifaster.com/articles/donatucci-medicine-ball-rotational-throw/",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://elitefts.com/blogs/training/elitefts-rotational-med-ball-throw-with-variations",
+     "read": "page",
+     "covers": "move"
+    }
+   ],
+   "clip": "clips/rotational-medicine-ball-throw.mp4",
+   "gif": "gifs/rotational-medicine-ball-throw.gif",
+   "poster": "posters/rotational-medicine-ball-throw.jpg",
+   "seconds": 3.0,
    "reviewed_by_coaches": false
   },
   {
@@ -3327,6 +4041,49 @@
    "reviewed_by_coaches": false
   },
   {
+   "id": "snap-down",
+   "name": {
+    "en": "Snap Down",
+    "zh": "快速下蹲制动"
+   },
+   "points": {
+    "en": [
+     "Stand with feet hip-width apart, hands up in front of the chest or overhead, knees slightly bent.",
+     "Drop quickly into a squat while sitting the hips back and swinging the arms back, as if absorbing a landing, then freeze.",
+     "End position: knees tracking over the toes, hips back, trunk tilted forward with a flat back; hold 2 to 3 seconds.",
+     "Main errors: knees caving inward, loud heavy foot contact, locked knees."
+    ],
+    "zh": [
+     "双脚与髋同宽站立，双手举在胸前或头上，膝盖微屈。",
+     "快速下蹲，同时把重心向后，手臂向后摆，像是落地缓冲的姿势，然后立刻定住。",
+     "结束姿势：膝盖对准脚尖方向，髋向后坐，躯干前倾但背部平直，保持2到3秒。",
+     "常见错误：膝盖内扣，双脚落地声音很大，膝盖锁死。"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://www.sussex.ac.uk/sport/documents/arm-drive-and-double-foot.pdf",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://theprehabguys.com/vimeo-video/snap-down/",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://tonygentilcore.com/2020/09/deceleration-training-and-landing-for-the-everyday-athlete/",
+     "read": "page",
+     "covers": "move"
+    }
+   ],
+   "clip": "clips/snap-down.mp4",
+   "gif": "gifs/snap-down.gif",
+   "poster": "posters/snap-down.jpg",
+   "seconds": 3.6,
+   "reviewed_by_coaches": false
+  },
+  {
    "id": "split-jump",
    "name": {
     "en": "Split Jump",
@@ -3620,6 +4377,49 @@
    "gif": "gifs/star-excursion-reach.gif",
    "poster": "posters/star-excursion-reach.jpg",
    "seconds": 10.5,
+   "reviewed_by_coaches": false
+  },
+  {
+   "id": "step-in-rotational-throw",
+   "name": {
+    "en": "Step-in Rotational Throw",
+    "zh": "跨步结合药球旋转投掷"
+   },
+   "points": {
+    "en": [
+     "Stand side-on to the target, feet shoulder-width apart, ball at the rear hip",
+     "Step toward the wall with the front foot and plant it",
+     "Turn hips, then trunk, then arms to throw the ball at the wall",
+     "Pivot the rear foot and finish balanced"
+    ],
+    "zh": [
+     "侧身对目标，双脚与肩同宽，药球在后侧髋旁",
+     "前脚朝墙的方向跨一步，踩稳",
+     "转髋、转躯干、再甩臂，把球扔向墙",
+     "后脚转动，投掷后站稳，不要失去平衡"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://us.humankinetics.com/blogs/excerpt/rotational-throws",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://simplifaster.com/articles/donatucci-medicine-ball-rotational-throw/",
+     "read": "page",
+     "covers": "parent"
+    },
+    {
+     "url": "https://elitefts.com/blogs/training/elitefts-rotational-med-ball-throw-with-variations",
+     "read": "page",
+     "covers": "parent"
+    }
+   ],
+   "clip": "clips/step-in-rotational-throw.mp4",
+   "gif": "gifs/step-in-rotational-throw.gif",
+   "poster": "posters/step-in-rotational-throw.jpg",
+   "seconds": 3.4,
    "reviewed_by_coaches": false
   },
   {

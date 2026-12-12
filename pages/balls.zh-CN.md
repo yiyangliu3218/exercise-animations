@@ -131,3 +131,107 @@
 4. 眼睛看前方，身体稍前倾，先慢后快
 
 出处：[coachesclipboard.net](https://www.coachesclipboard.net/youth/2BallDribblingDrills.html)，[stpaul.gov](https://www.stpaul.gov/sites/default/files/Media%20Root/Parks%20%26%20Recreation/Muni%20Basketball%20dribbling.pdf)
+
+<a name="non-dominant-hand-dribbling"></a>
+
+## 非惯用手运球 · Non-dominant Hand Dribbling
+
+<a href="../clips/non-dominant-hand-dribbling.mp4"><img src="../gifs/non-dominant-hand-dribbling.gif" width="320" height="240" alt="非惯用手运球"></a>
+
+1. 站稳，膝微屈，球在非惯用手
+2. 用指腹拍球，掌心不贴球，高度不超过腰部
+3. 眼睛看前方，不看球
+4. 手臂放松，身体稍前倾，先慢后快
+
+出处：[bellevuewa.gov](https://bellevuewa.gov/sites/default/files/media/pdf_document/youth-sports-basketball-league-practice-drills-examples.pdf)，[ussportscamps.com](https://www.ussportscamps.com/tips/basketball/3-tips-to-improve-your-weak-hand)
+
+<a name="ball-control-obstacle-course"></a>
+
+## 多障碍移动结合球类控制 · Ball-control Obstacle Course
+
+<a href="../clips/ball-control-obstacle-course.mp4"><img src="../gifs/ball-control-obstacle-course.gif" width="320" height="240" alt="多障碍移动结合球类控制"></a>
+
+1. 沿路线摆几个障碍物，球在手里或脚下
+2. 边控制球边向前，绕过或跨过障碍物
+3. 眼睛看路线，不总看球，脚步小而快
+4. 通过障碍时降低重心，保持平衡
+
+出处：[abuhb.nhs.wales](https://abuhb.nhs.wales/files/childrens-ot/ball-skills-general-advice-pdf/)，[westmorlandandfurness.gov.uk](https://www.westmorlandandfurness.gov.uk/family-help/send-local-offer/health/childrens-specialist-physical-health-services/childrens-occupational-therapy-service-cumbria/developing-skills-activities/ball-skills)，[stpaul.gov](https://www.stpaul.gov/sites/default/files/Media%20Root/Parks%20%26%20Recreation/Muni%20Basketball%20dribbling.pdf)（讲的是它的基础动作）
+
+<a name="continuous-passing-drill"></a>
+
+## 持续移动传接球 · Continuous Passing Drill
+
+<a href="../clips/continuous-passing-drill.mp4"><img src="../gifs/continuous-passing-drill.gif" width="320" height="240" alt="持续移动传接球"></a>
+
+1. 两人面对，距离约三米，脚与肩同宽
+2. 眼睛看球，双手准备接球
+3. 边移动边传接，接稳后再传
+4. 传球要准，不要太高或太快
+
+出处：[dt5602vnjxv0c.cloudfront.net](https://dt5602vnjxv0c.cloudfront.net/portals/7607/docs/basketball/passingreceiving.pdf)，[littleleague.org](https://www.littleleague.org/university/articles/backyard-tip-same-side-toss/)（讲的是它的基础动作）
+
+<a name="overhead-medicine-ball-throw"></a>
+
+## 轻药球头上前掷 · Overhead Medicine Ball Throw
+
+<a href="../clips/overhead-medicine-ball-throw.mp4"><img src="../gifs/overhead-medicine-ball-throw.gif" width="320" height="240" alt="轻药球头上前掷"></a>
+
+1. 双脚与髋同宽，一脚稍前，脊柱挺直，核心收紧
+2. 双手举球向上向后到头后，手肘弯曲，重心稍后移
+3. 后腿蹬地，踝膝髋一起伸展，重心移向前脚
+4. 手臂向前过头，把球向前掷向目标
+
+出处：[worldathletics.org](https://www.worldathletics.org/kids-athletics/teaching-athletics/overarm-throw)，[coachesinsider.com](https://coachesinsider.com/lacrosse/med-ball-throws/)，[brianmac.co.uk](https://brianmac.co.uk/medball.htm)
+
+<a name="rotational-medicine-ball-throw"></a>
+
+## 药球旋转投掷 · Rotational Medicine Ball Throw
+
+<a href="../clips/rotational-medicine-ball-throw.mp4"><img src="../gifs/rotational-medicine-ball-throw.gif" width="320" height="240" alt="药球旋转投掷"></a>
+
+1. 侧身站对墙，双脚与肩同宽，膝微屈，药球在体侧
+2. 先转髋，再转躯干，最后手臂把球掷出
+3. 重量从后脚转到前脚，后脚脚跟转起
+4. 球出手后继续转动，面对墙，接球或追球
+
+出处：[us.humankinetics.com](https://us.humankinetics.com/blogs/excerpt/rotational-throws)，[simplifaster.com](https://simplifaster.com/articles/donatucci-medicine-ball-rotational-throw/)，[elitefts.com](https://elitefts.com/blogs/training/elitefts-rotational-med-ball-throw-with-variations)
+
+<a name="step-in-rotational-throw"></a>
+
+## 跨步结合药球旋转投掷 · Step-in Rotational Throw
+
+<a href="../clips/step-in-rotational-throw.mp4"><img src="../gifs/step-in-rotational-throw.gif" width="320" height="240" alt="跨步结合药球旋转投掷"></a>
+
+1. 侧身对目标，双脚与肩同宽，药球在后侧髋旁
+2. 前脚朝墙的方向跨一步，踩稳
+3. 转髋、转躯干、再甩臂，把球扔向墙
+4. 后脚转动，投掷后站稳，不要失去平衡
+
+出处：[us.humankinetics.com](https://us.humankinetics.com/blogs/excerpt/rotational-throws)，[simplifaster.com](https://simplifaster.com/articles/donatucci-medicine-ball-rotational-throw/)（讲的是它的基础动作），[elitefts.com](https://elitefts.com/blogs/training/elitefts-rotational-med-ball-throw-with-variations)（讲的是它的基础动作）
+
+<a name="reactive-medicine-ball-pass"></a>
+
+## 药球快速接球再推掷 · Reactive Medicine Ball Pass
+
+<a href="../clips/reactive-medicine-ball-pass.mp4"><img src="../gifs/reactive-medicine-ball-pass.gif" width="320" height="240" alt="药球快速接球再推掷"></a>
+
+1. 与同伴或墙相对站立，脚与髋同宽，膝微屈，手在胸前准备
+2. 看球，双手接球，手肘微屈缓冲
+3. 接球后立刻胸前推出，髋膝踝同时伸展
+4. 动作连贯，接与推之间不停顿
+
+出处：[brianmac.co.uk](https://www.brianmac.co.uk/armplymo.htm)，[app.achievable.me](https://app.achievable.me/study/cscs/learn/program-design-and-technique-for-plyometric-training-plyometric-drill-part-2)（讲的是它的基础动作）
+
+<a name="reactive-rotational-throw"></a>
+
+## 轻药球接球反向旋转投掷 · Reactive Rotational Throw
+
+<a href="../clips/reactive-rotational-throw.mp4"><img src="../gifs/reactive-rotational-throw.gif" width="320" height="240" alt="轻药球接球反向旋转投掷"></a>
+
+1. 侧身对同伴或墙，转头看球，脚与肩同宽，膝微屈，双手准备接球
+2. 接球后手肘微屈缓冲，同时转髋转躯干蓄力
+3. 向反方向转动，转髋、转躯干，把球掷出
+4. 投完站稳，保持身体控制，再准备下一次
+
+出处：[us.humankinetics.com](https://us.humankinetics.com/blogs/excerpt/three-exercises)
