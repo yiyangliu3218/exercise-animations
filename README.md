@@ -2,7 +2,7 @@
 
 [中文](README.zh-CN.md)
 
-80 looping clips of youth fitness exercises, shown by an original block figure. Each has technique points in English and Chinese, with sources.
+100 looping clips of youth fitness exercises, shown by an original block figure. Each has technique points in English and Chinese, with sources.
 
 For non-commercial use, with attribution ([CC BY-NC 4.0](LICENSE)).
 

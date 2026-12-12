@@ -174,6 +174,19 @@
 
 出处：[hingehealth.com](https://www.hingehealth.com/resources/articles/calf-raises)，[nasm.org](https://www.nasm.org/resource-center/blog/training/calf-training-how-to-program-this-stubborn-muscle-group-for-clients)，[columbiadoctors.org](https://www.columbiadoctors.org/health-library/multimedia/heel-raise/)
 
+<a name="single-leg-calf-raise"></a>
+
+## 单腿提踵 · Single-leg Calf Raise
+
+<a href="../clips/single-leg-calf-raise.mp4"><img src="../gifs/single-leg-calf-raise.gif" width="320" height="240" alt="单腿提踵"></a>
+
+1. 单腿站立，手扶墙或稳固物体保持平衡，支撑腿膝盖伸直。
+2. 脚跟向上抬，用前脚掌站高，顶端停1秒。
+3. 身体保持直立，不向前后晃。
+4. 用2到3秒慢慢放下。常见错误：脚踝向外侧歪（重心压到小脚趾一侧），借助另一只脚，抬得太快。
+
+出处：[hss.edu](https://www.hss.edu/health-library/move-better/posterior-chain-strengthening)，[hingehealth.com](https://www.hingehealth.com/resources/articles/calf-raises)，[nasm.org](https://www.nasm.org/resource-center/blog/training/calf-training-how-to-program-this-stubborn-muscle-group-for-clients)（讲的是它的基础动作）
+
 <a name="hip-hinge"></a>
 
 ## 徒手髋铰链 · Hip Hinge
@@ -212,3 +225,29 @@
 4. 站直时臀部发力，不要后仰；放下时同样背部平直、慢慢放回地面。常见错误：圆背，用手臂拉起，重物离身体远。
 
 出处：[nasm.org](https://www.nasm.org/resource-center/exercise-library/kettlebell-deadlift)，[hss.edu](https://www.hss.edu/health-library/move-better/posterior-chain-strengthening)（讲的是它的基础动作）
+
+<a name="trap-bar-deadlift"></a>
+
+## 六角杠硬拉 · Trap Bar Deadlift
+
+<a href="../clips/trap-bar-deadlift.mp4"><img src="../gifs/trap-bar-deadlift.gif" width="320" height="240" alt="六角杠硬拉"></a>
+
+1. 站在六角杠中间，双脚与髋同宽，双手握住两侧手柄。
+2. 髋向后推，同时屈膝握住手柄，髋略高于膝；背部平直，胸口向上，肩胛向下。
+3. 脚踩地，伸髋伸膝站直，杠铃贴近身体。
+4. 慢慢放回地面。常见错误：圆背，用手臂拉，膝盖内扣。
+
+出处：[sussex.ac.uk](https://www.sussex.ac.uk/webteam/gateway/file.php?name=trap-bar-deadlift.pdf&site=79)
+
+<a name="single-leg-dumbbell-rdl"></a>
+
+## 哑铃单腿硬拉 · Single-leg Dumbbell RDL
+
+<a href="../clips/single-leg-dumbbell-rdl.mp4"><img src="../gifs/single-leg-dumbbell-rdl.gif" width="320" height="240" alt="哑铃单腿硬拉"></a>
+
+1. 单腿站立，膝盖微屈，双手各握一个哑铃垂在大腿前。
+2. 髋向后推，背部平直，另一腿向后伸直，哑铃沿腿向下。
+3. 髋部保持水平，不向一侧打开。
+4. 用臀部发力站起。常见错误：圆背，髋部打开，重量过大。
+
+出处：[hss.edu](https://www.hss.edu/health-library/move-better/hip-strengthening-exercises)，[us.humankinetics.com](https://us.humankinetics.com/blogs/excerpt/try-this-exercise-single-leg-deadlift)

@@ -159,6 +159,44 @@
    "reviewed_by_coaches": false
   },
   {
+   "id": "alternating-two-ball-toss",
+   "name": {
+    "en": "Alternating Two-ball Toss",
+    "zh": "交替手抛接双球"
+   },
+   "points": {
+    "en": [
+     "Hold one ball in each hand, stand steady, eyes ahead",
+     "Toss one ball; as it starts to fall, toss the other. Each ball comes back to the hand that threw it",
+     "Alternate toss and catch so the balls are out of step",
+     "Toss to about eye height; throw the second ball while the first is in the air, then catch each in turn"
+    ],
+    "zh": [
+     "每只手拿一个球，站稳，眼睛看前方",
+     "一只手先抛起球，球开始落下时另一只手接着抛，球各自落回原来的手",
+     "交替抛接，让两个球错开节奏",
+     "球高度约眼睛，不要抛太高；第一个球还在空中时抛第二个，再依次接住"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://www.sandiego.gov/sites/default/files/learn_to_juggle.pdf",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://education.gov.scot/media/aamd5obo/hwb10-better-movers-and-thinkers-scaffolding-practices.pdf",
+     "read": "page",
+     "covers": "move"
+    }
+   ],
+   "clip": "clips/alternating-two-ball-toss.mp4",
+   "gif": "gifs/alternating-two-ball-toss.gif",
+   "poster": "posters/alternating-two-ball-toss.jpg",
+   "seconds": 2.2,
+   "reviewed_by_coaches": false
+  },
+  {
    "id": "backpedal",
    "name": {
     "en": "Backpedal",
@@ -199,6 +237,49 @@
    "gif": "gifs/backpedal.gif",
    "poster": "posters/backpedal.jpg",
    "seconds": 1.92,
+   "reviewed_by_coaches": false
+  },
+  {
+   "id": "band-chest-press",
+   "name": {
+    "en": "Band Chest Press",
+    "zh": "弹力带胸推"
+   },
+   "points": {
+    "en": [
+     "Check the band for tears and anchor it firmly behind you at chest height. Hold the handles at the chest, stand in a staggered stance.",
+     "Brace the abs and press both arms straight forward with elbows about 45 degrees from the body.",
+     "Finish with arms straight but shoulders not shrugged, pause briefly.",
+     "Return slowly. Main errors: elbows flaring wide, lunging forward, shrugging."
+    ],
+    "zh": [
+     "先检查弹力带有没有裂口，再牢固地固定在身后胸口高度。双手握带放在胸前，一脚在前一脚在后站稳。",
+     "收紧腹部，双臂向正前方推直，肘部与身体约45度。",
+     "推到手臂伸直但肩膀不耸起，停一下。",
+     "慢慢收回。常见错误：肘部张得太开，身体前冲，耸肩。"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://ca.physitrack.com/home-exercise-video/band-resisted-chest-press-in-split-stance",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://livinghealthy.hawaiipacifichealth.org/wellness/fitness/your-exercise-routine-band-chest-press",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://www.nasm.org/resource-center/exercise-library/two-arm-dumbbell-chest-press-with-band",
+     "read": "page",
+     "covers": "parent"
+    }
+   ],
+   "clip": "clips/band-chest-press.mp4",
+   "gif": "gifs/band-chest-press.gif",
+   "poster": "posters/band-chest-press.jpg",
+   "seconds": 3.6,
    "reviewed_by_coaches": false
   },
   {
@@ -836,6 +917,44 @@
    "reviewed_by_coaches": false
   },
   {
+   "id": "dumbbell-floor-press",
+   "name": {
+    "en": "Dumbbell Floor Press",
+    "zh": "哑铃地板卧推"
+   },
+   "points": {
+    "en": [
+     "Lie on the floor, knees bent, feet flat, a dumbbell in each hand with the upper arms resting on the floor.",
+     "Brace the abs and press the arms straight up so the weights are above the chest.",
+     "Lower until the upper arms touch the floor, elbows about 45 degrees from the body.",
+     "Main errors: elbows flaring wide, lower back arching, lowering too fast."
+    ],
+    "zh": [
+     "仰卧在地面，双膝弯曲，双脚平放，双手各握一个哑铃，肘放在地上。",
+     "收紧腹部，向上推直手臂，哑铃在胸口上方。",
+     "下放时肘部碰到地面就停，肘部与身体约45度。",
+     "常见错误：肘部张得太开，腰部过度反弓，下放过快。"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://us.physitrack.com/home-exercise-video/floor-press-with-dumbbells",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://gopurpleaces.com/sports/2009/6/8/GEN_0608090543.aspx",
+     "read": "page",
+     "covers": "move"
+    }
+   ],
+   "clip": "clips/dumbbell-floor-press.mp4",
+   "gif": "gifs/dumbbell-floor-press.gif",
+   "poster": "posters/dumbbell-floor-press.jpg",
+   "seconds": 4.0,
+   "reviewed_by_coaches": false
+  },
+  {
    "id": "dumbbell-front-squat",
    "name": {
     "en": "Dumbbell Front Squat",
@@ -866,6 +985,44 @@
    "gif": "gifs/dumbbell-front-squat.gif",
    "poster": "posters/dumbbell-front-squat.jpg",
    "seconds": 4.0,
+   "reviewed_by_coaches": false
+  },
+  {
+   "id": "dumbbell-push-press",
+   "name": {
+    "en": "Dumbbell Push Press",
+    "zh": "哑铃借力推举"
+   },
+   "points": {
+    "en": [
+     "Feet hip-width apart, a dumbbell in each hand at the shoulders with palms facing forward.",
+     "Slightly bend the knees, drive quickly through the feet and press the dumbbells overhead.",
+     "Legs and back straighten while the weights finish above the head.",
+     "Lower back to the shoulders under control. Main errors: leaning forward in the dip, pressing before the legs straighten, arching the lower back, weight too heavy."
+    ],
+    "zh": [
+     "双脚与髋同宽，双手各握一个哑铃放在肩前，手掌朝前。",
+     "膝盖微屈，快速蹬地，同时把哑铃向头顶推直。",
+     "腿部和背部同时伸直，哑铃推到头顶上方。",
+     "慢慢放回肩前。常见错误：屈膝时上身前倾，腿还没伸直就推，腰部过度反弓，哑铃太重。"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://us.humankinetics.com/blogs/excerpt/dumbbell-hang-power-clean-to-push-press",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://www.crossfit.com/essentials/the-push-press",
+     "read": "page",
+     "covers": "parent"
+    }
+   ],
+   "clip": "clips/dumbbell-push-press.mp4",
+   "gif": "gifs/dumbbell-push-press.gif",
+   "poster": "posters/dumbbell-push-press.jpg",
+   "seconds": 3.6,
    "reviewed_by_coaches": false
   },
   {
@@ -1189,6 +1346,49 @@
    "reviewed_by_coaches": false
   },
   {
+   "id": "half-kneeling-single-arm-press",
+   "name": {
+    "en": "Half-kneeling Single-arm Press",
+    "zh": "半跪姿单臂推举"
+   },
+   "points": {
+    "en": [
+     "Half-kneeling with one knee down and the other foot forward, feet hip-width apart, trunk tall.",
+     "Hold a dumbbell at the shoulder, on the same side as the knee that is down; abs and glutes braced.",
+     "Press the weight straight overhead with the elbow slightly in front of the body, no back arch.",
+     "Lower slowly to the shoulder. Main errors: arching the lower back, leaning to one side, shrugging."
+    ],
+    "zh": [
+     "半跪姿，一只膝盖着地，另一脚在前，前后脚与髋同宽，躯干直立。",
+     "用着地膝盖同一侧的手握哑铃，放在肩部，收紧腹部和臀部。",
+     "把哑铃向上推直，肘部略在身体前侧，不挺腰。",
+     "慢慢放回肩部。常见错误：腰部过度反弓，身体向一侧倾，肩膀耸起。"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://www.craftsbury.com/blog/move-of-the-month-the-half-kneeling-overhead-press",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://eleiko.inspire360.com/resource/65945f114cec2a70f90f7d65",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://au.physitrack.com/home-exercise-video/overhead-press---half-kneeling%252c-single-arm-with-dumbbell",
+     "read": "page",
+     "covers": "move"
+    }
+   ],
+   "clip": "clips/half-kneeling-single-arm-press.mp4",
+   "gif": "gifs/half-kneeling-single-arm-press.gif",
+   "poster": "posters/half-kneeling-single-arm-press.jpg",
+   "seconds": 4.0,
+   "reviewed_by_coaches": false
+  },
+  {
    "id": "hip-hinge",
    "name": {
     "en": "Hip Hinge",
@@ -1310,6 +1510,39 @@
    "gif": "gifs/ickey-shuffle.gif",
    "poster": "posters/ickey-shuffle.jpg",
    "seconds": 3.0,
+   "reviewed_by_coaches": false
+  },
+  {
+   "id": "incline-push-up",
+   "name": {
+    "en": "Incline Push Up",
+    "zh": "上斜俯卧撑"
+   },
+   "points": {
+    "en": [
+     "Hands on a stable bench or box, slightly wider than the shoulders, body in one slanted straight line.",
+     "Brace abs and glutes, bend the elbows about 45 degrees and lower the chest toward the surface.",
+     "Chest nearly touches the surface while head, back and heels stay in line.",
+     "Press up without locking the elbows hard. Main errors: hips sagging, elbows flaring wide, partial range."
+    ],
+    "zh": [
+     "双手撑在稳固的台面（如长凳）上，略宽于肩，身体斜成一条直线。",
+     "收紧腹部和臀部，肘部弯曲约45度，胸口向台面降低。",
+     "胸口接近台面，保持头、背、脚跟成直线。",
+     "撑起时肘部不要完全锁死。常见错误：髋部塌下，肘部张得太开，动作不完整。"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://www.nasm.org/resource-center/exercise-library/incline-push-up",
+     "read": "page",
+     "covers": "move"
+    }
+   ],
+   "clip": "clips/incline-push-up.mp4",
+   "gif": "gifs/incline-push-up.gif",
+   "poster": "posters/incline-push-up.jpg",
+   "seconds": 3.4,
    "reviewed_by_coaches": false
   },
   {
@@ -1596,6 +1829,49 @@
    "reviewed_by_coaches": false
   },
   {
+   "id": "lateral-pallof-walk",
+   "name": {
+    "en": "Lateral Pallof Walk",
+    "zh": "抗旋转侧向移动"
+   },
+   "points": {
+    "en": [
+     "Stand side-on to the anchor holding the band pressed out in front of the chest, knees slightly bent.",
+     "Keep the arms extended and take small side steps while the trunk does not rotate.",
+     "Pause after each step with hips and shoulders square.",
+     "Main errors: trunk twisting toward the band, steps too wide, lower back arching."
+    ],
+    "zh": [
+     "侧对固定点站立，双手握弹力带推到胸前，双腿微屈。",
+     "保持手臂向前推直，双脚向侧面一步一步地走，保持躯干不转动。",
+     "每步后停一下，髋和肩始终朝前。",
+     "常见错误：躯干被带拉着转动，步伐过大，腰部过度反弓。"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://www.nwhealth.edu/wp-content/uploads/2019/04/NWHSU-rehab-standing-anti-rot-.pdf",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://barbend.com/pallof-press-variations/",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://www.sussex.ac.uk/sport/documents/anti-rotations-pallof-press.pdf",
+     "read": "page",
+     "covers": "parent"
+    }
+   ],
+   "clip": "clips/lateral-pallof-walk.mp4",
+   "gif": "gifs/lateral-pallof-walk.gif",
+   "poster": "posters/lateral-pallof-walk.jpg",
+   "seconds": 6.6,
+   "reviewed_by_coaches": false
+  },
+  {
    "id": "lateral-shuffle",
    "name": {
     "en": "Lateral Shuffle",
@@ -1638,6 +1914,87 @@
    "gif": "gifs/lateral-shuffle.gif",
    "poster": "posters/lateral-shuffle.jpg",
    "seconds": 5.2,
+   "reviewed_by_coaches": false
+  },
+  {
+   "id": "lateral-shuffle-catch",
+   "name": {
+    "en": "Lateral Shuffle Catch",
+    "zh": "侧向移动接球"
+   },
+   "points": {
+    "en": [
+     "Athletic stance, knees soft, feet parallel, hands ready in front",
+     "Shuffle to one side while a partner tosses the ball in front of you, or toss it yourself",
+     "Eyes on the ball and feet not crossing",
+     "Catch, settle, then shuffle the other way"
+    ],
+    "zh": [
+     "运动姿势，膝微屈，双脚平行，双手在身前准备接球",
+     "向一侧滑步，同伴把球抛到你前面；也可以自己抛",
+     "滑步时眼睛看球，脚不交叉",
+     "接球后站稳，再向另一侧滑步"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://bettercoaches.com/s/baseballcanada/drill/12/3",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://ucalgary.ca/shred-injuries/all-sports/volleyball/side-shuffles",
+     "read": "page",
+     "covers": "parent"
+    }
+   ],
+   "clip": "clips/lateral-shuffle-catch.mp4",
+   "gif": "gifs/lateral-shuffle-catch.gif",
+   "poster": "posters/lateral-shuffle-catch.jpg",
+   "seconds": 4.6,
+   "reviewed_by_coaches": false
+  },
+  {
+   "id": "light-carry-intervals",
+   "name": {
+    "en": "Light Carry Intervals",
+    "zh": "轻负重搬运行走间歇"
+   },
+   "points": {
+    "en": [
+     "Hold a light load at the sides with shoulders back and down",
+     "Stand tall, eyes ahead, trunk braced",
+     "Walk slowly with steady steps, not swaying or leaning",
+     "Stop and reset when posture slips"
+    ],
+    "zh": [
+     "拿轻负重，手臂放在体侧，肩膀向后向下",
+     "站直，眼看前方，躯干收紧",
+     "慢慢行走，步子稳，不要晃动或倾斜",
+     "感觉姿势变形时停下来调整"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://www.puregym.com/exercises/arms-and-shoulders/forearm-and-grip-exercises/farmers-walk/",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://www.physitrack.com/en-ie/exercise-library/how-to-perform-the-farmers-walks",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://kidshealth.org/en/parents/strength-training.html",
+     "read": "page",
+     "covers": "parent"
+    }
+   ],
+   "clip": "clips/light-carry-intervals.mp4",
+   "gif": "gifs/light-carry-intervals.gif",
+   "poster": "posters/light-carry-intervals.jpg",
+   "seconds": 6.4,
    "reviewed_by_coaches": false
   },
   {
@@ -1836,6 +2193,92 @@
    "reviewed_by_coaches": false
   },
   {
+   "id": "moving-alternating-catch",
+   "name": {
+    "en": "Moving Alternating Catch",
+    "zh": "移动中交替手接球"
+   },
+   "points": {
+    "en": [
+     "Walk or jog while tossing the ball a little high",
+     "Eyes on the ball, catching alternately with left and right hands",
+     "Keep the steps steady and do not lunge",
+     "Settle the catch before continuing, soft elbows"
+    ],
+    "zh": [
+     "边走或慢跑边抛球，球抛高一点",
+     "眼睛看球，轮流用左手和右手接球",
+     "脚步稳定，不要追球摔倒",
+     "接稳后再继续，肘微屈缓冲"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://education.gov.scot/media/xlsh1lld/hw10-scaffoldingpractice-tennis-ball-juggling.pdf",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://bcuhb.nhs.wales/services/occupational-therapy/childrens-occupational-therapy/childrens-occupational-therapy-documents/ball-skills/",
+     "read": "page",
+     "covers": "parent"
+    },
+    {
+     "url": "https://www.health.nsw.gov.au/heal/schools/Documents/catch.pdf",
+     "read": "page",
+     "covers": "parent"
+    }
+   ],
+   "clip": "clips/moving-alternating-catch.mp4",
+   "gif": "gifs/moving-alternating-catch.gif",
+   "poster": "posters/moving-alternating-catch.jpg",
+   "seconds": 4.48,
+   "reviewed_by_coaches": false
+  },
+  {
+   "id": "moving-ball-catch",
+   "name": {
+    "en": "Moving Ball Catch",
+    "zh": "行进间抛接球"
+   },
+   "points": {
+    "en": [
+     "Walk or jog slowly while tossing the ball a little high and forward",
+     "Watch the ball, slow the steps and stay balanced",
+     "Reach out to catch with soft elbows",
+     "Settle the catch before moving on, without lunging"
+    ],
+    "zh": [
+     "边慢走或慢跑边抛球，球抛高一点、向前",
+     "眼睛看球，脚步放慢，保持平衡",
+     "手伸出去接球，肘微屈缓冲",
+     "接稳后再继续走，不要追球摔倒"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://mypepack.gophersport.com/lessons/rubber-ball-activities/",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://www.pecentral.org/assessment/alternative/catchingselftossedballsheet.pdf",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://www.health.nsw.gov.au/heal/schools/Documents/catch.pdf",
+     "read": "page",
+     "covers": "parent"
+    }
+   ],
+   "clip": "clips/moving-ball-catch.mp4",
+   "gif": "gifs/moving-ball-catch.gif",
+   "poster": "posters/moving-ball-catch.jpg",
+   "seconds": 3.36,
+   "reviewed_by_coaches": false
+  },
+  {
    "id": "multiplanar-single-leg-reach",
    "name": {
     "en": "Multiplanar Single-leg Reach",
@@ -1876,6 +2319,49 @@
    "gif": "gifs/multiplanar-single-leg-reach.gif",
    "poster": "posters/multiplanar-single-leg-reach.jpg",
    "seconds": 8.4,
+   "reviewed_by_coaches": false
+  },
+  {
+   "id": "one-hand-toss-and-catch",
+   "name": {
+    "en": "One-hand Toss and Catch",
+    "zh": "单手抛接球"
+   },
+   "points": {
+    "en": [
+     "Stand steady, eyes on the ball, ball in one hand",
+     "Toss to eye height, not too high",
+     "Reach out the same hand with an open palm to catch",
+     "Cushion with the elbow, then practise with the other hand"
+    ],
+    "zh": [
+     "站稳，眼睛看球，用一只手拿球",
+     "向上抛到眼睛高度，不要太高",
+     "同一只手伸出，张开手掌接球",
+     "接到球后手肘缓冲，再换手练习"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://mypepack.gophersport.com/lessons/beanbag-activities/",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://schools.wrdsb.ca/athome/learn/elementary-home/elementary-2/healthy-active-living/healthy-active-living-all-grades/skill-development/catching-skills-for-target-a-skill-tuesday/",
+     "read": "page",
+     "covers": "parent"
+    },
+    {
+     "url": "https://www.health.nsw.gov.au/heal/schools/Documents/catch.pdf",
+     "read": "page",
+     "covers": "parent"
+    }
+   ],
+   "clip": "clips/one-hand-toss-and-catch.mp4",
+   "gif": "gifs/one-hand-toss-and-catch.gif",
+   "poster": "posters/one-hand-toss-and-catch.jpg",
+   "seconds": 4.8,
    "reviewed_by_coaches": false
   },
   {
@@ -2183,6 +2669,44 @@
    "reviewed_by_coaches": false
   },
   {
+   "id": "reaction-ball-catch",
+   "name": {
+    "en": "Reaction Ball Catch",
+    "zh": "反应球接球"
+   },
+   "points": {
+    "en": [
+     "Athletic stance, knees soft, hands ready in front",
+     "A partner drops a reaction ball so it bounces unpredictably",
+     "Watch the ball and take a small, quick first step toward it",
+     "Catch and settle before the next, not reaching too far"
+    ],
+    "zh": [
+     "运动姿势，膝微屈，手在身前准备",
+     "同伴把反应球扔到地上，球会随机弹起",
+     "眼睛看球，第一步小而快，向球移动",
+     "接稳后再抛，球弹起后接球点不要太远"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://www.outsideonline.com/health/training-performance/how-to-improve-reaction-time/",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://www.prosportsexperience.com/blog/2026/09/09/indoor-drills-young-athletes/",
+     "read": "page",
+     "covers": "parent"
+    }
+   ],
+   "clip": "clips/reaction-ball-catch.mp4",
+   "gif": "gifs/reaction-ball-catch.gif",
+   "poster": "posters/reaction-ball-catch.jpg",
+   "seconds": 3.0,
+   "reviewed_by_coaches": false
+  },
+  {
    "id": "reactive-single-leg-catch",
    "name": {
     "en": "Reactive Single-leg Catch",
@@ -2393,6 +2917,44 @@
    "reviewed_by_coaches": false
   },
   {
+   "id": "single-arm-dumbbell-row",
+   "name": {
+    "en": "Single-arm Dumbbell Row",
+    "zh": "单臂哑铃划船"
+   },
+   "points": {
+    "en": [
+     "One hand and the same-side knee on a bench, the other hand holding a dumbbell hanging toward the floor, back flat.",
+     "Brace the abs, pull the shoulder blade back and down, and pull the dumbbell toward the hip with the elbow close.",
+     "Lift as high as possible without rotating the trunk.",
+     "Lower slowly. Main errors: rotating the torso, losing the flat back, shoulder dropping."
+    ],
+    "zh": [
+     "一只手和同侧膝盖撑在长凳上，另一只手握哑铃垂向地面，背部平直。",
+     "收紧腹部，肩胛向后向下，把哑铃向髋部拉起，肘部靠近身体。",
+     "拉到不转动躯干能到的最高位置。",
+     "慢慢放下。常见错误：躯干转动，背部没有保持平直，肩膀下沉。"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://www.puregym.com/exercises/back/rows/single-arm-dumbbell-row/",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://www.topendsports.com/fitness/technique/row-one-arm-dumbbell.htm",
+     "read": "page",
+     "covers": "move"
+    }
+   ],
+   "clip": "clips/single-arm-dumbbell-row.mp4",
+   "gif": "gifs/single-arm-dumbbell-row.gif",
+   "poster": "posters/single-arm-dumbbell-row.jpg",
+   "seconds": 3.6,
+   "reviewed_by_coaches": false
+  },
+  {
    "id": "single-leg-ball-catch",
    "name": {
     "en": "Single-leg Ball Catch",
@@ -2433,6 +2995,87 @@
    "gif": "gifs/single-leg-ball-catch.gif",
    "poster": "posters/single-leg-ball-catch.jpg",
    "seconds": 3.2,
+   "reviewed_by_coaches": false
+  },
+  {
+   "id": "single-leg-calf-raise",
+   "name": {
+    "en": "Single-leg Calf Raise",
+    "zh": "单腿提踵"
+   },
+   "points": {
+    "en": [
+     "Stand on one leg with a hand on a wall or stable support, standing knee straight.",
+     "Lift the heel and rise onto the ball of the foot, pausing 1 second at the top.",
+     "Keep the body upright without rocking.",
+     "Lower slowly over 2 to 3 seconds. Main errors: ankle rolling out, using the other foot for help, rising too fast."
+    ],
+    "zh": [
+     "单腿站立，手扶墙或稳固物体保持平衡，支撑腿膝盖伸直。",
+     "脚跟向上抬，用前脚掌站高，顶端停1秒。",
+     "身体保持直立，不向前后晃。",
+     "用2到3秒慢慢放下。常见错误：脚踝向外侧歪（重心压到小脚趾一侧），借助另一只脚，抬得太快。"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://www.hss.edu/health-library/move-better/posterior-chain-strengthening",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://www.hingehealth.com/resources/articles/calf-raises",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://www.nasm.org/resource-center/blog/training/calf-training-how-to-program-this-stubborn-muscle-group-for-clients",
+     "read": "page",
+     "covers": "parent"
+    }
+   ],
+   "clip": "clips/single-leg-calf-raise.mp4",
+   "gif": "gifs/single-leg-calf-raise.gif",
+   "poster": "posters/single-leg-calf-raise.jpg",
+   "seconds": 4.0,
+   "reviewed_by_coaches": false
+  },
+  {
+   "id": "single-leg-dumbbell-rdl",
+   "name": {
+    "en": "Single-leg Dumbbell RDL",
+    "zh": "哑铃单腿硬拉"
+   },
+   "points": {
+    "en": [
+     "Stand on one leg with the knee slightly bent, a dumbbell in each hand hanging in front of the thighs.",
+     "Push the hips back with a flat back while the other leg extends behind and the weights slide down.",
+     "Keep the hips level, not opening to one side.",
+     "Stand up by driving the glute of the standing leg. Main errors: rounding the back, opening the hips, load too heavy."
+    ],
+    "zh": [
+     "单腿站立，膝盖微屈，双手各握一个哑铃垂在大腿前。",
+     "髋向后推，背部平直，另一腿向后伸直，哑铃沿腿向下。",
+     "髋部保持水平，不向一侧打开。",
+     "用臀部发力站起。常见错误：圆背，髋部打开，重量过大。"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://www.hss.edu/health-library/move-better/hip-strengthening-exercises",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://us.humankinetics.com/blogs/excerpt/try-this-exercise-single-leg-deadlift",
+     "read": "page",
+     "covers": "move"
+    }
+   ],
+   "clip": "clips/single-leg-dumbbell-rdl.mp4",
+   "gif": "gifs/single-leg-dumbbell-rdl.gif",
+   "poster": "posters/single-leg-dumbbell-rdl.jpg",
+   "seconds": 4.0,
    "reviewed_by_coaches": false
   },
   {
@@ -3124,6 +3767,163 @@
    "gif": "gifs/tandem-stance.gif",
    "poster": "posters/tandem-stance.jpg",
    "seconds": 5.0,
+   "reviewed_by_coaches": false
+  },
+  {
+   "id": "trap-bar-deadlift",
+   "name": {
+    "en": "Trap Bar Deadlift",
+    "zh": "六角杠硬拉"
+   },
+   "points": {
+    "en": [
+     "Stand inside the trap bar, feet hip-width apart, hands on the side handles.",
+     "Push the hips back and bend the knees to reach the handles, hips a little higher than the knees; back flat, chest up, shoulder blades down.",
+     "Press the feet into the floor and extend hips and knees to stand with the bar close to the body.",
+     "Lower the bar under control. Main errors: rounding the back, pulling with the arms, knees caving in."
+    ],
+    "zh": [
+     "站在六角杠中间，双脚与髋同宽，双手握住两侧手柄。",
+     "髋向后推，同时屈膝握住手柄，髋略高于膝；背部平直，胸口向上，肩胛向下。",
+     "脚踩地，伸髋伸膝站直，杠铃贴近身体。",
+     "慢慢放回地面。常见错误：圆背，用手臂拉，膝盖内扣。"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://www.sussex.ac.uk/webteam/gateway/file.php?name=trap-bar-deadlift.pdf&site=79",
+     "read": "page",
+     "covers": "move"
+    }
+   ],
+   "clip": "clips/trap-bar-deadlift.mp4",
+   "gif": "gifs/trap-bar-deadlift.gif",
+   "poster": "posters/trap-bar-deadlift.jpg",
+   "seconds": 4.0,
+   "reviewed_by_coaches": false
+  },
+  {
+   "id": "turn-and-catch",
+   "name": {
+    "en": "Turn and Catch",
+    "zh": "转身后接球"
+   },
+   "points": {
+    "en": [
+     "Stand steady with the ball in both hands, eyes forward",
+     "Toss the ball up and turn a full circle in small quick steps while it is in the air",
+     "Keep the trunk upright through the turn",
+     "Find the ball with your eyes first, then catch it in both hands and bend the knees"
+    ],
+    "zh": [
+     "站稳，双手拿球，眼睛看前方",
+     "把球向上抛，趁球在空中小步快速转一圈",
+     "转身时躯干保持直立",
+     "转回后眼睛先找到球，双手接住，屈膝缓冲"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://phecanada.ca/sites/default/files/content/docs/Home%20Learning%20Resource/4-6/Physical%20Education/4-6%20PE%20-%20Super%20Trick%20Relay%20.pdf",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://media.specialolympics.org/resources/community-building/young-athletes/lesson-plans/YA_LessonPlans_5to7_July2024_UNIT4.pdf",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://mypepack.gophersport.com/lessons/beanbag-activities/",
+     "read": "page",
+     "covers": "parent"
+    }
+   ],
+   "clip": "clips/turn-and-catch.mp4",
+   "gif": "gifs/turn-and-catch.gif",
+   "poster": "posters/turn-and-catch.jpg",
+   "seconds": 3.2,
+   "reviewed_by_coaches": false
+  },
+  {
+   "id": "two-ball-dribbling",
+   "name": {
+    "en": "Two-ball Dribbling",
+    "zh": "双球运球"
+   },
+   "points": {
+    "en": [
+     "Stand steady, knees soft, a ball in each hand",
+     "Bounce both balls at once or alternately",
+     "Control with the finger pads, not the palms, using the wrists",
+     "Look ahead, lean slightly forward, slow first then faster"
+    ],
+    "zh": [
+     "站稳，膝微屈，每只手一个球",
+     "两个球同时向下拍，同时或交替拍地",
+     "用指腹控球，掌心不贴球，手腕发力",
+     "眼睛看前方，身体稍前倾，先慢后快"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://www.coachesclipboard.net/youth/2BallDribblingDrills.html",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://www.stpaul.gov/sites/default/files/Media%20Root/Parks%20%26%20Recreation/Muni%20Basketball%20dribbling.pdf",
+     "read": "page",
+     "covers": "move"
+    }
+   ],
+   "clip": "clips/two-ball-dribbling.mp4",
+   "gif": "gifs/two-ball-dribbling.gif",
+   "poster": "posters/two-ball-dribbling.jpg",
+   "seconds": 3.84,
+   "reviewed_by_coaches": false
+  },
+  {
+   "id": "two-hand-toss-and-catch",
+   "name": {
+    "en": "Two-hand Toss and Catch",
+    "zh": "双手抛接球"
+   },
+   "points": {
+    "en": [
+     "Stand feet shoulder-width apart, knees soft, eyes on the ball",
+     "Toss the ball gently up to eye height with both hands",
+     "Open both hands as it falls and catch with fingers and palms",
+     "Cushion with soft elbows and settle before the next toss"
+    ],
+    "zh": [
+     "双脚与肩同宽站立，膝微屈，眼睛看球",
+     "双手把球轻轻向上抛到眼睛高度",
+     "球落下时双手张开，用手指和手掌接住",
+     "手肘微弯缓冲，接稳后再抛下一次"
+    ]
+   },
+   "sources": [
+    {
+     "url": "https://abuhb.nhs.wales/files/childrens-ot/ball-skills-general-advice-pdf/",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://www.westmorlandandfurness.gov.uk/family-help/send-local-offer/health/childrens-specialist-physical-health-services/childrens-occupational-therapy-service-cumbria/developing-skills-activities/ball-skills",
+     "read": "page",
+     "covers": "move"
+    },
+    {
+     "url": "https://www.health.nsw.gov.au/heal/schools/Documents/catch.pdf",
+     "read": "page",
+     "covers": "parent"
+    }
+   ],
+   "clip": "clips/two-hand-toss-and-catch.mp4",
+   "gif": "gifs/two-hand-toss-and-catch.gif",
+   "poster": "posters/two-hand-toss-and-catch.jpg",
+   "seconds": 2.4,
    "reviewed_by_coaches": false
   },
   {

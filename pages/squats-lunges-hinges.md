@@ -174,6 +174,19 @@ Sources: [sussex.ac.uk](https://www.sussex.ac.uk/webteam/gateway/file.php?name=7
 
 Sources: [hingehealth.com](https://www.hingehealth.com/resources/articles/calf-raises), [nasm.org](https://www.nasm.org/resource-center/blog/training/calf-training-how-to-program-this-stubborn-muscle-group-for-clients), [columbiadoctors.org](https://www.columbiadoctors.org/health-library/multimedia/heel-raise/)
 
+<a name="single-leg-calf-raise"></a>
+
+## Single-leg Calf Raise
+
+<a href="../clips/single-leg-calf-raise.mp4"><img src="../gifs/single-leg-calf-raise.gif" width="320" height="240" alt="Single-leg Calf Raise"></a>
+
+1. Stand on one leg with a hand on a wall or stable support, standing knee straight.
+2. Lift the heel and rise onto the ball of the foot, pausing 1 second at the top.
+3. Keep the body upright without rocking.
+4. Lower slowly over 2 to 3 seconds. Main errors: ankle rolling out, using the other foot for help, rising too fast.
+
+Sources: [hss.edu](https://www.hss.edu/health-library/move-better/posterior-chain-strengthening), [hingehealth.com](https://www.hingehealth.com/resources/articles/calf-raises), [nasm.org](https://www.nasm.org/resource-center/blog/training/calf-training-how-to-program-this-stubborn-muscle-group-for-clients) (covers the basic form of this move)
+
 <a name="hip-hinge"></a>
 
 ## Hip Hinge
@@ -212,3 +225,29 @@ Sources: [nasm.org](https://www.nasm.org/resource-center/exercise-library/dumbbe
 4. Finish tall with the glutes, not leaning back; lower the bell the same way, back flat. Main errors: rounding the back, pulling with the arms, weight away from the body.
 
 Sources: [nasm.org](https://www.nasm.org/resource-center/exercise-library/kettlebell-deadlift), [hss.edu](https://www.hss.edu/health-library/move-better/posterior-chain-strengthening) (covers the basic form of this move)
+
+<a name="trap-bar-deadlift"></a>
+
+## Trap Bar Deadlift
+
+<a href="../clips/trap-bar-deadlift.mp4"><img src="../gifs/trap-bar-deadlift.gif" width="320" height="240" alt="Trap Bar Deadlift"></a>
+
+1. Stand inside the trap bar, feet hip-width apart, hands on the side handles.
+2. Push the hips back and bend the knees to reach the handles, hips a little higher than the knees; back flat, chest up, shoulder blades down.
+3. Press the feet into the floor and extend hips and knees to stand with the bar close to the body.
+4. Lower the bar under control. Main errors: rounding the back, pulling with the arms, knees caving in.
+
+Sources: [sussex.ac.uk](https://www.sussex.ac.uk/webteam/gateway/file.php?name=trap-bar-deadlift.pdf&site=79)
+
+<a name="single-leg-dumbbell-rdl"></a>
+
+## Single-leg Dumbbell RDL
+
+<a href="../clips/single-leg-dumbbell-rdl.mp4"><img src="../gifs/single-leg-dumbbell-rdl.gif" width="320" height="240" alt="Single-leg Dumbbell RDL"></a>
+
+1. Stand on one leg with the knee slightly bent, a dumbbell in each hand hanging in front of the thighs.
+2. Push the hips back with a flat back while the other leg extends behind and the weights slide down.
+3. Keep the hips level, not opening to one side.
+4. Stand up by driving the glute of the standing leg. Main errors: rounding the back, opening the hips, load too heavy.
+
+Sources: [hss.edu](https://www.hss.edu/health-library/move-better/hip-strengthening-exercises), [us.humankinetics.com](https://us.humankinetics.com/blogs/excerpt/try-this-exercise-single-leg-deadlift)
